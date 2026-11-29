@@ -1238,5 +1238,10 @@
     "initialMainPostDate": null,
     "initialMainCreatedAt": "2026-11-29",
     "firstAddedAt": "2026-11-29"
+  },
+  "seven-ways-to-keep-one-family-table": {
+    "initialMainPostDate": "2026-12-04",
+    "initialMainCreatedAt": "2026-12-04",
+    "firstAddedAt": "2026-12-04"
   }
 }

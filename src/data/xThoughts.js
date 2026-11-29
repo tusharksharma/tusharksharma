@@ -104,6 +104,30 @@ export const xThoughtCarousels = [
         "Seven simple moves from this week: split the carb instead of the meal, plan dessert into the day, and fit Thanksgiving to the table you actually have. Save this for the next 5:30 scramble. Full recipes: link in bio.\n\n#FamilyDinner #Thanksgiving #HighProtein",
     },
   },
+  {
+    slug: "seven-ways-to-keep-one-family-table",
+    title: "Seven ways to keep one family table",
+    subtitle: "A backup dinner, one mac batch for three nights, the same plate in smaller portions—what got food made Nov 23–29.",
+    // Friday publish date for this carousel (not the first daily thought date).
+    initialMainPostDate: "2026-12-04",
+    weekLabel: "Nov 23 – Nov 29, 2026",
+    // First card is the thumbnail (no separate cover); cards 1–7 are the seven daily thoughts.
+    cards: [
+      { src: "/images/x-thoughts-2026-12-04/x-01.jpg", date: "Nov 23, 2026", label: "1 / 7" },
+      { src: "/images/x-thoughts-2026-12-04/x-02.jpg", date: "Nov 24, 2026", label: "2 / 7" },
+      { src: "/images/x-thoughts-2026-12-04/x-03.jpg", date: "Nov 25, 2026", label: "3 / 7" },
+      { src: "/images/x-thoughts-2026-12-04/x-04.jpg", date: "Nov 26, 2026", label: "4 / 7" },
+      { src: "/images/x-thoughts-2026-12-04/x-05.jpg", date: "Nov 27, 2026", label: "5 / 7" },
+      { src: "/images/x-thoughts-2026-12-04/x-06.jpg", date: "Nov 28, 2026", label: "6 / 7" },
+      { src: "/images/x-thoughts-2026-12-04/x-07.jpg", date: "Nov 29, 2026", label: "7 / 7" },
+    ],
+    caption: {
+      default:
+        "Seven family-table moves from Thanksgiving week: a backup dinner for when the plan falls apart, one mac batch that covers three nights, and the same food on every plate, just portioned differently. Save this for the next 5:30 scramble. Full recipes: link in bio.\n\n#FamilyDinner #MealPrep #Thanksgiving",
+      tiktok:
+        "Seven family-table moves from Thanksgiving week: a backup dinner for when the plan falls apart, one mac batch that covers three nights, and the same food on every plate, just portioned differently. Save this for the next 5:30 scramble. Full recipes: link in bio.\n\n#FamilyDinner #MealPrep #Thanksgiving",
+    },
+  },
 ];
 
 export function findXThoughtCarousel(slug) {
