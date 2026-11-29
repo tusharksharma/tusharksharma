@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T16:41:04.337Z",
+  "lastUpdated": "2026-11-29T16:47:02.713Z",
   "source": "Google Analytics 4 Live Sync (G-10YP1BFG19)",
   "measurementId": "G-10YP1BFG19",
   "ranges": {
@@ -8,38 +8,43 @@
         "activeNow": 1,
         "uniqueVisitors": 3,
         "visitorsDelta": 50,
-        "totalPageviews": 8,
-        "pageviewsDelta": -56,
+        "totalPageviews": 3,
+        "pageviewsDelta": -83,
         "bounceRate": 67,
-        "avgDurationSec": 84
+        "avgDurationSec": 19
       },
       "timeSeries": [
         {
-          "label": "10 PM",
+          "label": "1 AM",
           "visitors": 1,
-          "pageviews": 14
+          "pageviews": 1
         },
         {
-          "label": "9 AM",
+          "label": "12 PM",
           "visitors": 1,
-          "pageviews": 4
+          "pageviews": 1
+        },
+        {
+          "label": "5 PM",
+          "visitors": 1,
+          "pageviews": 1
         }
       ],
       "countries": [
         {
-          "country": "Australia",
-          "countryCode": "AU",
-          "visitors": 1,
-          "pageviews": 14,
-          "percentage": 33,
-          "lat": -33.8688,
-          "lon": 151.2093
-        },
-        {
           "country": "United States",
           "countryCode": "US",
+          "visitors": 2,
+          "pageviews": 2,
+          "percentage": 67,
+          "lat": 37.7749,
+          "lon": -122.4194
+        },
+        {
+          "country": "Denmark",
+          "countryCode": "DK",
           "visitors": 1,
-          "pageviews": 4,
+          "pageviews": 1,
           "percentage": 33,
           "lat": 37.7749,
           "lon": -122.4194
@@ -47,136 +52,96 @@
       ],
       "cities": [
         {
-          "city": "Papillion",
-          "region": "Nebraska",
-          "country": "United States",
-          "countryCode": "US",
+          "city": "Copenhagen",
+          "region": "Capital Region of Denmark",
+          "country": "Denmark",
+          "countryCode": "DK",
           "visitors": 1,
-          "pageviews": 4,
+          "pageviews": 1,
           "percentage": 33,
           "lat": 37.7749,
           "lon": -122.4194
         },
         {
-          "city": "Sydney",
-          "region": "New South Wales",
-          "country": "Australia",
-          "countryCode": "AU",
+          "city": "Springfield",
+          "region": "Illinois",
+          "country": "United States",
+          "countryCode": "US",
           "visitors": 1,
-          "pageviews": 14,
+          "pageviews": 1,
           "percentage": 33,
-          "lat": -33.8688,
-          "lon": 151.2093
+          "lat": 37.7749,
+          "lon": -122.4194
+        },
+        {
+          "city": "Waukesha",
+          "region": "Wisconsin",
+          "country": "United States",
+          "countryCode": "US",
+          "visitors": 1,
+          "pageviews": 1,
+          "percentage": 33,
+          "lat": 37.7749,
+          "lon": -122.4194
         }
       ],
       "topPages": [
         {
           "path": "/",
           "title": "The Split Plate — One Meal. Two Plates.",
-          "views": 4,
-          "visitors": 2,
-          "avgDurationSec": 9,
-          "percentage": 50
-        },
-        {
-          "path": "/cookbook",
-          "title": "Creamis — Power-Ups — The Split Plate",
-          "views": 2,
+          "views": 1,
           "visitors": 1,
           "avgDurationSec": 0,
-          "percentage": 25
+          "percentage": 33
         },
         {
-          "path": "/cookbook",
-          "title": "Power-Ups — The Split Plate",
-          "views": 2,
-          "visitors": 1,
-          "avgDurationSec": 17,
-          "percentage": 25
-        },
-        {
-          "path": "/dinners",
-          "title": "Dinners — The Split Plate",
-          "views": 2,
-          "visitors": 1,
-          "avgDurationSec": 9,
-          "percentage": 25
-        },
-        {
-          "path": "/cookbook",
-          "title": "Desserts — Power-Ups — The Split Plate",
+          "path": "/cookbook/cottage-cheese-protein-waffles",
+          "title": "Cottage Cheese Protein Waffles — The Split Plate",
           "views": 1,
           "visitors": 1,
-          "avgDurationSec": 5,
-          "percentage": 13
+          "avgDurationSec": 0,
+          "percentage": 33
         },
         {
-          "path": "/cookbook",
-          "title": "Power-Ups — Power-Ups — The Split Plate",
+          "path": "/recipes/high-protein-butter-chicken",
+          "title": "High-Protein Weeknight Butter Chicken — The Split Plate",
           "views": 1,
           "visitors": 1,
-          "avgDurationSec": 7,
-          "percentage": 13
-        },
-        {
-          "path": "/cookbook/creamy-chipotle-chicken-ditalini",
-          "title": "Creamy Chipotle Chicken Ditalini — The Split Plate",
-          "views": 1,
-          "visitors": 1,
-          "avgDurationSec": 10,
-          "percentage": 13
-        },
-        {
-          "path": "/cookbook/high-protein-brownie-ice-cream-bowl",
-          "title": "2 Protein Dessert Backups When the Creami Isn't Ready — The Split Plate",
-          "views": 1,
-          "visitors": 1,
-          "avgDurationSec": 38,
-          "percentage": 13
-        },
-        {
-          "path": "/cookbook/white-drop-cookies-n-creme-creami",
-          "title": "Cookies and Cream Protein Ice Cream (Ninja Creami) — The Split Plate",
-          "views": 1,
-          "visitors": 1,
-          "avgDurationSec": 98,
-          "percentage": 13
-        },
-        {
-          "path": "/fan",
-          "title": "In the Hands of the Fan — The Split Plate",
-          "views": 1,
-          "visitors": 1,
-          "avgDurationSec": 14,
-          "percentage": 13
+          "avgDurationSec": 58,
+          "percentage": 33
         }
       ],
       "referrers": [
         {
-          "source": "ig",
+          "source": "chatgpt.com",
           "visitors": 2,
-          "pageviews": 16,
+          "pageviews": 2,
           "percentage": 67
         },
         {
-          "source": "(not set)",
+          "source": "Direct",
           "visitors": 1,
-          "pageviews": 2,
+          "pageviews": 1,
           "percentage": 33
         }
       ],
       "devices": [
         {
-          "name": "Mobile",
+          "name": "Desktop",
           "visitors": 2,
           "percentage": 67
+        },
+        {
+          "name": "Mobile",
+          "visitors": 1,
+          "percentage": 33
         }
       ],
       "browsers": [
         {
-          "name": "Android Webview",
-          "visitors": 1,
-          "percentage": 33
+          "name": "Chrome",
+          "visitors": 2,
+          "percentage": 67
         },
         {
           "name": "Safari",
@@ -186,7 +151,12 @@
       ],
       "operatingSystems": [
         {
-          "name": "Android",
+          "name": "Macintosh",
+          "visitors": 1,
+          "percentage": 33
+        },
+        {
+          "name": "Windows",
           "visitors": 1,
           "percentage": 33
         },
@@ -199,20 +169,15 @@
     },
     "7d": {
       "summary": {
-        "activeNow": 2,
-        "uniqueVisitors": 89,
-        "visitorsDelta": 218,
-        "totalPageviews": 143,
-        "pageviewsDelta": 147,
-        "bounceRate": 83,
-        "avgDurationSec": 263
+        "activeNow": 1,
+        "uniqueVisitors": 65,
+        "visitorsDelta": 132,
+        "totalPageviews": 127,
+        "pageviewsDelta": 159,
+        "bounceRate": 78,
+        "avgDurationSec": 334
       },
       "timeSeries": [
-        {
-          "label": "Nov 21",
-          "visitors": 3,
-          "pageviews": 12
-        },
         {
           "label": "Nov 22",
           "visitors": 8,
@@ -242,6 +207,16 @@
           "label": "Nov 27",
           "visitors": 2,
           "pageviews": 18
+        },
+        {
+          "label": "Nov 28",
+          "visitors": 2,
+          "pageviews": 2
+        },
+        {
+          "label": "Nov 29",
+          "visitors": 1,
+          "pageviews": 1
         }
       ],
       "countries": [
@@ -249,16 +224,16 @@
           "country": "United States",
           "countryCode": "US",
           "visitors": 13,
-          "pageviews": 30,
-          "percentage": 15,
+          "pageviews": 21,
+          "percentage": 20,
           "lat": 37.7749,
           "lon": -122.4194
         },
         {
           "country": "Argentina",
           "countryCode": "AR",
-          "visitors": 3,
-          "pageviews": 3,
+          "visitors": 2,
+          "pageviews": 2,
           "percentage": 3,
           "lat": 37.7749,
           "lon": -122.4194
@@ -268,7 +243,7 @@
           "countryCode": "BR",
           "visitors": 2,
           "pageviews": 2,
-          "percentage": 2,
+          "percentage": 3,
           "lat": -23.5505,
           "lon": -46.6333
         },
@@ -277,7 +252,7 @@
           "countryCode": "DE",
           "visitors": 2,
           "pageviews": 2,
-          "percentage": 2,
+          "percentage": 3,
           "lat": 52.52,
           "lon": 13.405
         },
@@ -286,7 +261,7 @@
           "countryCode": "SG",
           "visitors": 2,
           "pageviews": 2,
-          "percentage": 2,
+          "percentage": 3,
           "lat": 1.3521,
           "lon": 103.8198
         },
@@ -295,7 +270,7 @@
           "countryCode": "AU",
           "visitors": 1,
           "pageviews": 14,
-          "percentage": 1,
+          "percentage": 2,
           "lat": -33.8688,
           "lon": 151.2093
         },
@@ -304,7 +279,7 @@
           "countryCode": "CA",
           "visitors": 1,
           "pageviews": 1,
-          "percentage": 1,
+          "percentage": 2,
           "lat": 43.6532,
           "lon": -79.3832
         },
@@ -313,7 +288,16 @@
           "countryCode": "CN",
           "visitors": 1,
           "pageviews": 1,
-          "percentage": 1,
+          "percentage": 2,
+          "lat": 37.7749,
+          "lon": -122.4194
+        },
+        {
+          "country": "Denmark",
+          "countryCode": "DK",
+          "visitors": 1,
+          "pageviews": 1,
+          "percentage": 2,
           "lat": 37.7749,
           "lon": -122.4194
         },
@@ -322,7 +306,7 @@
           "countryCode": "ID",
           "visitors": 1,
           "pageviews": 1,
-          "percentage": 1,
+          "percentage": 2,
           "lat": 37.7749,
           "lon": -122.4194
         },
@@ -331,7 +315,7 @@
           "countryCode": "CH",
           "visitors": 1,
           "pageviews": 1,
-          "percentage": 1,
+          "percentage": 2,
           "lat": 37.7749,
           "lon": -122.4194
         },
@@ -340,7 +324,7 @@
           "countryCode": "VN",
           "visitors": 1,
           "pageviews": 1,
-          "percentage": 1,
+          "percentage": 2,
           "lat": 37.7749,
           "lon": -122.4194
         }
@@ -353,7 +337,7 @@
           "countryCode": "SG",
           "visitors": 2,
           "pageviews": 2,
-          "percentage": 2,
+          "percentage": 3,
           "lat": 1.3521,
           "lon": 103.8198
         },
@@ -364,7 +348,7 @@
           "countryCode": "DE",
           "visitors": 1,
           "pageviews": 1,
-          "percentage": 1,
+          "percentage": 2,
           "lat": 52.52,
           "lon": 13.405
         },
@@ -375,7 +359,7 @@
           "countryCode": "DE",
           "visitors": 1,
           "pageviews": 0,
-          "percentage": 1,
+          "percentage": 2,
           "lat": 52.52,
           "lon": 13.405
         },
@@ -386,20 +370,9 @@
           "countryCode": "BR",
           "visitors": 1,
           "pageviews": 1,
-          "percentage": 1,
+          "percentage": 2,
           "lat": -23.5505,
           "lon": -46.6333
-        },
-        {
-          "city": "Buenos Aires",
-          "region": "Buenos Aires",
-          "country": "Argentina",
-          "countryCode": "AR",
-          "visitors": 1,
-          "pageviews": 1,
-          "percentage": 1,
-          "lat": 37.7749,
-          "lon": -122.4194
         },
         {
           "city": "Chicago",
@@ -408,9 +381,20 @@
           "countryCode": "US",
           "visitors": 1,
           "pageviews": 1,
-          "percentage": 1,
+          "percentage": 2,
           "lat": 41.8781,
           "lon": -87.6298
+        },
+        {
+          "city": "Copenhagen",
+          "region": "Capital Region of Denmark",
+          "country": "Denmark",
+          "countryCode": "DK",
+          "visitors": 1,
+          "pageviews": 1,
+          "percentage": 2,
+          "lat": 37.7749,
+          "lon": -122.4194
         },
         {
           "city": "Cuartel V",
@@ -419,7 +403,7 @@
           "countryCode": "AR",
           "visitors": 1,
           "pageviews": 1,
-          "percentage": 1,
+          "percentage": 2,
           "lat": 37.7749,
           "lon": -122.4194
         },
@@ -430,7 +414,7 @@
           "countryCode": "AR",
           "visitors": 1,
           "pageviews": 1,
-          "percentage": 1,
+          "percentage": 2,
           "lat": 37.7749,
           "lon": -122.4194
         },
@@ -441,7 +425,7 @@
           "countryCode": "VN",
           "visitors": 1,
           "pageviews": 1,
-          "percentage": 1,
+          "percentage": 2,
           "lat": 37.7749,
           "lon": -122.4194
         },
@@ -452,7 +436,7 @@
           "countryCode": "US",
           "visitors": 1,
           "pageviews": 1,
-          "percentage": 1,
+          "percentage": 2,
           "lat": 37.7749,
           "lon": -122.4194
         },
@@ -463,7 +447,7 @@
           "countryCode": "US",
           "visitors": 1,
           "pageviews": 1,
-          "percentage": 1,
+          "percentage": 2,
           "lat": 40.7128,
           "lon": -74.006
         }
@@ -472,42 +456,26 @@
         {
           "path": "/",
           "title": "The Split Plate — One Meal. Two Plates.",
-          "views": 10,
-          "visitors": 8,
+          "views": 11,
+          "visitors": 9,
           "avgDurationSec": 4,
-          "percentage": 7
+          "percentage": 9
         },
         {
           "path": "/cookbook",
           "title": "Power-Ups — The Split Plate",
-          "views": 5,
-          "visitors": 3,
-          "avgDurationSec": 14,
-          "percentage": 3
+          "views": 3,
+          "visitors": 2,
+          "avgDurationSec": 13,
+          "percentage": 2
         },
         {
           "path": "/cookbook",
           "title": "Creamis — Power-Ups — The Split Plate",
-          "views": 3,
-          "visitors": 2,
-          "avgDurationSec": 3,
-          "percentage": 2
-        },
-        {
-          "path": "/dinners",
-          "title": "Dinners — The Split Plate",
-          "views": 3,
-          "visitors": 2,
-          "avgDurationSec": 7,
-          "percentage": 2
-        },
-        {
-          "path": "/cookbook",
-          "title": "Power-Ups — Power-Ups — The Split Plate",
           "views": 2,
-          "visitors": 2,
-          "avgDurationSec": 11,
-          "percentage": 1
+          "visitors": 1,
+          "avgDurationSec": 19,
+          "percentage": 2
         },
         {
           "path": "/cookbook/creamy-chipotle-chicken-ditalini",
@@ -515,7 +483,7 @@
           "views": 2,
           "visitors": 2,
           "avgDurationSec": 8,
-          "percentage": 1
+          "percentage": 2
         },
         {
           "path": "/cookbook/protein-tiramisu",
@@ -523,15 +491,23 @@
           "views": 2,
           "visitors": 2,
           "avgDurationSec": 0,
-          "percentage": 1
+          "percentage": 2
         },
         {
-          "path": "/recipes/oven-fried-wings-family-finishes",
-          "title": "Oven-Fried Wings with Family Sauce Finishes — The Split Plate",
+          "path": "/dinners",
+          "title": "Dinners — The Split Plate",
           "views": 2,
           "visitors": 1,
-          "avgDurationSec": 5,
-          "percentage": 1
+          "avgDurationSec": 9,
+          "percentage": 2
+        },
+        {
+          "path": "/recipes/high-protein-butter-chicken",
+          "title": "High-Protein Weeknight Butter Chicken — The Split Plate",
+          "views": 2,
+          "visitors": 2,
+          "avgDurationSec": 29,
+          "percentage": 2
         },
         {
           "path": "/cookbook",
@@ -543,140 +519,131 @@
         },
         {
           "path": "/cookbook",
-          "title": "Quick Lunches — Power-Ups — The Split Plate",
+          "title": "Power-Ups — Power-Ups — The Split Plate",
           "views": 1,
           "visitors": 1,
-          "avgDurationSec": 39,
+          "avgDurationSec": 7,
+          "percentage": 1
+        },
+        {
+          "path": "/cookbook/chocolate-peanut-butter-cookie-creami",
+          "title": "Chocolate Peanut Butter Cookie Protein Creami — The Split Plate",
+          "views": 1,
+          "visitors": 1,
+          "avgDurationSec": 109,
           "percentage": 1
         }
       ],
       "referrers": [
         {
           "source": "Direct",
-          "visitors": 21,
-          "pageviews": 29,
-          "percentage": 24
+          "visitors": 20,
+          "pageviews": 20,
+          "percentage": 31
+        },
+        {
+          "source": "chatgpt.com",
+          "visitors": 3,
+          "pageviews": 3,
+          "percentage": 5
         },
         {
           "source": "ig",
           "visitors": 2,
-          "pageviews": 16,
-          "percentage": 2
+          "pageviews": 18,
+          "percentage": 3
         },
         {
           "source": "m.facebook.com",
           "visitors": 2,
           "pageviews": 2,
-          "percentage": 2
-        },
-        {
-          "source": "(not set)",
-          "visitors": 1,
-          "pageviews": 2,
-          "percentage": 1
-        },
-        {
-          "source": "chatgpt.com",
-          "visitors": 1,
-          "pageviews": 1,
-          "percentage": 1
-        },
-        {
-          "source": "google",
-          "visitors": 1,
-          "pageviews": 2,
-          "percentage": 1
+          "percentage": 3
         },
         {
           "source": "youtube.com",
           "visitors": 1,
           "pageviews": 6,
-          "percentage": 1
+          "percentage": 2
         }
       ],
       "devices": [
         {
           "name": "Desktop",
           "visitors": 21,
-          "percentage": 24
+          "percentage": 32
         },
         {
           "name": "Mobile",
           "visitors": 7,
-          "percentage": 8
+          "percentage": 11
         }
       ],
       "browsers": [
         {
           "name": "Chrome",
           "visitors": 20,
-          "percentage": 22
+          "percentage": 31
         },
         {
           "name": "Safari",
           "visitors": 5,
-          "percentage": 6
+          "percentage": 8
         },
         {
           "name": "Android Webview",
           "visitors": 1,
-          "percentage": 1
+          "percentage": 2
         },
         {
           "name": "Mozilla Compatible Agent",
           "visitors": 1,
-          "percentage": 1
+          "percentage": 2
         },
         {
           "name": "Opera",
           "visitors": 1,
-          "percentage": 1
+          "percentage": 2
         }
       ],
       "operatingSystems": [
         {
           "name": "Windows",
           "visitors": 18,
-          "percentage": 20
+          "percentage": 28
         },
         {
           "name": "IOS",
           "visitors": 5,
-          "percentage": 6
+          "percentage": 8
         },
         {
           "name": "Android",
           "visitors": 2,
-          "percentage": 2
+          "percentage": 3
         },
         {
           "name": "Macintosh",
           "visitors": 2,
-          "percentage": 2
+          "percentage": 3
         },
         {
           "name": "Linux",
           "visitors": 1,
-          "percentage": 1
+          "percentage": 2
         }
       ]
     },
     "30d": {
       "summary": {
         "activeNow": 4,
-        "uniqueVisitors": 182,
-        "visitorsDelta": 69,
-        "totalPageviews": 430,
-        "pageviewsDelta": -38,
+        "uniqueVisitors": 180,
+        "visitorsDelta": 61,
+        "totalPageviews": 418,
+        "pageviewsDelta": -40,
         "bounceRate": 73,
-        "avgDurationSec": 158
+        "avgDurationSec": 162
       },
       "timeSeries": [
-        {
-          "label": "Oct 29",
-          "visitors": 8,
-          "pageviews": 15
-        },
         {
           "label": "Oct 30",
           "visitors": 4,
@@ -821,15 +788,25 @@
           "label": "Nov 27",
           "visitors": 2,
           "pageviews": 18
+        },
+        {
+          "label": "Nov 28",
+          "visitors": 2,
+          "pageviews": 2
+        },
+        {
+          "label": "Nov 29",
+          "visitors": 1,
+          "pageviews": 1
         }
       ],
       "countries": [
         {
           "country": "United States",
           "countryCode": "US",
-          "visitors": 83,
-          "pageviews": 297,
-          "percentage": 46,
+          "visitors": 80,
+          "pageviews": 284,
+          "percentage": 44,
           "lat": 37.7749,
           "lon": -122.4194
         },
@@ -856,7 +833,7 @@
           "countryCode": "BR",
           "visitors": 10,
           "pageviews": 10,
-          "percentage": 5,
+          "percentage": 6,
           "lat": -23.5505,
           "lon": -46.6333
         },
@@ -962,18 +939,7 @@
           "country": "United States",
           "countryCode": "US",
           "visitors": 5,
-          "pageviews": 41,
-          "percentage": 3,
-          "lat": 37.7749,
-          "lon": -122.4194
-        },
-        {
-          "city": "San Francisco",
-          "region": "California",
-          "country": "United States",
-          "countryCode": "US",
-          "visitors": 5,
-          "pageviews": 45,
+          "pageviews": 37,
           "percentage": 3,
           "lat": 37.7749,
           "lon": -122.4194
@@ -1017,7 +983,7 @@
           "country": "United States",
           "countryCode": "US",
           "visitors": 4,
-          "pageviews": 45,
+          "pageviews": 44,
           "percentage": 2,
           "lat": 37.7749,
           "lon": -122.4194
@@ -1040,6 +1006,17 @@
           "countryCode": "US",
           "visitors": 3,
           "pageviews": 3,
+          "percentage": 2,
+          "lat": 37.7749,
+          "lon": -122.4194
+        },
+        {
+          "city": "San Francisco",
+          "region": "California",
+          "country": "United States",
+          "countryCode": "US",
+          "visitors": 3,
+          "pageviews": 39,
           "percentage": 2,
           "lat": 37.7749,
           "lon": -122.4194
@@ -1071,10 +1048,10 @@
         {
           "path": "/",
           "title": "The Split Plate — One Meal. Two Plates.",
-          "views": 71,
-          "visitors": 41,
-          "avgDurationSec": 28,
-          "percentage": 17
+          "views": 66,
+          "visitors": 38,
+          "avgDurationSec": 30,
+          "percentage": 16
         },
         {
           "path": "/dinners",
@@ -1082,30 +1059,30 @@
           "views": 32,
           "visitors": 8,
           "avgDurationSec": 11,
-          "percentage": 7
+          "percentage": 8
         },
         {
           "path": "/cookbook",
           "title": "Power-Ups — The Split Plate",
-          "views": 31,
+          "views": 30,
           "visitors": 9,
-          "avgDurationSec": 7,
+          "avgDurationSec": 8,
           "percentage": 7
         },
         {
           "path": "/recipes/high-protein-butter-chicken",
           "title": "High-Protein Weeknight Butter Chicken — The Split Plate",
-          "views": 19,
-          "visitors": 5,
-          "avgDurationSec": 285,
-          "percentage": 4
+          "views": 20,
+          "visitors": 6,
+          "avgDurationSec": 272,
+          "percentage": 5
         },
         {
           "path": "/cookbook",
           "title": "Creamis — Power-Ups — The Split Plate",
-          "views": 13,
+          "views": 12,
           "visitors": 7,
-          "avgDurationSec": 16,
+          "avgDurationSec": 18,
           "percentage": 3
         },
         {
@@ -1141,49 +1118,43 @@
           "percentage": 1
         },
         {
-          "path": "/recipes/oven-fried-wings-family-finishes",
-          "title": "Oven-Fried Wings with Family Sauce Finishes — The Split Plate",
-          "views": 6,
-          "visitors": 5,
-          "avgDurationSec": 35,
+          "path": "/cookbook",
+          "title": "Desserts — Power-Ups — The Split Plate",
+          "views": 5,
+          "visitors": 2,
+          "avgDurationSec": 2,
           "percentage": 1
         }
       ],
       "referrers": [
         {
           "source": "Direct",
-          "visitors": 141,
-          "pageviews": 240,
-          "percentage": 77
+          "visitors": 142,
+          "pageviews": 238,
+          "percentage": 79
         },
         {
           "source": "chatgpt.com",
-          "visitors": 15,
-          "pageviews": 32,
-          "percentage": 8
+          "visitors": 17,
+          "pageviews": 34,
+          "percentage": 9
         },
         {
           "source": "google",
           "visitors": 7,
-          "pageviews": 102,
+          "pageviews": 95,
           "percentage": 4
         },
         {
           "source": "m.facebook.com",
-          "visitors": 7,
-          "pageviews": 7,
-          "percentage": 4
+          "visitors": 4,
+          "pageviews": 4,
+          "percentage": 2
         },
         {
           "source": "youtube.com",
-          "visitors": 5,
-          "pageviews": 12,
-          "percentage": 3
-        },
-        {
-          "source": "ig",
           "visitors": 4,
-          "pageviews": 18,
+          "pageviews": 11,
           "percentage": 2
         },
         {
@@ -1193,39 +1164,45 @@
           "percentage": 2
         },
         {
-          "source": "(not set)",
+          "source": "ig",
+          "visitors": 3,
+          "pageviews": 19,
+          "percentage": 2
+        },
+        {
+          "source": "duckduckgo",
           "visitors": 1,
-          "pageviews": 2,
+          "pageviews": 4,
           "percentage": 1
         }
       ],
       "devices": [
         {
           "name": "Desktop",
-          "visitors": 145,
-          "percentage": 80
+          "visitors": 146,
+          "percentage": 81
         },
         {
           "name": "Mobile",
-          "visitors": 37,
-          "percentage": 20
+          "visitors": 34,
+          "percentage": 19
         }
       ],
       "browsers": [
         {
           "name": "Chrome",
-          "visitors": 138,
-          "percentage": 76
+          "visitors": 140,
+          "percentage": 78
         },
         {
           "name": "Safari",
-          "visitors": 20,
+          "visitors": 19,
           "percentage": 11
         },
         {
           "name": "(not set)",
-          "visitors": 15,
-          "percentage": 8
+          "visitors": 13,
+          "percentage": 7
         },
         {
           "name": "Android Webview",
@@ -1233,13 +1210,13 @@
           "percentage": 1
         },
         {
-          "name": "Edge",
+          "name": "Mozilla Compatible Agent",
           "visitors": 2,
           "percentage": 1
         },
         {
-          "name": "Mozilla Compatible Agent",
-          "visitors": 2,
+          "name": "Edge",
+          "visitors": 1,
           "percentage": 1
         }
       ],
@@ -1251,8 +1228,8 @@
         },
         {
           "name": "IOS",
-          "visitors": 22,
-          "percentage": 12
+          "visitors": 19,
+          "percentage": 11
         },
         {
           "name": "Android",
@@ -1266,8 +1243,8 @@
         },
         {
           "name": "Macintosh",
-          "visitors": 11,
-          "percentage": 6
+          "visitors": 12,
+          "percentage": 7
         },
         {
           "name": "Linux",
