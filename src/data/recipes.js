@@ -16628,6 +16628,297 @@ const recipes = [
           "Inventory 870 package: Lazy But Getting Jacked Thanksgiving. Video: 870-Lazy-But-Getting-Jacked-Thanksgiving.mp4.",
           "Adult plate: \u2248413 cal / 39g protein / 38g carbs / 10g fat (1.5 servings Hormel turkey breast & gravy + 1/4 batch Protein Mashed Popcorn + 1/3 batch Crispy Potato Skins). Verified tags: @hormelfoods @good_culture."
       ]
+  },
+  {
+    id: 87,
+    slug: "thanksgiving-leftover-turkey-quesadillas",
+    title: "Thanksgiving Leftover Turkey Quesadillas",
+    subtitle: "Crispy Carb Balance Quesadillas with Velveeta Shreds & 4:1 Chipotle Gravy Dip",
+    prepTime: "15 mins",
+    servings: "7 Quesadillas (Adults: 1 2/3 · Kids: 1)",
+    adultCalories: 320,
+    adultProtein: "31g",
+    kidCalories: 192,
+    kidProtein: "19g",
+    image: "/images/thanksgiving-leftover-turkey-quesadillas/hero-polished.webp",
+    video: "/videos/thanksgiving-leftover-turkey-quesadillas/875-Thanksgiving-Leftover-Turkey-Quesadillas.mp4",
+    tags: ["Turkey", "Thanksgiving Leftovers", "Quesadillas", "15-Minute Dinner", "Family Split"],
+    description: "The easiest way to turn leftover Thanksgiving turkey breast and gravy into a crispy, cheesy next-day dinner the whole house devours. Shred 8 oz of cooked roast turkey breast, divide it with 4 oz of Velveeta shreds across 7 Mission Carb Balance tortillas, griddle each folded quesadilla in 1 teaspoon of avocado oil until golden, and stir 4 parts leftover gravy with 1 part chipotle sauce for dipping.",
+    adultModification: "1 2/3 quesadillas (1.66 of the 7-quesadilla batch: ~320 calories, 31g protein before dip) served with the 4:1 chipotle-spiked leftover gravy for dunking.",
+    kidModification: "1 quesadilla sliced into triangles (~192 calories, 19g protein before dip) served with mild leftover gravy or a side of fruit.",
+    ingredients: [
+      "8 oz cooked leftover roast turkey breast, shredded (333 cal, 68.3g protein — USDA FDC 171496)",
+      "4 oz Velveeta shreds (240 cal, 20g protein)",
+      "7 Mission Carb Balance Soft Taco flour tortillas (490 cal, 42g protein — 70 cal, 6g protein each)",
+      "7 tsp avocado oil — 1 tsp per tortilla for griddling (280 cal, 0g protein)",
+      "Leftover Thanksgiving gravy + chipotle sauce, mixed 4 to 1 by volume (4 parts gravy : 1 part chipotle sauce) for dipping"
+    ],
+    instructions: [
+      "Shred 8 oz of cooked leftover roast turkey breast into bite-sized strands.",
+      "Lay out 7 Mission Carb Balance flour tortillas, divide the 8 oz shredded turkey and 4 oz Velveeta shreds evenly across one half of each tortilla, and fold all 7 in half.",
+      "Heat a skillet or griddle over medium heat and cook the folded quesadillas using 1 teaspoon of avocado oil per tortilla, flipping once golden brown until both sides are crisp and the cheese is melted inside.",
+      "In a small bowl or ramekin, stir together 4 parts warmed leftover Thanksgiving gravy with 1 part chipotle sauce (a 4:1 ratio by volume).",
+      "Split the 7-quesadilla batch (1,343 calories and 130.3g protein total before dip): plate 1 2/3 quesadillas per adult (~320 calories, 31g protein) with the chipotle gravy dip, and slice 1 quesadilla per kid (~192 calories, 19g protein)."
+    ],
+    proTips: [
+      "One single folded quesadilla is ~192 calories and 18.6g protein (1/7 of the 1,343-cal / 130.3g-protein batch before dip), so scaling up or down is pure arithmetic: 1 2/3 quesadillas is ~320 cal and 31g protein, and 2 full quesadillas is ~384 cal and 37g protein.",
+      "Keep a small ramekin of plain warm gravy undefeated for younger kids before stirring the chipotle sauce into the adult dipping gravy."
+    ],
+    gallery: [
+      {
+        image: "/images/thanksgiving-leftover-turkey-quesadillas/hero-polished.webp",
+        title: "Thanksgiving Leftover Turkey Quesadillas",
+        caption: "Crispy griddled turkey-and-Velveeta quesadillas served with a 4:1 chipotle gravy dunking bowl (~320 calories and 31g protein for the 1 2/3-quesadilla adult portion before dip)."
+      },
+      {
+        image: "/images/thanksgiving-leftover-turkey-quesadillas/shred-leftover-turkey-breast.webp",
+        title: "Shred 8 oz Leftover Turkey Breast",
+        caption: "Pull 8 oz of cooked roast turkey breast into fine shreds so it warms quickly and melts cleanly into the cheese."
+      },
+      {
+        image: "/images/thanksgiving-leftover-turkey-quesadillas/load-turkey-and-velveeta.webp",
+        title: "Divide Across 7 Carb Balance Tortillas",
+        caption: "Fill 7 Mission Carb Balance tortillas with the 8 oz shredded turkey and 4 oz Velveeta shreds, then fold in half."
+      },
+      {
+        image: "/images/thanksgiving-leftover-turkey-quesadillas/griddle-carb-balance-quesadillas.webp",
+        title: "Griddle in 1 tsp Avocado Oil Each",
+        caption: "Crisp the folded quesadillas on a hot skillet using 1 tsp avocado oil per tortilla (7 tsp total across the batch)."
+      },
+      {
+        image: "/images/thanksgiving-leftover-turkey-quesadillas/chipotle-gravy-dip.webp",
+        title: "4:1 Leftover Gravy to Chipotle Sauce",
+        caption: "Stir 1 part chipotle sauce into 4 parts warm leftover gravy for a smoky, savory dunking sauce."
+      },
+      {
+        image: "/images/thanksgiving-leftover-turkey-quesadillas/adult-and-kid-split.webp",
+        title: "Adult & Kid Portions from One Batch",
+        caption: "Adults get 1 2/3 quesadillas (~320 cal, 31g protein before dip); kids get 1 sliced quesadilla (~192 cal, 19g protein)."
+      }
+    ],
+    socialCarousel: [
+      {
+        type: "cover",
+        eyebrow: "Next-Day Thanksgiving Upgrade",
+        title: "Leftover Turkey Quesadillas",
+        subtitle: "Crispy Carb Balance Tortillas · Velveeta · 4:1 Chipotle Gravy",
+        hook: "Turn leftover turkey breast and gravy into crispy griddled quesadillas — ~320 calories and 31g protein for the adult portion.",
+        stats: ["~320 Cal", "31g Protein", "7 Quesadillas"],
+        image: "/images/thanksgiving-leftover-turkey-quesadillas/hero-polished.webp"
+      },
+      {
+        type: "step",
+        stepNumber: 1,
+        eyebrow: "Step 1 · Fill 7 Tortillas",
+        title: "8 oz Shredded Turkey + 4 oz Velveeta",
+        body: "Shred 8 oz of leftover cooked turkey breast (333 cal, 68.3g P) and divide it with 4 oz Velveeta shreds (240 cal, 20g P) across 7 Mission Carb Balance tortillas (70 cal, 6g P each).",
+        callout: "Fold all 7 tortillas in half so they're ready for the griddle.",
+        image: "/images/thanksgiving-leftover-turkey-quesadillas/load-turkey-and-velveeta.webp"
+      },
+      {
+        type: "step",
+        stepNumber: 2,
+        eyebrow: "Step 2 · Crisp on the Griddle",
+        title: "1 tsp Avocado Oil Per Tortilla",
+        body: "Cook the 7 folded quesadillas over medium heat using 1 teaspoon of avocado oil per tortilla (7 tsp / 280 cal total), flipping when golden brown.",
+        callout: "Measuring 1 tsp oil per tortilla keeps the batch macro math exact while giving every tortilla a blistered crunch.",
+        image: "/images/thanksgiving-leftover-turkey-quesadillas/griddle-carb-balance-quesadillas.webp"
+      },
+      {
+        type: "step",
+        stepNumber: 3,
+        eyebrow: "Step 3 · The 4:1 Dunking Sauce",
+        title: "4 Parts Leftover Gravy : 1 Part Chipotle",
+        body: "Warm your leftover Thanksgiving gravy and stir in chipotle sauce at a 4-to-1 ratio by volume for dipping.",
+        callout: "Smoky chipotle wakes up rich Thanksgiving gravy in 10 seconds flat.",
+        image: "/images/thanksgiving-leftover-turkey-quesadillas/chipotle-gravy-dip.webp"
+      },
+      {
+        type: "split",
+        eyebrow: "7-Quesadilla Batch Split",
+        title: "Full Batch: 1,343 Cal · 130.3g Protein",
+        subtitle: "Before optional gravy dip (1 quesadilla = ~192 cal, 18.6g P)",
+        leftTitle: "Adult Portion (1 2/3 Quesadillas)",
+        leftStats: "~320 Cal · 31g Protein",
+        leftItems: [
+          "1.66 quesadillas sliced into wedges",
+          "Served with 4:1 chipotle gravy dip"
+        ],
+        rightTitle: "Kid Portion (1 Quesadilla)",
+        rightStats: "~192 Cal · 19g Protein",
+        rightItems: [
+          "1 whole quesadilla cut into triangles",
+          "Mild gravy or fruit on the side"
+        ],
+        image: "/images/thanksgiving-leftover-turkey-quesadillas/adult-and-kid-split.webp"
+      },
+      {
+        type: "proTip",
+        eyebrow: "Leftover Math",
+        title: "Why Quesadillas Beat Cold Turkey Sandwiches",
+        body: "Shredded turkey breast can feel dry on day two, but sealing it inside a crispy oiled tortilla with melted Velveeta and dunking into warm chipotle gravy brings all the moisture back.",
+        tips: [
+          "Each single quesadilla is ~192 calories and 19g protein before dip — grab 2 full quesadillas if you want ~384 calories and 37g protein.",
+          "Pull a small cup of plain gravy aside for the kids before mixing in the chipotle sauce."
+        ],
+        image: "/images/thanksgiving-leftover-turkey-quesadillas/shred-leftover-turkey-breast.webp"
+      },
+      {
+        type: "cta",
+        eyebrow: "Save For Thanksgiving Leftovers",
+        title: "Full Recipe on TheSplitPlate.com",
+        body: "Get the complete 7-quesadilla batch math, adult vs. kid portions, and step-by-step video on the site.",
+        ctaText: "thesplitplate.com/recipe/thanksgiving-leftover-turkey-quesadillas",
+        image: "/images/thanksgiving-leftover-turkey-quesadillas/hero-polished.webp"
+      }
+    ]
+  },
+  {
+    id: 88,
+    slug: "crispy-corn-cheese-birria-tacos",
+    title: "Crispy Corn & Cheese Taco Shells with Birria",
+    subtitle: "8 Baked Corn-and-Cheese Rounds Loaded Flat with Birria Chicken & 0% Greek Yogurt Crema",
+    prepTime: "25 mins",
+    servings: "8 Rounds (3 Adults + 2 Kids · Logged in 4 Batch Shares)",
+    adultCalories: 359,
+    adultProtein: "35.5g",
+    kidCalories: 260,
+    kidProtein: "18g",
+    image: "/images/crispy-corn-cheese-birria-tacos/hero-polished.webp",
+    video: "/videos/crispy-corn-cheese-birria-tacos/883-Crispy-Corn-Cheese-Birria-Tacos.mp4",
+    tags: ["Chicken", "Birria", "Sheet Pan", "High Protein", "Family Split"],
+    description: "No tortillas required: drain canned sweet corn and pat it bone-dry, shape it into 8 flat rounds on a parchment-lined sheet pan, blanket with grated mozzarella and extra-sharp cheddar, and bake at 425°F for 15 minutes until lacy and golden around the edges. Instead of folding, serve the crispy corn-and-cheese rounds flat like open-faced shells topped with cilantro-lime FAGE 0% Greek yogurt crema, warmed bettergoods Birria Flavored Chicken, pickled onions, and Herdez Avocado Hot Sauce.",
+    adultModification: "2 crispy baked corn-and-cheese rounds served flat and loaded with cilantro-lime Greek yogurt crema, warmed birria chicken, pickled red onions, and Herdez Avocado Hot Sauce (MacroFactor logged the 4 core batch ingredients in 4 equal 1/4-batch shares at 359 calories, 35.5g protein, 22.6g carbs, 15.8g fat, and 3g fiber per share).",
+    kidModification: "1 crispy baked corn-and-cheese round served flat on a divided plate with warmed birria chicken on the side, a ramekin of mild yogurt crema, and a toasted roll (batch feeds 3 adults at 2 rounds each + 2 kids at 1 round each = 8 rounds total).",
+    ingredients: [
+      "6 label servings Great Value Golden Sweet Whole Kernel Corn (750g as entered in MacroFactor), drained and patted very dry",
+      "4 oz (113.4g) low-moisture part-skim mozzarella, freshly grated",
+      "56g Great Value extra-sharp cheddar cheese, freshly grated",
+      "320g bettergoods Birria Flavored Chicken, warmed per package directions",
+      "150g FAGE Total 0% Greek yogurt (for the crema)",
+      "1 tbsp lime juice, 1/4 tsp garlic powder, pinch of salt, and chopped fresh cilantro (stirred into the yogurt crema)",
+      "Toppings & kid side: pickled red onions and Herdez Avocado Hot Sauce (adults); toasted rolls (kids)"
+    ],
+    instructions: [
+      "Heat your oven to 425°F and line a sheet pan with parchment paper.",
+      "Drain the canned sweet corn thoroughly and pat it very dry with paper towels, then spread and pat the corn into 8 thin, even rounds on the parchment.",
+      "Mix 4 oz (113.4g) grated low-moisture part-skim mozzarella with 56g grated extra-sharp cheddar and scatter the cheese blend evenly over all 8 corn rounds.",
+      "Bake at 425°F for 15 minutes until the cheese melts through the corn and the outer edges turn golden brown and lacy.",
+      "While the rounds bake, warm 320g bettergoods Birria Flavored Chicken according to the package, and stir together 150g FAGE 0% Greek yogurt with 1 tbsp lime juice, 1/4 tsp garlic powder, a pinch of salt, and chopped cilantro.",
+      "Serve flat (do not fold): give each of the 3 adults 2 rounds topped with crema, birria chicken, pickled onions, and Herdez Avocado Hot Sauce; give each of the 2 kids 1 flat round with birria chicken on the side, a small dip cup of crema, and a toasted roll."
+    ],
+    proTips: [
+      "Macro transparency: MacroFactor logged the core batch (6 servings corn, 4 oz mozzarella, 56g extra-sharp cheddar, 320g birria chicken, and 150g FAGE 0% yogurt) divided into 4 equal shares at 359 calories and 35.5g protein per 1/4 batch. Across the 8 rounds (6 adult rounds + 2 kid rounds), each 2-round adult plate is 1/4 of the shells plus its share of chicken and crema, while the kids' toasted rolls are additional.",
+      "Patting the drained corn dry before it hits the parchment is the secret to getting crispy, cohesive cheese edges that lift cleanly off the sheet pan with a spatula."
+    ],
+    gallery: [
+      {
+        image: "/images/crispy-corn-cheese-birria-tacos/hero-polished.webp",
+        title: "Crispy Corn & Cheese Taco Shells with Birria",
+        caption: "Adult plate with 2 loaded open-faced corn-and-cheese rounds alongside the kid tray with 1 flat round, birria chicken on the side, crema, and a toasted roll."
+      },
+      {
+        image: "/images/crispy-corn-cheese-birria-tacos/eight-corn-rounds.webp",
+        title: "Pat Drained Corn into 8 Flat Rounds",
+        caption: "Drain and thoroughly dry the sweet corn, then shape into 8 even rounds on a parchment-lined sheet pan."
+      },
+      {
+        image: "/images/crispy-corn-cheese-birria-tacos/mozzarella-and-sharp-cheddar.webp",
+        title: "Blanket with Mozzarella & Extra-Sharp Cheddar",
+        caption: "Cover the 8 corn rounds with 4 oz grated part-skim mozzarella and 56g grated extra-sharp cheddar."
+      },
+      {
+        image: "/images/crispy-corn-cheese-birria-tacos/baked-golden-corn-shells.webp",
+        title: "Bake 15 Minutes at 425°F",
+        caption: "Bake at 425°F for 15 minutes until the cheese fuses the corn into crispy, golden-edged rounds."
+      },
+      {
+        image: "/images/crispy-corn-cheese-birria-tacos/crema-and-birria-chicken.webp",
+        title: "Top Flat with Crema & Birria Chicken",
+        caption: "Spread cilantro-lime FAGE 0% Greek yogurt crema over the flat shells and pile on warmed bettergoods Birria Flavored Chicken."
+      },
+      {
+        image: "/images/crispy-corn-cheese-birria-tacos/loaded-open-faced-shell.webp",
+        title: "Finish with Pickled Onions & Avocado Hot Sauce",
+        caption: "Crown the adult rounds with pickled red onions and Herdez Avocado Hot Sauce and lift right off the plate."
+      }
+    ],
+    socialCarousel: [
+      {
+        type: "cover",
+        eyebrow: "Viral Sheet-Pan Taco Hack",
+        title: "Crispy Corn & Cheese Birria Shells",
+        subtitle: "8 Baked Corn-and-Cheese Rounds · Birria Chicken · 0% Yogurt Crema",
+        hook: "Bake sweet corn and grated cheese at 425°F into crispy golden rounds, then load them flat with birria chicken — 359 calories and 35.5g protein per 1/4 batch.",
+        stats: ["359 Cal", "35.5g Protein", "425°F · 15m"],
+        image: "/images/crispy-corn-cheese-birria-tacos/hero-polished.webp"
+      },
+      {
+        type: "step",
+        stepNumber: 1,
+        eyebrow: "Step 1 · Shape 8 Rounds",
+        title: "Dry the Corn & Blanket with Cheese",
+        body: "Drain 6 label servings of sweet kernel corn, pat very dry, and form 8 thin rounds on parchment. Top evenly with 4 oz (113.4g) grated part-skim mozzarella and 56g grated extra-sharp cheddar.",
+        callout: "Dry corn = crispy lacy cheese edges instead of steamed kernels.",
+        image: "/images/crispy-corn-cheese-birria-tacos/mozzarella-and-sharp-cheddar.webp"
+      },
+      {
+        type: "step",
+        stepNumber: 2,
+        eyebrow: "Step 2 · Sheet-Pan Bake",
+        title: "Bake at 425°F for 15 Minutes",
+        body: "Bake at 425°F for 15 minutes until the edges turn deep golden brown and the melted cheese binds each corn round into a sturdy flat shell.",
+        callout: "Let the rounds cool on the parchment for 1–2 minutes so they firm up and lift cleanly.",
+        image: "/images/crispy-corn-cheese-birria-tacos/baked-golden-corn-shells.webp"
+      },
+      {
+        type: "step",
+        stepNumber: 3,
+        eyebrow: "Step 3 · Crema & Birria Chicken",
+        title: "Serve Flat & Load Up",
+        body: "Stir 150g FAGE 0% Greek yogurt with 1 tbsp lime juice, 1/4 tsp garlic powder, salt, and cilantro. Serve the rounds flat and top with crema, 320g warmed bettergoods Birria Flavored Chicken, pickled onions, and Herdez Avocado Hot Sauce.",
+        callout: "Serving them open-faced like tostadas holds way more birria chicken without cracking.",
+        image: "/images/crispy-corn-cheese-birria-tacos/loaded-open-faced-shell.webp"
+      },
+      {
+        type: "split",
+        eyebrow: "8 Rounds for 3 Adults + 2 Kids",
+        title: "359 Cal · 35.5g Protein (Per 1/4 Batch)",
+        subtitle: "22.6g Carbs · 15.8g Fat · 3g Fiber as logged in MacroFactor",
+        leftTitle: "Adult Plate (2 Flat Rounds)",
+        leftStats: "359 Cal · 35.5g Protein (1/4 Batch)",
+        leftItems: [
+          "2 crispy corn-and-cheese rounds served flat",
+          "Loaded with crema, birria chicken, pickled onions & avocado hot sauce"
+        ],
+        rightTitle: "Kid Plate (1 Flat Round + Roll)",
+        rightStats: "1 Round + Deconstructed Sides",
+        rightItems: [
+          "1 flat corn-and-cheese round + crema dip cup",
+          "Warmed birria chicken on the side + toasted roll (roll additional)"
+        ],
+        image: "/images/crispy-corn-cheese-birria-tacos/hero-polished.webp"
+      },
+      {
+        type: "proTip",
+        eyebrow: "Sheet-Pan Tips",
+        title: "How to Get Crisp, Liftable Rounds",
+        body: "Mozzarella gives you the stretch that holds the corn kernels together, while extra-sharp cheddar gives you the crispy browned lace around the rim.",
+        tips: [
+          "Blot the drained corn with paper towels before shaping the 8 rounds on parchment.",
+          "Keep the kids' rounds plain and serve the birria chicken and yogurt crema on the side so everyone builds their own bite."
+        ],
+        image: "/images/crispy-corn-cheese-birria-tacos/eight-corn-rounds.webp"
+      },
+      {
+        type: "cta",
+        eyebrow: "Save For Taco Night",
+        title: "Full Recipe on TheSplitPlate.com",
+        body: "Grab the exact MacroFactor ingredient weights, oven timing, and family plating split on the site.",
+        ctaText: "thesplitplate.com/recipe/crispy-corn-cheese-birria-tacos",
+        image: "/images/crispy-corn-cheese-birria-tacos/hero-polished.webp"
+      }
+    ]
   }
 ];
 

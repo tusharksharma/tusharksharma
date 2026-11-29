@@ -1213,5 +1213,30 @@
     "initialMainPostDate": "2026-11-27",
     "initialMainCreatedAt": "2026-11-27",
     "firstAddedAt": "2026-11-27"
+  },
+  "breakfast-in-a-pinch-bagel": {
+    "initialMainPostDate": null,
+    "initialMainCreatedAt": "2026-11-29",
+    "firstAddedAt": "2026-11-29"
+  },
+  "microwave-bagel-sando": {
+    "initialMainPostDate": null,
+    "initialMainCreatedAt": "2026-11-29",
+    "firstAddedAt": "2026-11-29"
+  },
+  "thanksgiving-leftover-turkey-quesadillas": {
+    "initialMainPostDate": null,
+    "initialMainCreatedAt": "2026-11-29",
+    "firstAddedAt": "2026-11-29"
+  },
+  "crispy-corn-cheese-birria-tacos": {
+    "initialMainPostDate": null,
+    "initialMainCreatedAt": "2026-11-29",
+    "firstAddedAt": "2026-11-29"
+  },
+  "maggi-noodles-and-steak": {
+    "initialMainPostDate": null,
+    "initialMainCreatedAt": "2026-11-29",
+    "firstAddedAt": "2026-11-29"
   }
 }
