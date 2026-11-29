@@ -1696,283 +1696,460 @@ export const sauces = [
 
 export const breakfasts = [
   {
-    id: "breakfast-in-a-pinch-bagel",
-    title: "Breakfast in a Pinch",
-    subtitle: "Open-Faced ROYO Bagel with Laughing Cow & Organic Black Forest Ham",
-    category: "Breakfast",
-    prepTime: "2 mins",
-    servings: "1 Bagel (2 Open-Faced Halves)",
-    calories: 210,
-    protein: "28g",
-    carbs: "33g",
-    fat: "5g",
-    image: "/images/breakfast-in-a-pinch-bagel/hero-polished.webp",
-    video: "/videos/breakfast-in-a-pinch-bagel/871-Breakfast-in-a-Pinch-Bagel.mp4",
-    tags: ["Breakfast", "High Protein", "No Cook", "2-Minute Meal", "3 Ingredients"],
-    description: "When the morning is chaos and you have two minutes flat: split one ROYO plain bagel, spread one Laughing Cow wedge onto each half, and layer two slices of organic Black Forest ham on each side (four slices total). Both open-faced halves together come in around 210 calories and 28g of protein with zero stove time.",
-    ingredients: [
+    "id": "breakfast-in-a-pinch-bagel",
+    "title": "Breakfast in a Pinch",
+    "tagline": "No-cook 2-minute open-faced breakfast: split 1 ROYO plain bagel, spread 1 Laughing Cow wedge onto each half, and layer 2 slices of 365 Organic Black Forest ham on each half (4 slices total) for \u2248210 calories and 28g protein.",
+    "heroImage": "/images/breakfast-in-a-pinch-bagel/hero-polished.webp",
+    "prepImage": "/images/breakfast-in-a-pinch-bagel/spread-laughing-cow.webp",
+    "prepImageCaption": "One split ROYO plain bagel spread with 2 Laughing Cow wedges (1 per half) and layered with 4 slices of 365 Organic Black Forest Uncured Ham (2 per half).",
+    "video": "/videos/breakfast-in-a-pinch-bagel/871-Breakfast-in-a-Pinch-Bagel.mp4",
+    "videoPoster": "/images/breakfast-in-a-pinch-bagel/hero-polished.webp",
+    "calories": 210,
+    "caloriesPerServing": 210,
+    "protein": 28,
+    "proteinPerServing": 28,
+    "servings": 1,
+    "servingSize": "Both open-faced bagel halves together (1 whole ROYO bagel + 2 wedges + 4 slices ham)",
+    "time": "2 min",
+    "flavorProfile": "Creamy, savory, smoky deli-ham comfort on a high-fiber bagel",
+    "bestFor": [
+      "Breakfast",
+      "High protein",
+      "No-cook",
+      "2-minute pinch meal"
+    ],
+    "useThisWhen": "You have two minutes before walking out the door and want ~28g of protein for ~210 calories with zero cooking or cleanup.",
+    "flavorTarget": "Tangy, spreadable Laughing Cow cheese and smoky organic Black Forest ham stacked double on both halves of a ROYO bagel.",
+    "coreRatio": "1 split ROYO Plain Bagel + 2 Laughing Cow wedges (1 per half) + 4 slices 365 Organic Black Forest Ham (2 per half).",
+    "splitNote": {
+      "adult": "Eat both open-faced halves together for the full serving: \u2248210 calories (213 cal exact) and 28g protein (27.6g exact).",
+      "kid": "1 open-faced half (1/2 ROYO bagel + 1 Laughing Cow wedge + 2 slices ham) sliced in half for \u2248105 calories and 14g protein."
+    },
+    "ingredients": [
       "1 ROYO Plain Bagel, split (70 cal, 9g protein)",
-      "2 The Laughing Cow creamy light wedges — 1 wedge per half (50 cal, 4g protein combined)",
-      "4 slices 365 Whole Foods Organic Black Forest Uncured Ham — 2 slices per half (~1 1/3 label servings: ~93 cal, 14.6g protein)"
+      "2 The Laughing Cow creamy wedges \u2014 1 wedge per half (50 cal, 4g protein combined)",
+      "4 slices 365 Whole Foods Organic Black Forest Uncured Ham \u2014 2 slices per half (~1 1/3 label servings: ~93 cal, 14.6g protein)"
     ],
-    instructions: [
-      "Split 1 ROYO plain bagel into two halves (toast lightly first if you want warm edges, or build straight out of the bag when you're truly in a pinch).",
-      "Unwrap 2 Laughing Cow wedges and spread 1 whole wedge across each bagel half.",
-      "Fold or layer 2 slices of 365 Organic Black Forest ham onto each half (4 slices total across the whole bagel) and eat both halves open-faced."
-    ],
-    proTips: [
-      "One serving is both open-faced halves together (~213 calories and 27.6g protein using the current 70-cal / 11g-protein Whole Foods organic Black Forest ham label; older 60-cal ham packs land right around 200 calories).",
-      "Building it open-faced instead of closing it as a single sandwich lets you fit a full Laughing Cow wedge and two slices of ham onto every bite."
-    ],
-    gallery: [
+    "steps": [
       {
-        image: "/images/breakfast-in-a-pinch-bagel/hero-polished.webp",
-        title: "Breakfast in a Pinch",
-        caption: "Both open-faced ROYO bagel halves loaded with Laughing Cow and organic Black Forest ham for ~210 calories and 28g protein."
+        "text": "SPLIT THE BAGEL: Split 1 ROYO Plain Bagel into two open-faced halves (toast lightly if you have an extra minute, or build straight out of the bag).",
+        "image": "/images/breakfast-in-a-pinch-bagel/royo-plain-bagel.webp",
+        "imageAlt": "ROYO Plain Bagel package and split bagel halves"
       },
       {
-        image: "/images/breakfast-in-a-pinch-bagel/royo-plain-bagel.webp",
-        title: "Split the ROYO Bagel",
-        caption: "Start with 1 split ROYO plain bagel (70 calories and 9g protein for the entire bagel)."
+        "text": "ONE WEDGE PER HALF: Place 1 Laughing Cow wedge onto each bagel half (2 wedges total) and spread evenly edge to edge.",
+        "image": "/images/breakfast-in-a-pinch-bagel/spread-laughing-cow.webp",
+        "imageAlt": "Spreading one Laughing Cow wedge onto each ROYO bagel half"
       },
       {
-        image: "/images/breakfast-in-a-pinch-bagel/laughing-cow-wedges.webp",
-        title: "One Wedge Per Half",
-        caption: "Place 1 Laughing Cow wedge on each half — 2 wedges total for creamy coverage without heavy cream cheese calories."
-      },
-      {
-        image: "/images/breakfast-in-a-pinch-bagel/spread-laughing-cow.webp",
-        title: "Spread Edge to Edge",
-        caption: "Spread each wedge evenly across its bagel half."
-      },
-      {
-        image: "/images/breakfast-in-a-pinch-bagel/layer-black-forest-ham.webp",
-        title: "4 Slices of Black Forest Ham",
-        caption: "Top each half with 2 slices of 365 Organic Black Forest Uncured Ham (4 slices total across both halves)."
-      },
-      {
-        image: "/images/breakfast-in-a-pinch-bagel/finished-open-faced-bagel.webp",
-        title: "Ready in Under 2 Minutes",
-        caption: "Eat both open-faced halves together for ~210 calories and 28g protein."
+        "text": "LAYER 4 SLICES OF HAM: Fold 2 slices of 365 Organic Black Forest Uncured Ham onto each half (4 slices total across both halves) and eat both halves open-faced.",
+        "image": "/images/breakfast-in-a-pinch-bagel/finished-open-faced-bagel.webp",
+        "imageAlt": "Finished open-faced ROYO bagel halves topped with Laughing Cow and 4 slices of organic Black Forest ham"
       }
     ],
-    socialCarousel: [
+    "troubleshooting": [
       {
-        type: "cover",
-        eyebrow: "2-Minute No-Cook Breakfast",
-        title: "Breakfast in a Pinch",
-        subtitle: "1 ROYO Bagel · 2 Laughing Cow Wedges · 4 Slices Ham",
-        hook: "Zero cooking, 3 ingredients, ~210 calories and 28g protein for both open-faced halves.",
-        stats: ["~210 Cal", "28g Protein", "2 Mins"],
-        image: "/images/breakfast-in-a-pinch-bagel/hero-polished.webp"
+        "problem": "Wondering if the macros are for one half or both halves",
+        "fix": "One serving is both open-faced halves together (1 whole ROYO bagel + 2 Laughing Cow wedges + 4 slices ham = ~213 cal and 27.6g protein using the current 70-cal / 11g-protein Whole Foods organic Black Forest ham label; older 60-cal ham packs land right around 200 calories)."
       },
       {
-        type: "step",
-        stepNumber: 1,
-        eyebrow: "Step 1 · The Base",
-        title: "Split 1 ROYO Plain Bagel",
-        body: "Split 1 ROYO plain bagel into two open-faced halves (70 calories and 9g protein for the full bagel).",
-        callout: "Keep it open-faced so each half holds its own full layer of cheese and ham.",
-        image: "/images/breakfast-in-a-pinch-bagel/royo-plain-bagel.webp"
-      },
-      {
-        type: "step",
-        stepNumber: 2,
-        eyebrow: "Step 2 · The Spread",
-        title: "2 Laughing Cow Wedges",
-        body: "Set 1 Laughing Cow wedge onto each half (2 wedges total = 50 calories, 4g protein) and spread edge to edge.",
-        callout: "Two wedges give you full creamy coverage for a fraction of standard cream cheese calories.",
-        image: "/images/breakfast-in-a-pinch-bagel/spread-laughing-cow.webp"
-      },
-      {
-        type: "step",
-        stepNumber: 3,
-        eyebrow: "Step 3 · The Protein",
-        title: "4 Slices Organic Black Forest Ham",
-        body: "Layer 2 slices of 365 Organic Black Forest Uncured Ham onto each half (4 slices total, ~1 1/3 label servings for ~93 calories and 14.6g protein).",
-        callout: "4 slices across the 2 halves push total protein right to 28g.",
-        image: "/images/breakfast-in-a-pinch-bagel/layer-black-forest-ham.webp"
-      },
-      {
-        type: "split",
-        eyebrow: "Full Macro Breakdown",
-        title: "Both Halves = 1 Serving",
-        subtitle: "Calculated from the 3 package labels",
-        leftTitle: "Bagel + Wedges",
-        leftStats: "120 Cal · 13g Protein",
-        leftItems: [
-          "1 ROYO Plain Bagel (70 cal, 9g P)",
-          "2 Laughing Cow wedges (50 cal, 4g P)"
-        ],
-        rightTitle: "4 Slices Organic Ham",
-        rightStats: "~93 Cal · 14.6g Protein",
-        rightItems: [
-          "4 slices 365 Organic Black Forest Ham",
-          "Total: ~213 Cal · 27.6g Protein"
-        ],
-        image: "/images/breakfast-in-a-pinch-bagel/finished-open-faced-bagel.webp"
-      },
-      {
-        type: "proTip",
-        eyebrow: "Zero-Friction Morning",
-        title: "Why This Works on Busy Mornings",
-        body: "No skillet to wash, no eggs to scramble, and every ingredient goes straight from the fridge to the bagel.",
-        tips: [
-          "Toast the split ROYO bagel first if you want warm, crisp edges under the Laughing Cow.",
-          "Add cracked black pepper or Everything Bagel seasoning over the Laughing Cow before laying down the ham."
-        ],
-        image: "/images/breakfast-in-a-pinch-bagel/laughing-cow-wedges.webp"
-      },
-      {
-        type: "cta",
-        eyebrow: "Save For Chaos Mornings",
-        title: "Full Breakdown on TheSplitPlate.com",
-        body: "Grab the exact 3-ingredient macro breakdown and more 2-minute high-protein breakfasts on the site.",
-        ctaText: "thesplitplate.com/cookbook/breakfast-in-a-pinch-bagel",
-        image: "/images/breakfast-in-a-pinch-bagel/hero-polished.webp"
+        "problem": "Too much filling to close as a single sandwich",
+        "fix": "Keep both halves open-faced so each half holds a full Laughing Cow wedge and two slices of ham in every bite."
       }
-    ]
+    ],
+    "brands": [
+      {
+        "name": "ROYO Bread Co.",
+        "item": "Artisanal Low Carb Plain Bagel",
+        "why": "70 calories and 9g protein for a full-sized bagel that works cold or toasted."
+      },
+      {
+        "name": "The Laughing Cow",
+        "item": "Creamy Cheese Wedges",
+        "why": "Pre-portioned at 25 calories and 2g protein per wedge \u2014 2 wedges cover both halves for 50 calories total."
+      },
+      {
+        "name": "365 by Whole Foods Market",
+        "item": "Organic Black Forest Uncured Ham",
+        "why": "Clean organic deli ham that adds ~14.6g protein across 4 slices for ~93 calories."
+      }
+    ],
+    "mealPrep": {
+      "storage": "Assemble fresh in 2 minutes straight from the fridge.",
+      "lasts": "Best eaten immediately after spreading the Laughing Cow.",
+      "reheat": "No reheating needed \u2014 optional light toast on the ROYO bagel before spreading."
+    },
+    "socialHashtags": [
+      "#HighProteinBreakfast",
+      "#QuickBreakfast",
+      "#BagelSandwich",
+      "#ROYOBagel",
+      "#TheSplitPlate"
+    ],
+    "socialImages": [
+      "/images/breakfast-in-a-pinch-bagel/royo-plain-bagel.webp",
+      "/images/breakfast-in-a-pinch-bagel/laughing-cow-wedges.webp",
+      "/images/breakfast-in-a-pinch-bagel/spread-laughing-cow.webp",
+      "/images/breakfast-in-a-pinch-bagel/layer-black-forest-ham.webp",
+      "/images/breakfast-in-a-pinch-bagel/finished-open-faced-bagel.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "2-Minute No-Cook \u2022 Breakfast",
+      "heroAccent": "amber",
+      "heroTitle": "Breakfast in a Pinch",
+      "heroStats": [
+        {
+          "value": "\u2248210 cal",
+          "label": "both open-faced halves"
+        },
+        {
+          "value": "28g P",
+          "label": "27.6g exact \u2022 3 items"
+        },
+        {
+          "value": "2 min",
+          "label": "zero cooking required"
+        }
+      ],
+      "hook": "Breakfast in a pinch: split a ROYO plain bagel, spread one Laughing Cow wedge on each half, and top with 4 slices of organic Black Forest ham for \u2248210 calories and 28g protein.",
+      "captionTitle": "Breakfast in a Pinch \u2014 \u2248210 cal / 28g protein for both open-faced halves",
+      "captionBody": "Breakfast in a pinch. Split a ROYO plain bagel, spread one Laughing Cow wedge on each half, and layer two slices of organic Black Forest ham on each side. Both halves together come out to about 210 calories and 28g of protein.\n\n1 serving (both open-faced halves)\n\u2022 \u2248210 calories \u00b7 28g protein (calculated at 213.1 cal and 27.6g protein using the current 70-cal / 11g-protein Whole Foods 365 Organic Black Forest ham label; older 60-cal ham packs land right around 200 calories)\n\nIngredients\n\u2022 1 ROYO Plain Bagel, split (70 cal \u00b7 9g protein)\n\u2022 2 Laughing Cow wedges, 1 for each half (50 cal \u00b7 4g protein)\n\u2022 4 slices 365 Organic Black Forest Uncured Ham, 2 per half (~1 1/3 label servings \u00b7 ~93 cal \u00b7 14.6g protein)\n\nMethod\n1. Split the ROYO bagel into two halves.\n2. Spread 1 Laughing Cow wedge across each half.\n3. Layer 2 slices of Black Forest ham onto each half and eat both halves open-faced.\n\nSave this for busy mornings.\n\n#HighProteinBreakfast #QuickBreakfast #BagelBreakfast #MacroFriendly #TheSplitPlate\n@eatroyo @thelaughingcowusa @wholefoods",
+      "heroPhoto": "/images/breakfast-in-a-pinch-bagel/hero-polished.webp",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Bagel Base & Creamy Spread (120 cal / 13g P)",
+          "items": [
+            {
+              "quantity": "1 bagel",
+              "text": "ROYO Plain Bagel, split into 2 halves (70 cal, 9g protein)"
+            },
+            {
+              "quantity": "2 wedges",
+              "text": "The Laughing Cow wedges \u2014 1 wedge per half (50 cal, 4g protein)"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Deli Ham Protein Layer (~93 cal / 14.6g P)",
+          "items": [
+            {
+              "quantity": "4 slices",
+              "text": "365 Organic Black Forest Uncured Ham \u2014 2 slices per half (~1 1/3 label servings: ~93.1 cal, 14.6g protein)"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        {
+          "src": "/images/breakfast-in-a-pinch-bagel/royo-plain-bagel.webp",
+          "layout": "side"
+        },
+        {
+          "src": "/images/breakfast-in-a-pinch-bagel/laughing-cow-wedges.webp",
+          "layout": "side"
+        }
+      ],
+      "methodLabel": "SPLIT, SPREAD & LAYER OPEN-FACED",
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Split Bagel & Spread 2 Wedges",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Split 1 ROYO plain bagel",
+              "body": "Split the bagel into two halves (toast lightly if desired, or build straight from the bag)."
+            },
+            {
+              "number": 2,
+              "heading": "Spread 1 Laughing Cow wedge on each half",
+              "body": "Unwrap 2 Laughing Cow wedges and spread 1 whole wedge edge to edge across each half."
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Stack 4 Slices of Ham & Serve",
+          "items": [
+            {
+              "number": 3,
+              "heading": "Layer 2 slices of Black Forest ham per half",
+              "body": "Fold 2 slices of 365 Organic Black Forest ham onto each half (4 slices total)."
+            },
+            {
+              "number": 4,
+              "heading": "Eat both halves open-faced",
+              "body": "Both open-faced halves together make 1 serving at \u2248210 calories and 28g protein."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        {
+          "src": "/images/breakfast-in-a-pinch-bagel/spread-laughing-cow.webp",
+          "layout": "side"
+        },
+        {
+          "src": "/images/breakfast-in-a-pinch-bagel/layer-black-forest-ham.webp",
+          "layout": "side"
+        }
+      ],
+      "servingPhoto": {
+        "src": "/images/breakfast-in-a-pinch-bagel/finished-open-faced-bagel.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Both Halves = 1 Serving (\u2248210 cal / 28g P)",
+          "items": [
+            {
+              "text": "1 ROYO Plain Bagel (70 cal, 9g P) + 2 Laughing Cow wedges (50 cal, 4g P) + 4 slices 365 Organic Black Forest Ham (~93.1 cal, 14.6g P) = 213.1 calories and 27.6g protein."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "What is your go-to 2-minute breakfast when you have zero time to cook?"
+    }
   },
   {
-    id: "microwave-bagel-sando",
-    title: "Microwave Bagel Sando",
-    subtitle: "90-Second Bowl-Scrambled Eggs, Smoked Ham & Velveeta on a Sola Bagel",
-    category: "Breakfast",
-    prepTime: "3 mins",
-    servings: "1 Bagel Sandwich",
-    calories: 345,
-    protein: "38g",
-    carbs: "29g",
-    fat: "16g",
-    image: "/images/microwave-bagel-sando/hero-polished.webp",
-    video: "/videos/microwave-bagel-sando/874-Microwave-Bagel-Sando.mp4",
-    tags: ["Breakfast", "High Protein", "Microwave", "3-Minute Meal", "Bagel Sandwich"],
-    description: "A hot egg, ham, and melted cheese bagel sandwich in about 90 seconds of microwave time with zero pans to scrub. Beat two eggs in a bowl, microwave in short 20-30-30 second passes with a stir in between, fold in chopped Trader Joe's organic smoked ham and Velveeta Mexican shreds before the final pass, and pile onto a split Sola plain bagel for ~345 calories and 38g of protein.",
-    ingredients: [
-      "2 large eggs — Happy Egg Heritage (140 cal, 12g protein)",
+    "id": "microwave-bagel-sando",
+    "title": "Microwave Bagel Sando",
+    "tagline": "Hot egg, ham, and cheese bagel sandwich in 80 seconds of microwave time: beat 2 eggs in a bowl, microwave in 20s-30s-30s passes with chopped smoked ham and Velveeta Mexican shreds, and pile onto a split Sola plain bagel for \u2248345 calories and 38g protein.",
+    "heroImage": "/images/microwave-bagel-sando/hero-polished.webp",
+    "prepImage": "/images/microwave-bagel-sando/chopped-ham-and-velveeta.webp",
+    "prepImageCaption": "2 beaten eggs cooked in short 20s-30s-30s microwave passes with 1/2 serving chopped Trader Joe's smoked ham and 1 oz Velveeta Mexican Style Shreds.",
+    "video": "/videos/microwave-bagel-sando/874-Microwave-Bagel-Sando.mp4",
+    "videoPoster": "/images/microwave-bagel-sando/hero-polished.webp",
+    "calories": 345,
+    "caloriesPerServing": 345,
+    "protein": 38,
+    "proteinPerServing": 38,
+    "servings": 1,
+    "servingSize": "1 complete Sola bagel sandwich",
+    "time": "3 min",
+    "flavorProfile": "Fluffy diner-style eggs, smoky diced ham, and melty Mexican-style Velveeta on a soft bagel",
+    "bestFor": [
+      "Breakfast",
+      "High protein",
+      "Microwave",
+      "Zero skillet cleanup"
+    ],
+    "useThisWhen": "You want a hot egg-ham-and-cheese breakfast sandwich in 3 minutes flat without dirtying a single pan.",
+    "flavorTarget": "Soft, fluffy scrambled eggs infused with melted Velveeta and smoky ham chunks tucked inside a Sola bagel.",
+    "coreRatio": "2 large eggs + 1 Sola Plain bagel + 1 oz Velveeta Mexican Style Shreds + 1/2 serving (~1 oz) chopped smoked ham.",
+    "splitNote": {
+      "adult": "Full sandwich: 1 Sola Plain bagel + 2-egg ham-and-Velveeta bowl scramble (\u2248345 calories and 38g protein using the 110-cal Sola Plain bagel label; ~375 cal if using a 140-cal Sola pack).",
+      "kid": "Half a bagel sandwich or a 1-egg bowl scramble with cheese and ham (~175 calories and 19g protein)."
+    },
+    "ingredients": [
+      "2 large eggs \u2014 Happy Egg Heritage (140 cal, 12g protein)",
       "1 Sola Plain bagel, split (110 cal, 15g protein on the 110-cal pack; 140-cal pack adds 30 cal)",
       "1 oz (~28g) Velveeta Mexican Style Shreds (60 cal, 5g protein)",
-      "1/2 serving (~28g / 1 oz) Trader Joe’s Organic Smoked Uncured Ham, chopped (35 cal, ~5.5g protein)"
+      "1/2 serving (~28g / 1 oz) Trader Joe\u2019s Organic Smoked Uncured Ham, chopped (35 cal, ~5.5g protein)"
     ],
-    instructions: [
-      "Crack 2 large eggs into a microwave-safe bowl and beat with a fork until smooth.",
-      "Microwave for 20 seconds, then pull the bowl out and stir so the edges don't overcook.",
-      "Microwave for another 30 seconds.",
-      "Add 1/2 serving (~1 oz) chopped smoked ham and 1 oz Velveeta Mexican shreds, stir into the soft eggs, and microwave for 30 more seconds until the eggs are set and the cheese is melted (add a quick 10–15 second burst if your microwave runs cool).",
-      "Pile the hot cheesy egg-and-ham scramble onto the bottom half of 1 split Sola plain bagel and close the top half over it."
-    ],
-    proTips: [
-      "Breaking the microwave cook into 20s → stir → 30s → stir in ham & cheese → 30s keeps the eggs soft and fluffy instead of rubbery.",
-      "Using the 110-calorie Sola Plain bagel label puts the whole sandwich at ~345 calories and 37.5g protein (rounded to 38g); if your store carries the 140-calorie Sola bagel formulation, total calories are ~375."
-    ],
-    gallery: [
+    "steps": [
       {
-        image: "/images/microwave-bagel-sando/hero-polished.webp",
-        title: "Microwave Bagel Sando",
-        caption: "Hot scrambled eggs, smoked ham, and melted Velveeta piled onto a Sola plain bagel for ~345 calories and 38g protein."
+        "text": "BEAT 2 EGGS IN A BOWL: Crack 2 large eggs into a microwave-safe bowl and beat with a fork until smooth.",
+        "image": "/images/microwave-bagel-sando/beat-two-eggs.webp",
+        "imageAlt": "Beating two large eggs in a bowl for the microwave bagel sandwich"
       },
       {
-        image: "/images/microwave-bagel-sando/beat-two-eggs.webp",
-        title: "Beat 2 Eggs in a Bowl",
-        caption: "Crack and beat 2 large eggs right in the microwave-safe bowl you'll cook them in."
+        "text": "20s + 30s MICROWAVE PASSES: Microwave for 20 seconds, pull the bowl out and stir, then microwave for another 30 seconds.",
+        "image": "/images/microwave-bagel-sando/microwave-stir-passes.webp",
+        "imageAlt": "Stirring the soft curds between short microwave bursts"
       },
       {
-        image: "/images/microwave-bagel-sando/microwave-stir-passes.webp",
-        title: "20s + 30s Microwave Passes",
-        caption: "Microwave for 20 seconds, stir, then microwave for 30 more seconds so the curds set evenly."
+        "text": "FOLD IN HAM & VELVEETA + FINAL 30s: Stir in 1/2 serving (~1 oz) chopped smoked ham and 1 oz Velveeta Mexican Style Shreds, then microwave for 30 more seconds until the eggs set and the cheese melts.",
+        "image": "/images/microwave-bagel-sando/melted-egg-ham-cheese-bowl.webp",
+        "imageAlt": "Fluffy cooked eggs with melted Velveeta and chopped smoked ham in the bowl"
       },
       {
-        image: "/images/microwave-bagel-sando/chopped-ham-and-velveeta.webp",
-        title: "Stir In Ham & Velveeta Shreds",
-        caption: "Fold in 1/2 serving (~1 oz) chopped Trader Joe's smoked ham and 1 oz Velveeta Mexican Style Shreds."
-      },
-      {
-        image: "/images/microwave-bagel-sando/melted-egg-ham-cheese-bowl.webp",
-        title: "Final 30-Second Melt",
-        caption: "Microwave 30 more seconds until the eggs finish setting and the cheese melts through."
-      },
-      {
-        image: "/images/microwave-bagel-sando/finished-sola-bagel-sando.webp",
-        title: "Load the Sola Bagel",
-        caption: "Scoop the hot egg-ham-cheese scramble onto a split Sola plain bagel and close it up."
+        "text": "BUILD THE SANDO: Pile the hot egg, ham, and cheese filling onto the bottom half of 1 split Sola Plain bagel and close the top half over it.",
+        "image": "/images/microwave-bagel-sando/finished-sola-bagel-sando.webp",
+        "imageAlt": "Finished Microwave Bagel Sando on a ceramic plate"
       }
     ],
-    socialCarousel: [
+    "troubleshooting": [
       {
-        type: "cover",
-        eyebrow: "90-Second Microwave Breakfast",
-        title: "Microwave Bagel Sando",
-        subtitle: "2 Eggs · Smoked Ham · Velveeta Shreds · Sola Bagel",
-        hook: "A hot egg, ham, and cheese bagel sandwich with zero skillets to wash — ~345 calories and 38g protein.",
-        stats: ["~345 Cal", "38g Protein", "90s Cook"],
-        image: "/images/microwave-bagel-sando/hero-polished.webp"
+        "problem": "Microwave eggs turn out rubbery or puffed",
+        "fix": "Don't cook for 80 seconds straight. Follow the 20s \u2192 stir \u2192 30s \u2192 stir in ham and cheese \u2192 30s rhythm so the curds set gently."
       },
       {
-        type: "step",
-        stepNumber: 1,
-        eyebrow: "Step 1 · Bowl Scramble",
-        title: "Beat 2 Large Eggs",
-        body: "Crack 2 large eggs (140 calories, 12g protein) into a microwave-safe bowl and beat with a fork.",
-        callout: "A round cereal or soup bowl naturally shapes the egg scramble to fit a bagel.",
-        image: "/images/microwave-bagel-sando/beat-two-eggs.webp"
-      },
-      {
-        type: "step",
-        stepNumber: 2,
-        eyebrow: "Step 2 · First Two Passes",
-        title: "20 Seconds → Stir → 30 Seconds",
-        body: "Microwave the beaten eggs for 20 seconds, stir, then microwave for another 30 seconds.",
-        callout: "Stirring between short passes prevents rubbery edges and keeps the curds soft.",
-        image: "/images/microwave-bagel-sando/microwave-stir-passes.webp"
-      },
-      {
-        type: "step",
-        stepNumber: 3,
-        eyebrow: "Step 3 · Ham, Cheese & Final 30s",
-        title: "Fold In Ham & Velveeta Shreds",
-        body: "Stir in 1/2 serving (~1 oz) chopped smoked ham and 1 oz Velveeta Mexican Style Shreds, then microwave 30 more seconds until set and melty.",
-        callout: "Add a quick 10–15 second burst if your microwave runs lower wattage.",
-        image: "/images/microwave-bagel-sando/melted-egg-ham-cheese-bowl.webp"
-      },
-      {
-        type: "split",
-        eyebrow: "Ingredient Macro Math",
-        title: "1 Complete Bagel Sando",
-        subtitle: "Every ingredient pulled from package labels",
-        leftTitle: "Bagel + Eggs",
-        leftStats: "250 Cal · 27g Protein",
-        leftItems: [
-          "1 Sola Plain Bagel (110 cal, 15g P)",
-          "2 Large Eggs (140 cal, 12g P)"
-        ],
-        rightTitle: "Ham + Velveeta Shreds",
-        rightStats: "95 Cal · ~10.5g Protein",
-        rightItems: [
-          "1 oz Velveeta Mexican Shreds (60 cal, 5g P)",
-          "1/2 serving TJ's Smoked Ham (35 cal, ~5.5g P)"
-        ],
-        image: "/images/microwave-bagel-sando/finished-sola-bagel-sando.webp"
-      },
-      {
-        type: "proTip",
-        eyebrow: "Microwave Technique",
-        title: "The 20-30-30 Rule",
-        body: "Never blast eggs for 80 seconds straight. Three short passes with a fork stir in the middle give you fluffy diner-style curds in one bowl.",
-        tips: [
-          "Toast the split Sola bagel while the eggs finish their final 30-second pass so everything lands hot at the same time.",
-          "If your Sola Plain bagel label is the 140-calorie version rather than 110 calories, total calories are ~375 with the same ~38g protein."
-        ],
-        image: "/images/microwave-bagel-sando/chopped-ham-and-velveeta.webp"
-      },
-      {
-        type: "cta",
-        eyebrow: "Save For Tomorrow Morning",
-        title: "Full Recipe on TheSplitPlate.com",
-        body: "Get the full 20-30-30 microwave timing and exact brand macro breakdown on the site.",
-        ctaText: "thesplitplate.com/cookbook/microwave-bagel-sando",
-        image: "/images/microwave-bagel-sando/hero-polished.webp"
+        "problem": "My Sola Plain bagel package says 140 calories instead of 110",
+        "fix": "Sola has both a 110-calorie / 15g-protein Plain bagel panel and a 140-calorie panel depending on lot; the 110-cal label puts the sandwich at \u2248345 calories and 37.5g protein (38g rounded), while the 140-cal label lands at \u2248375 calories."
       }
-    ]
+    ],
+    "brands": [
+      {
+        "name": "The Sola Company",
+        "item": "Plain Bagel",
+        "why": "110 calories and 15g protein for a soft, chewy bagel that holds a hot egg scramble."
+      },
+      {
+        "name": "Velveeta",
+        "item": "Mexican Style Shreds",
+        "why": "60 calories and 5g protein per ounce with ultra-smooth melt in a 30-second microwave pass."
+      },
+      {
+        "name": "Trader Joe's",
+        "item": "Organic Smoked Uncured Ham",
+        "why": "Half a serving (~1 oz chopped) adds smoky saltiness and ~5.5g protein for just 35 calories."
+      }
+    ],
+    "mealPrep": {
+      "storage": "Pre-chop the smoked ham in the fridge so the whole sandwich takes 90 seconds in the morning.",
+      "lasts": "Best cooked and eaten fresh.",
+      "reheat": "Made fresh in 80 seconds total microwave time."
+    },
+    "socialHashtags": [
+      "#MicrowaveBreakfast",
+      "#BagelSandwich",
+      "#HighProteinBreakfast",
+      "#SolaBagel",
+      "#TheSplitPlate"
+    ],
+    "socialImages": [
+      "/images/microwave-bagel-sando/beat-two-eggs.webp",
+      "/images/microwave-bagel-sando/microwave-stir-passes.webp",
+      "/images/microwave-bagel-sando/chopped-ham-and-velveeta.webp",
+      "/images/microwave-bagel-sando/melted-egg-ham-cheese-bowl.webp",
+      "/images/microwave-bagel-sando/finished-sola-bagel-sando.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "90-Second Microwave \u2022 Breakfast",
+      "heroAccent": "amber",
+      "heroTitle": "Microwave Bagel Sando",
+      "heroStats": [
+        {
+          "value": "\u2248345 cal",
+          "label": "whole bagel sando"
+        },
+        {
+          "value": "38g P",
+          "label": "37.5g exact \u2022 4 items"
+        },
+        {
+          "value": "20-30-30s",
+          "label": "microwave bowl method"
+        }
+      ],
+      "hook": "Hot egg, ham, and cheese bagel sandwich in about 90 seconds of microwave time \u2014 \u2248345 calories and 38g of protein with zero pans to wash.",
+      "captionTitle": "Microwave Bagel Sando \u2014 \u2248345 cal / 38g protein in 90 seconds",
+      "captionBody": "A hot egg, ham, and melted cheese bagel sandwich in the microwave with zero skillets to wash. Beat two eggs in a bowl, cook in short 20-30-30 second passes with a stir in between, fold in chopped smoked ham and Velveeta shreds before the last pass, and pile it onto a Sola plain bagel.\n\n1 sandwich\n\u2022 \u2248345 calories \u00b7 38g protein (37.5g exact using the 110-calorie / 15g-protein Sola Plain bagel label; if your pack is the 140-calorie version, total is \u2248375 calories)\n\nIngredients\n\u2022 2 large eggs (140 cal \u00b7 12g protein)\n\u2022 1 Sola Plain bagel, split (110 cal \u00b7 15g protein)\n\u2022 1 oz (~28g) Velveeta Mexican Style Shreds (60 cal \u00b7 5g protein)\n\u2022 1/2 serving (~28g / 1 oz) Trader Joe\u2019s Organic Smoked Uncured Ham, chopped (35 cal \u00b7 ~5.5g protein)\n\nMethod\n1. Beat 2 eggs in a microwave-safe bowl.\n2. Microwave for 20 seconds, then stir. Microwave for 30 more seconds.\n3. Stir in the chopped ham and Velveeta shreds, then microwave another 30 seconds until the eggs are set and the cheese melts (add a short burst if your microwave runs cool).\n4. Load onto the split Sola bagel and close it up.\n\nSave this for your next busy morning.\n\n#HighProteinBreakfast #BagelSandwich #MicrowaveRecipes #QuickBreakfast #TheSplitPlate\n@thesolacompany @happyeggcousa @traderjoes",
+      "heroPhoto": "/images/microwave-bagel-sando/hero-polished.webp",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Bagel & Eggs (250 cal / 27g P)",
+          "items": [
+            {
+              "quantity": "1 bagel",
+              "text": "Sola Plain bagel, split (110 cal, 15g protein)"
+            },
+            {
+              "quantity": "2 large",
+              "text": "Happy Egg Heritage eggs, beaten in a bowl (140 cal, 12g protein)"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Smoked Ham & Velveeta (95 cal / ~10.5g P)",
+          "items": [
+            {
+              "quantity": "1 oz (~28g)",
+              "text": "Velveeta Mexican Style Shreds (60 cal, 5g protein)"
+            },
+            {
+              "quantity": "1/2 serving (~1 oz)",
+              "text": "Trader Joe\u2019s Organic Smoked Uncured Ham, chopped (35 cal, ~5.5g protein)"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        {
+          "src": "/images/microwave-bagel-sando/beat-two-eggs.webp",
+          "layout": "side"
+        },
+        {
+          "src": "/images/microwave-bagel-sando/chopped-ham-and-velveeta.webp",
+          "layout": "side"
+        }
+      ],
+      "methodLabel": "THE 20s \u2192 30s \u2192 30s BOWL SCRAMBLE",
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Beat Eggs & Run First Two Passes",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Beat 2 eggs in a microwave-safe bowl",
+              "body": "Whisk 2 large eggs with a fork in a round bowl roughly the width of your bagel."
+            },
+            {
+              "number": 2,
+              "heading": "Microwave 20s \u2192 stir \u2192 microwave 30s",
+              "body": "Microwave for 20 seconds, stir to break up the edges, then microwave for 30 more seconds."
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Fold In Ham & Cheese + Final 30s",
+          "items": [
+            {
+              "number": 3,
+              "heading": "Stir in ham & Velveeta, microwave 30s",
+              "body": "Fold in the chopped smoked ham and 1 oz Velveeta shreds and microwave 30 more seconds until set and melty."
+            },
+            {
+              "number": 4,
+              "heading": "Load onto the split Sola bagel",
+              "body": "Slide the hot cheesy scramble onto the bottom bagel half and crown with the top half."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        {
+          "src": "/images/microwave-bagel-sando/microwave-stir-passes.webp",
+          "layout": "side"
+        },
+        {
+          "src": "/images/microwave-bagel-sando/melted-egg-ham-cheese-bowl.webp",
+          "layout": "side"
+        }
+      ],
+      "servingPhoto": {
+        "src": "/images/microwave-bagel-sando/finished-sola-bagel-sando.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "1 Complete Sandwich (\u2248345 cal / 38g P)",
+          "items": [
+            {
+              "text": "2 eggs (140 cal, 12g P) + 1 Sola Plain bagel (110 cal, 15g P) + 1 oz Velveeta Mexican shreds (60 cal, 5g P) + 1/2 serving smoked ham (35 cal, ~5.5g P) = 345 calories and 37.5g protein."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "Have you tried the 20-30-30 microwave bowl method for eggs yet?"
+    }
   },
   {
     id: "sunny-side-eggs-canadian-bacon-breakfast",
@@ -4178,142 +4355,222 @@ export const batchPrep = [
 
 export const quickLunches = [
   {
-    id: "maggi-noodles-and-steak",
-    title: "Masala Maggi Noodles & Steak Bites Bowl",
-    subtitle: "1 Packet Masala Maggi 2-Minute Noodles + 1 Tray Fresh Additions Steak Bites",
-    category: "Quick Lunch",
-    prepTime: "4 mins",
-    servings: "1 Whole Bowl",
-    calories: 430,
-    protein: "26g",
-    carbs: "44g",
-    fat: "16g",
-    image: "/images/maggi-noodles-and-steak/hero-polished.webp",
-    video: "/videos/maggi-noodles-and-steak/885-Maggi-Noodles-and-Steak.mp4",
-    tags: ["Quick Lunch", "High Protein", "4-Minute Meal", "2 Ingredients", "Noodle Bowl"],
-    description: "Turn a childhood nostalgia packet of Masala Maggi noodles into a legit 26g-protein meal without changing the flavor: cook 1 packet (70g) of Maggi 2-Minute Masala noodles with its Tastemaker seasoning packet, and pair it in the same bowl with 1 warmed tray (91g) of Fresh Additions Fully Cooked Steak Bites for 430 calories and 26g of protein.",
-    ingredients: [
+    "id": "maggi-noodles-and-steak",
+    "title": "Masala Maggi Noodles & Steak Bites Bowl",
+    "tagline": "Keep the childhood Masala Maggi nostalgia and bolt on 20g of lean steak protein: 1 packet (70g) Maggi 2-Minute Masala noodles cooked with its Tastemaker seasoning packet + 1 tray (91g) Fresh Additions Fully Cooked Steak Bites in one bowl for 430 calories and 26g protein.",
+    "heroImage": "/images/maggi-noodles-and-steak/hero-polished.webp",
+    "prepImage": "/images/maggi-noodles-and-steak/fresh-additions-steak-bites.webp",
+    "prepImageCaption": "1 packet (70g) Maggi 2-Minute Masala noodles (310 cal, 6g protein) paired with 1 tray (91g) Fresh Additions Fully Cooked Steak Bites (120 cal, 20g protein).",
+    "video": "/videos/maggi-noodles-and-steak/885-Maggi-Noodles-and-Steak.mp4",
+    "videoPoster": "/images/maggi-noodles-and-steak/hero-polished.webp",
+    "calories": 430,
+    "caloriesPerServing": 430,
+    "protein": 26,
+    "proteinPerServing": 26,
+    "servings": 1,
+    "servingSize": "1 whole bowl (1 packet Masala Maggi + 1 tray steak bites)",
+    "time": "4 min",
+    "flavorProfile": "Aromatic Indian masala noodles paired with savory, tender pre-cooked steak bites",
+    "bestFor": [
+      "Quick Lunch",
+      "High protein upgrade",
+      "4-minute comfort meal",
+      "2-ingredient pairing"
+    ],
+    "useThisWhen": "You're craving a real bowl of Masala Maggi noodles and want to turn a 6g-protein snack into a 26g-protein meal in 4 minutes flat.",
+    "flavorTarget": "Classic spiced Tastemaker masala noodles with tender steak bites soaking up the warm masala glaze on the side of the bowl.",
+    "coreRatio": "1 packet (70g) Maggi 2-Minute Noodles Masala (310 cal, 6g P) + 1 tray (91g) Fresh Additions Fully Cooked Steak Bites (120 cal, 20g P).",
+    "splitNote": {
+      "adult": "Whole bowl: 1 full 70g packet Masala Maggi + 1 full 91g tray Fresh Additions steak bites (430 calories, 26g protein, 44g carbs, 16g fat).",
+      "kid": "Small bowl of Masala Maggi noodles with bite-sized pieces of warmed steak on the side."
+    },
+    "ingredients": [
       "1 packet (70g) Maggi 2-Minute Noodles Masala, including the Tastemaker seasoning packet (310 cal, 6g protein, 43g carbs, 13g fat)",
       "1 tray (91g) Fresh Additions Fully Cooked Steak Bites (120 cal, 20g protein, 1g carbs, 3g fat)",
       "Water for cooking the noodles (per package directions)"
     ],
-    instructions: [
-      "Cook 1 packet (70g) of Maggi 2-Minute Masala noodles in water with its included Tastemaker seasoning packet according to the package directions until the masala broth thickens around the noodles.",
-      "Warm 1 pre-portioned tray (91g) of Fresh Additions Fully Cooked Steak Bites according to the package.",
-      "Slide the hot Masala Maggi noodles into a bowl, pile the warmed steak bites right alongside, and eat the whole bowl."
-    ],
-    proTips: [
-      "Maggi on its own is 310 calories with only 6g of protein; adding a single 120-calorie tray of pre-cooked steak bites jumps the bowl to 26g of protein for 430 calories total.",
-      "Keep the steak bites nestled on one side of the bowl so they soak up just enough masala broth without getting soggy."
-    ],
-    gallery: [
+    "steps": [
       {
-        image: "/images/maggi-noodles-and-steak/hero-polished.webp",
-        title: "Masala Maggi & Steak Bites Bowl",
-        caption: "One packet of Masala Maggi noodles paired with one 91g tray of Fresh Additions steak bites: 430 calories and 26g protein for the entire bowl."
+        "text": "COOK 1 PACKET MASALA MAGGI (70g): Simmer 1 packet (70g) of Maggi 2-Minute Masala noodles in water with its included Tastemaker seasoning packet according to the package directions.",
+        "image": "/images/maggi-noodles-and-steak/tastemaker-masala-noodles.webp",
+        "imageAlt": "Cooking 1 packet of Masala Maggi noodles with the Tastemaker seasoning packet"
       },
       {
-        image: "/images/maggi-noodles-and-steak/masala-maggi-packet.webp",
-        title: "1 Packet Masala Maggi (70g)",
-        caption: "Start with 1 standard 70g packet of Maggi 2-Minute Masala noodles (310 calories, 6g protein)."
+        "text": "WARM 1 TRAY STEAK BITES (91g): Warm 1 pre-portioned 91g tray of Fresh Additions Fully Cooked Steak Bites according to the package.",
+        "image": "/images/maggi-noodles-and-steak/fresh-additions-steak-bites.webp",
+        "imageAlt": "1 pre-cooked 91g tray of Fresh Additions Fully Cooked Steak Bites"
       },
       {
-        image: "/images/maggi-noodles-and-steak/tastemaker-masala-noodles.webp",
-        title: "Cook with the Tastemaker Packet",
-        caption: "Simmer the noodles in water with the included Tastemaker masala seasoning packet until tender and glossy."
-      },
-      {
-        image: "/images/maggi-noodles-and-steak/fresh-additions-steak-bites.webp",
-        title: "1 Tray Fresh Additions Steak Bites (91g)",
-        caption: "One pre-cooked 91g tray adds 20g of lean beef protein for just 120 calories."
-      },
-      {
-        image: "/images/maggi-noodles-and-steak/plate-masala-noodles.webp",
-        title: "Bowl the Hot Masala Noodles",
-        caption: "Transfer the freshly cooked Masala Maggi noodles into a wide bowl."
-      },
-      {
-        image: "/images/maggi-noodles-and-steak/finished-maggi-and-steak-bowl.webp",
-        title: "430 Calories · 26g Protein",
-        caption: "Nestle the warmed steak bites beside the noodles and eat the whole bowl."
+        "text": "BOWL & SERVE TOGETHER: Slide the hot Masala Maggi noodles into a bowl and nestle the warmed steak bites right alongside for 430 calories and 26g protein.",
+        "image": "/images/maggi-noodles-and-steak/finished-maggi-and-steak-bowl.webp",
+        "imageAlt": "Finished Masala Maggi Noodles and Steak Bites Bowl"
       }
     ],
-    socialCarousel: [
+    "troubleshooting": [
       {
-        type: "cover",
-        eyebrow: "2-Item High-Protein Comfort Bowl",
-        title: "Masala Maggi & Steak Bites",
-        subtitle: "1 Packet Maggi Masala (70g) + 1 Tray Steak Bites (91g)",
-        hook: "Keep all the Masala Maggi nostalgia and add 20g of lean steak protein — 430 calories and 26g protein for the whole bowl.",
-        stats: ["430 Cal", "26g Protein", "4 Mins"],
-        image: "/images/maggi-noodles-and-steak/hero-polished.webp"
+        "problem": "Noodles soak up all the liquid before plating",
+        "fix": "Pull the Maggi off the heat while there is still a light glossy masala glaze so it coats the steak bites in the bowl."
       },
       {
-        type: "step",
-        stepNumber: 1,
-        eyebrow: "Step 1 · The Noodles",
-        title: "Cook 1 Packet Masala Maggi (70g)",
-        body: "Simmer 1 packet (70g) of Maggi 2-Minute Masala noodles in water with the included Tastemaker seasoning packet according to package directions.",
-        callout: "1 packet of Masala Maggi = 310 calories, 6g protein, 43g carbs, 13g fat.",
-        image: "/images/maggi-noodles-and-steak/tastemaker-masala-noodles.webp"
-      },
-      {
-        type: "step",
-        stepNumber: 2,
-        eyebrow: "Step 2 · The Protein Upgrade",
-        title: "Warm 1 Tray Fresh Additions Steak Bites",
-        body: "Warm 1 pre-portioned tray (91g) of Fresh Additions Fully Cooked Steak Bites according to the package.",
-        callout: "1 tray of steak bites = 120 calories, 20g protein, 1g carbs, 3g fat.",
-        image: "/images/maggi-noodles-and-steak/fresh-additions-steak-bites.webp"
-      },
-      {
-        type: "step",
-        stepNumber: 3,
-        eyebrow: "Step 3 · Build the Bowl",
-        title: "Combine in One Bowl",
-        body: "Slide the hot Masala Maggi noodles into a bowl and pile the warmed steak bites right next to them.",
-        callout: "The masala broth coats the steak bites as you eat.",
-        image: "/images/maggi-noodles-and-steak/finished-maggi-and-steak-bowl.webp"
-      },
-      {
-        type: "split",
-        eyebrow: "Exact Label Math",
-        title: "Whole Bowl = 430 Calories",
-        subtitle: "2 packages, zero guesswork",
-        leftTitle: "Maggi Masala (70g Packet)",
-        leftStats: "310 Cal · 6g Protein",
-        leftItems: [
-          "43g Carbs · 13g Fat",
-          "Includes full Tastemaker packet"
-        ],
-        rightTitle: "Steak Bites (91g Tray)",
-        rightStats: "120 Cal · 20g Protein",
-        rightItems: [
-          "1g Carbs · 3g Fat",
-          "Combined Bowl: 430 Cal · 26g Protein"
-        ],
-        image: "/images/maggi-noodles-and-steak/plate-masala-noodles.webp"
-      },
-      {
-        type: "proTip",
-        eyebrow: "Smart Pairing Rule",
-        title: "Fix the Protein, Don't Ruin the Craving",
-        body: "Instead of forcing weird swaps into comfort noodles, cook the real packet of Masala Maggi and bolt a lean 20g-protein side right onto the bowl.",
-        tips: [
-          "Cook the Maggi slightly saucy so the warm masala glaze clings to both the noodles and the steak bites.",
-          "Keep single-serve pre-cooked steak bite trays in the fridge for a 4-minute lunch any day of the week."
-        ],
-        image: "/images/maggi-noodles-and-steak/masala-maggi-packet.webp"
-      },
-      {
-        type: "cta",
-        eyebrow: "Save For Quick Lunches",
-        title: "Full Breakdown on TheSplitPlate.com",
-        body: "See the exact label breakdown and more 5-minute high-protein lunch upgrades on the site.",
-        ctaText: "thesplitplate.com/cookbook/maggi-noodles-and-steak",
-        image: "/images/maggi-noodles-and-steak/hero-polished.webp"
+        "problem": "Steak bites turn tough when reheated",
+        "fix": "They are already fully cooked \u2014 warm them just until heated through so they stay tender."
       }
-    ]
+    ],
+    "brands": [
+      {
+        "name": "Maggi",
+        "item": "2-Minute Noodles Masala (70g Packet)",
+        "why": "Unbeatable masala comfort in 2 minutes (310 calories, 6g protein, 43g carbs, 13g fat per packet)."
+      },
+      {
+        "name": "Fresh Additions",
+        "item": "Fully Cooked Steak Bites (91g Tray)",
+        "why": "Pre-portioned single tray adds 20g of lean beef protein for 120 calories (1g carbs, 3g fat)."
+      }
+    ],
+    "mealPrep": {
+      "storage": "Keep single-serve Fresh Additions steak bite trays in the fridge and Maggi packets in the pantry.",
+      "lasts": "Cooked fresh in 4 minutes whenever the craving hits.",
+      "reheat": "Best made fresh per bowl."
+    },
+    "socialHashtags": [
+      "#MaggiNoodles",
+      "#HighProteinLunch",
+      "#QuickLunch",
+      "#SteakAndNoodles",
+      "#TheSplitPlate"
+    ],
+    "socialImages": [
+      "/images/maggi-noodles-and-steak/masala-maggi-packet.webp",
+      "/images/maggi-noodles-and-steak/tastemaker-masala-noodles.webp",
+      "/images/maggi-noodles-and-steak/fresh-additions-steak-bites.webp",
+      "/images/maggi-noodles-and-steak/plate-masala-noodles.webp",
+      "/images/maggi-noodles-and-steak/finished-maggi-and-steak-bowl.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "2-Item Comfort Upgrade \u2022 Quick Lunch",
+      "heroAccent": "amber",
+      "heroTitle": "Masala Maggi & Steak Bites",
+      "heroStats": [
+        {
+          "value": "430 cal",
+          "label": "entire bowl"
+        },
+        {
+          "value": "26g P",
+          "label": "6g Maggi + 20g steak"
+        },
+        {
+          "value": "44g C / 16g F",
+          "label": "exact 2-label total"
+        }
+      ],
+      "hook": "Instead of giving up Masala Maggi, pair one 70g packet with one 91g tray of Fresh Additions steak bites \u2014 430 calories and 26g of protein for the whole bowl.",
+      "captionTitle": "Masala Maggi & Steak Bites Bowl \u2014 430 cal / 26g protein",
+      "captionBody": "You don\u2019t have to give up Masala Maggi to hit your protein target. One packet of Maggi is 310 calories with 6g of protein. Add one 91g tray of Fresh Additions fully cooked steak bites (120 calories, 20g protein), and the whole bowl lands at 430 calories and 26g of protein in four minutes.\n\nWhole bowl macros\n\u2022 430 calories \u00b7 26g protein \u00b7 44g carbs \u00b7 16g fat\n\nIngredients\n\u2022 1 packet (70g) Maggi 2-Minute Noodles Masala with its Tastemaker seasoning packet (310 cal \u00b7 6g protein \u00b7 43g carbs \u00b7 13g fat)\n\u2022 1 tray (91g) Fresh Additions Fully Cooked Steak Bites (120 cal \u00b7 20g protein \u00b7 1g carbs \u00b7 3g fat)\n\u2022 Water for cooking the noodles\n\nMethod\n1. Cook the packet of Masala Maggi noodles in water with the included Tastemaker seasoning packet according to package directions.\n2. Warm the tray of Fresh Additions steak bites according to the package.\n3. Bowl the hot Masala Maggi noodles, pile the steak bites alongside, and eat.\n\nSave this for your next 4-minute lunch.\n\n#MaggiNoodles #HighProteinLunch #QuickMeals #MacroFriendly #TheSplitPlate",
+      "heroPhoto": "/images/maggi-noodles-and-steak/hero-polished.webp",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Masala Maggi Packet (310 cal / 6g P)",
+          "items": [
+            {
+              "quantity": "1 packet (70g)",
+              "text": "Maggi 2-Minute Noodles Masala + included Tastemaker seasoning packet (310 cal, 6g protein, 43g carbs, 13g fat)"
+            },
+            {
+              "quantity": "Water",
+              "text": "For simmering the noodles per package directions (0 cal)"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Steak Bites Tray (120 cal / 20g P)",
+          "items": [
+            {
+              "quantity": "1 tray (91g)",
+              "text": "Fresh Additions Fully Cooked Steak Bites (120 cal, 20g protein, 1g carbs, 3g fat)"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        {
+          "src": "/images/maggi-noodles-and-steak/masala-maggi-packet.webp",
+          "layout": "side"
+        },
+        {
+          "src": "/images/maggi-noodles-and-steak/fresh-additions-steak-bites.webp",
+          "layout": "side"
+        }
+      ],
+      "methodLabel": "COOK MAGGI, WARM STEAK & BOWL",
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Simmer the Masala Maggi Noodles",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Cook 1 packet (70g) Masala Maggi",
+              "body": "Simmer the noodles in water with the included Tastemaker masala packet until tender and coated in masala broth."
+            },
+            {
+              "number": 2,
+              "heading": "Transfer hot noodles to a bowl",
+              "body": "Slide the noodles into one side of a wide bowl while still glossy."
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Warm Steak Bites & Pair",
+          "items": [
+            {
+              "number": 3,
+              "heading": "Warm 1 tray (91g) Fresh Additions steak bites",
+              "body": "Heat the pre-cooked steak bites according to package directions just until hot."
+            },
+            {
+              "number": 4,
+              "heading": "Nestle beside the noodles",
+              "body": "Pile the warmed steak bites right next to the Masala Maggi noodles for 430 calories and 26g protein."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        {
+          "src": "/images/maggi-noodles-and-steak/tastemaker-masala-noodles.webp",
+          "layout": "side"
+        },
+        {
+          "src": "/images/maggi-noodles-and-steak/plate-masala-noodles.webp",
+          "layout": "side"
+        }
+      ],
+      "servingPhoto": {
+        "src": "/images/maggi-noodles-and-steak/finished-maggi-and-steak-bowl.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Whole Bowl (430 cal / 26g P / 44g C / 16g F)",
+          "items": [
+            {
+              "text": "Maggi Masala 70g packet (310 cal, 6g P, 43g C, 13g F) + Fresh Additions 91g steak bites tray (120 cal, 20g P, 1g C, 3g F) = 430 calories, 26g protein, 44g carbs, and 16g fat."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "What is your favorite comfort food to pair with a lean protein side?"
+    }
   },
   {
     "id": "open-faced-steak-cheese-sando",
