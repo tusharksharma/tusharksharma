@@ -625,3 +625,28 @@ For this historical Tuesday, the children swam from four to four-thirty and the 
 ### BIO-108: Adjustable heat makes the Dash useful
 
 The Dash skillet is becoming a favorite for everyday meals and meal prep because he can turn it down while finishing other parts of dinner. For this batch he left it on the lowest setting, covered, while pasta cooked. The recalled 250°F was the dial, not a measured sauce temperature; hold time and tempering were unconfirmed. The sauce held up, but this does not overturn his previous experience of cottage-cheese sauces separating under excessive heat. He still prefers stainless steel for a very hot steak sear.
+
+
+## Confirmed firsthand stories — shortcut Thanksgiving and leftovers, November 29, 2026
+
+Source: Tushar's ten-part interview and same-batch follow-up for the shortcut Thanksgiving dinner/leftover quesadilla long-form episode. Raw answers and recipe confirmations remain private. This records confirmed experience, not a completed or published film. These entries extend BIO-097's holiday menu and BIO-102's holiday outlook; the newer travel account adds dated context to the earlier at-home description.
+
+### BIO-109: A smaller Thanksgiving before traveling
+
+When his children were younger and beginning to understand Thanksgiving, the family prepared a whole turkey with mashed potatoes, green bean casserole, stuffing and other traditional sides. As a family of four they scaled down, moving from turkey to chicken. As of this interview, they had traveled during Thanksgiving week for the last two years, fitting vacations around public-school breaks. A seasonal dinner the week before gave them the holiday feeling before leaving. This dinner preceded their Thanksgiving trip to Las Vegas; it is a past episode detail, not a future itinerary or permanent travel schedule.
+
+### BIO-110: Prepared turkey was a useful experiment
+
+He chose Hormel prepared turkey for its macros, reasonable price, manageable preparation and Thanksgiving character, as well as the videos he wanted to make. It was surprisingly tender and pretty good for packaged turkey, with gravy included. He was pleased with the result but unsure whether he would buy it again. This is his product experience and opinion, not an endorsement, independently verified value comparison or repeat-purchase claim.
+
+### BIO-111: Popcorn seasoning made the standout mash
+
+He devised the butter-popcorn-seasoning mash after already buying the seasoning for a Ninja Creami flavor. The goal was higher-protein cottage-cheese mashed potatoes without added butter. The mash was his favorite part of dinner and will be repeated; he said nobody could taste the cottage cheese. For him, choosing cottage cheese he likes and blending it very smooth mattered. This result does not establish that every brand or recipe tastes identical.
+
+### BIO-112: Peels worth saving
+
+This was his first attempt at air-fried potato peels. He had seen deep-fried potato-skin chips, but did not recall personally seeing an air-fried version. He experimented with peels he would otherwise discard. They turned out crispy and flavorful, adding contrast to the mash; he identified no change for the next attempt. This is not a claim to have invented air-fried potato peels.
+
+### BIO-113: Thanksgiving flavors in a different second meal
+
+The turkey quesadillas used leftovers from this exact Hormel dinner, including its gravy, as explicitly confirmed in a follow-up. Velveeta and Carb Balance tortillas made a version he found crisp, tasty and compatible with his macros. Mixing gravy with chipotle sauce was his experiment and worked very well for him. Quesadillas are already a regular meal; he would repeat this particular turkey-and-gravy version with the same leftovers and sees the broader idea as adaptable. He supplied no individual children's quotes or clean-plate claims. The precise elapsed day count is not needed to preserve this experience.
