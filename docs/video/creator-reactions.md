@@ -1,5 +1,9 @@
 # Tushar's reusable thumbnail reaction photos
 
+## Natural expressions instead of repeated toothy grins — November 29, 2026
+
+Owner rejected the quick-lunch thumbnail's repeated teeth-showing expression as strained and unpleasant. Do not default to a broad toothy grin, clenched smile, exaggerated cheek tension or a repeated excited-source expression across covers. Choose natural, story-appropriate expressions and vary the head angle, gaze and composition across a package. Prefer a relaxed closed-mouth smile, calm confidence or a subtle curious/skeptical reaction when it suits the subject. For the current two-lunch main thumbnail, use a relaxed closed mouth and no exposed teeth. Avoid pursed/straining lips and furrowed grimaces too; hiding teeth alone is not the goal. This supersedes older suggestions that repeatedly encouraged open-mouth/teeth expressions, without banning a natural open-mouth reaction when specifically appropriate or requested. Anchor each revision in real supplied references, never the rejected generated face; compare likeness, mouth anatomy and overall ease before owner review. Preserve older approved art; replace the rejected current candidate and apply this selection rule going forward.
+
 ## Likeness correction — October 26, 2026
 
 The four additional real photos are now retained in [supplied-photo-references](../../assets/creator-reactions/supplied-photo-references/), with [provenance](../../assets/creator-reactions/supplied-photo-references/manifest.json). They include front surprise, pursed surprise, three-quarter open-mouth surprise and a wink. JPEG personal metadata was removed without recompressing the image data; decoded pixels were verified identical. Use Photos2/3 as the exact identity/expression anchors for the two corrected meatball promo portraits, rather than using a rejected generated face as a reference.
