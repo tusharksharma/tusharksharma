@@ -10,6 +10,8 @@ For future long-form openings/outros, read [intro, music and subscriber treatmen
 
 Read [the confirmed Split Plate ideologies](docs/splitplate-ideologies.md): frozen/convenience ingredients count as home-cooked food when prepared at home; work hard on the star and use practical sides. For long-form YouTube editing, use [.agents/skills/splitplate-long-form-editor/SKILL.md](.agents/skills/splitplate-long-form-editor/SKILL.md), with action-matched narration and shot-specific framing to reduce clutter.
 
+For themed compilations that combine portrait cooking footage with square explanatory graphics, and for their infographic-led companion shorts, use [.agents/skills/splitplate-infographic-video/SKILL.md](.agents/skills/splitplate-infographic-video/SKILL.md) and [its instructions](docs/video/infographic-video-agent-instructions.md). This format is not a replacement for every standalone recipe short or native landscape cooking film.
+
 ## Content Strategy Standing Rule
 
 The canonical strategy is [The Split Plate 90-Day Content Growth Plan](docs/content-growth-plan.md). Apply it whenever planning or producing content, calendar entries, social packages, website destinations, analytics, or commercial work.

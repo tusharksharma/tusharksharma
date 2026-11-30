@@ -1,0 +1,4 @@
+interface:
+  display_name: "Split Plate Infographic Video"
+  short_description: "Build portrait-plus-square recipe films and infographic shorts"
+  default_prompt: "Use $splitplate-infographic-video to plan or produce a themed recipe film with portrait cooking and square explanatory graphics, plus infographic companion shorts."

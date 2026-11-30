@@ -19,6 +19,10 @@ For reusable channel intro/music and the confirmed post-intro/outro thanks, like
 
 For long-form YouTube editing and maintaining its reusable rules, use the sibling `splitplate-long-form-editor/SKILL.md`. Read `docs/splitplate-ideologies.md` for confirmed brand beliefs. Long-form action-matched narration and clutter-conscious composition have their own format requirements; do not inherit short-form duration, crop or package defaults.
 
+## Infographic long-form and companion shorts
+
+For themed recipe compilations that combine real portrait cooking footage with square explanatory graphics, and for their infographic-led companion shorts, read `docs/video/infographic-video-agent-instructions.md` and use the sibling `splitplate-infographic-video/SKILL.md`. This format is not a replacement for every standalone recipe short or native landscape cooking film.
+
 ## Short-form editing
 
 For short-form cuts, recuts, captions, covers or encoded-export QA, use the sibling `splitplate-short-form-editor/SKILL.md` and `docs/video/hyperframes-editing/README.md`. Read its snapshot CURRENT_RULES first: newer explicit preferences override older playbook examples on original-footage grading, compact-cut duration, public episode numbering and cover tails. The full production, cover and QA gates still apply. General defaults below do not override this short-form route.
