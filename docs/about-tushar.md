@@ -676,14 +676,14 @@ He increasingly prefers corn tortillas. He previously chose carb-balance tortill
 
 Source: Tushar's three direct follow-up answers for the two-lunch film. These extend BIO-103–106. No particular meeting incident, food expiry period or nutrition outcome was established.
 
-### BIO-107: Stocked components make assembly practical
+### BIO-118: Stocked components make assembly practical
 
 He keeps ready-made chicken in the fridge or freezer. Earlier he bought chicken strips from different brands and Costco; lately Kirkland chipotle chicken and bettergoods birria chicken from Walmart are his go-to shortcuts. He keeps both corn and carb-balance tortillas, making lunch mainly heating and assembly. He finds tortillas keep well, but storage and shelf life follow each package; do not claim they never spoil.
 
-### BIO-108: Lunch sometimes runs into a remote meeting
+### BIO-119: Lunch sometimes runs into a remote meeting
 
 Lunch has repeatedly been ready just as a meeting starts, or cooking has run into a meeting. He may turn his camera off and eat while attending. His current role is fully remote, and he appreciates a workplace comfortable with everyday work-from-home realities, including occasional children in the background. He had a similar routine on home days in his earlier hybrid role and enjoyed available free food on office days. His own consistent approach is moderation and tracking what he actually eats. This is recurring context, not one detailed dated incident or a recommendation about workplace meeting etiquette.
 
-### BIO-109: A normal lunch is preferable to a post-workout shake
+### BIO-120: A normal lunch is preferable to a post-workout shake
 
 He enjoys cooking and would rather have a delicious normal lunch after training than drink a protein shake. He still uses protein powder frequently as a recipe ingredient; drinking it as a shake is not his preference. Noodles and tacos are two regular lunches he enjoys that fit his goals. Do not turn this preference into a claim about optimal meal timing or a nutritional disadvantage of shakes.
