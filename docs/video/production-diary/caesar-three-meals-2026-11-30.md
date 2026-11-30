@@ -21,3 +21,14 @@ Caption QA caught one zero-duration stray W before Which in provider alignment. 
 ## Handoff
 
 One local delivery folder includes MP4, SRT, chapters, approved script, NotebookLM source brief, final QA, and authoritative editable HTML with trimmed footage, paid takes, brand assets and provenance. Camera originals and caches are not duplicated. Supporting authoring scripts predate a few manual layout changes; authoritative HTML is explicitly identified. No raw cleanup performed. Companion promos and thumbnail work are not represented as completed in this main-master handoff.
+
+
+## Companion and artwork closeout — November 30, 2026
+
+Owner approved the three new infographic-led promos and requested thumbnails and the completed package. Final portrait exports are 36.333, 39.233 and 34.900 seconds at 1080×1920, 30fps SDR BT.709. Each has an infographic explanation, real cooking inset, readable captions, a 0.2-second food-focused opening cover and the approved spoken YouTube invitation. Narration reuses approved main excerpts and the approved casserole invitation at normal speed; zero additional voice credits.
+
+All three final exports fully decoded. Measured peak levels were −3.4, −2.8 and −4.6 dBFS respectively, with no silence interval longer than one second detected. Encoded opening/body/ending samples inspected. Owner approved the moving previews; no new subjective audio audition claimed. Main film unchanged.
+
+Built-in ImageGen produced two separate landscape main-thumbnail options and clean/creator-style portrait pairs for all three promos, anchored to real food frames and a bundled real identity photo. Natural closed-mouth expressions, differing outfits/angles and no invented family reactions. Eight exact-size sRGB JPGs, lossless originals, generation briefs/provenance and optional 3:4 profile crops are included; upper headlines needed adjusted profile framing on several designs. New artwork remains ready for normal owner selection/likeness review, not treated as approved publication.
+
+Completed local delivery folder now includes main MP4, all three promo MP4s/SRTs, chapters, script, eight thumbnail options, editable projects, recipe links and filmed-variation notes, per-platform copy, relative rollout, QA and checksum manifest. No publication, scheduling or raw deletion. The infographic-led themed-compilation preference was separately committed in d8afc7f9e7. No additional biography facts arose from these editorial approvals.
