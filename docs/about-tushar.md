@@ -650,3 +650,23 @@ This was his first attempt at air-fried potato peels. He had seen deep-fried pot
 ### BIO-113: Thanksgiving flavors in a different second meal
 
 The turkey quesadillas used leftovers from this exact Hormel dinner, including its gravy, as explicitly confirmed in a follow-up. Velveeta and Carb Balance tortillas made a version he found crisp, tasty and compatible with his macros. Mixing gravy with chipotle sauce was his experiment and worked very well for him. Quesadillas are already a regular meal; he would repeat this particular turkey-and-gravy version with the same leftovers and sees the broader idea as adaptable. He supplied no individual children's quotes or clean-plate claims. The precise elapsed day count is not needed to preserve this experience.
+
+## Confirmed firsthand stories — two quick lunches, November 29, 2026
+
+Source: Tushar's ten numbered written answers in this chat on November 29, 2026. These describe his current routine and preferences; footage was recorded October 16 and 27. Exact noodle product/flavor is unconfirmed. Private interview and production records: two-quick-protein-lunches-longform-2026-11-29. These add dated lunch context without replacing earlier household or nutrition accounts.
+
+### BIO-114: Weekly lunches between meetings
+
+He usually makes these lunches after a workout on workdays, using a roughly thirty-minute break between meetings while working from home. Each is a roughly weekly repeat. Breakfast and lunch are handled separately in the household, while he cooks dinner for the family. These are primarily his lunches; his wife has tried and enjoyed the tacos but usually has her own lunch. They did not replace a particular former lunch: he wants familiar foods he enjoys to fit his goals. No comparison of fullness or regular sides was supplied.
+
+### BIO-115: Flavor and convenience earn the noodle repeat
+
+The spicy protein noodles are the most flavorful option he has tried, with a satisfying structure and what he considers high-quality texture. He likes flavorful spice rather than heat alone and uses chicken bone broth for taste and protein. A cup format is convenient. He reports paying around three to four dollars each and buying in bulk when he finds a deal; this is his recalled spending, not a current retail price. He estimates six to seven minutes for main preparation plus another two or three to finish. He would choose noodles with ten minutes available. The dictated name was Myojo spicy ramen, but exact brand/product/flavor remains unconfirmed; do not resolve it by guessing. No verified finished-meal protein-to-calorie ratio was supplied.
+
+### BIO-116: Tacos offer variety without much cooking
+
+Tacos are among his favorite foods because a different sauce can change the meal. Prepared chipotle chicken or bettergoods birria chicken are shortcuts he uses, not a claim both appear in this filmed cook. He experiments with hot sauce and chimichurri; horseradish was a personal miss. He prefers tacos overall, allowing roughly fifteen to twenty minutes, and would recommend them for variety. He would not change either current lunch. Kirkland chicken bites with Trader Joe's Hot Honey Mustard are another favorite lunch to consider for a future film, not an added recipe in this two-lunch episode.
+
+### BIO-117: Current corn-tortilla preference is about enjoyment
+
+He increasingly prefers corn tortillas. He previously chose carb-balance tortillas partly for their protein and still likes them, but currently prioritizes flavor and calories while obtaining protein elsewhere. He considers calories comparable for the particular tortillas he uses; this is not an equivalence claim for all corn and carb-balance tortillas. He has read questions about resistant starch and calorie calculations but has not established that his labels are inaccurate. Do not turn this into a nutrition controversy, label-inaccuracy claim, or description of corn tortillas in older flour-tortilla footage.

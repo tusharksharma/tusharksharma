@@ -1,0 +1,7 @@
+# November 29, 2026 — two high-protein quick lunches
+
+Owner requested a long-form pairing of Atto chicken tacos and instant noodles. Seven local original 3840x2160 60000/1001 SDR BT709 files identified. Private metadata and source sampling saved in outputs/two-quick-protein-lunches-longform-2026-11-29. No finished edit or publishing outcome claimed.
+
+Ten written interview answers received November 29. Added BIO-103–106, deduplicating established shortcut/household principles and preserving current preference versus filmed history. Exact noodle product/flavor unconfirmed despite website Miyoka wording and owner Myojo recollection. Do not use website nutrition as verified filmed-meal macros without reconciling the ingredients/amounts. No fullness verdict or sides invented.
+
+Production remains picture/action review and exact-script preparation. No paid narration generated or newly authorized; no final export, upload, schedule or release date. Planned main plus three distinct promos follows existing package review gates.
