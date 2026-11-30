@@ -3,6 +3,10 @@ name: splitplate-thumbnail-creator
 description: Create or revise The Split Plate thumbnails and social covers with Tushar's bundled real face and reaction references, story-specific ImageGen portraits, truthful food imagery and likeness review. Use for thumbnail artwork; video editing and publishing are separate workflows.
 ---
 
+## Natural expressions instead of repeated toothy grins — November 29, 2026
+
+Owner rejected the quick-lunch thumbnail's repeated teeth-showing expression as strained and unpleasant. Do not default to a broad toothy grin, clenched smile, exaggerated cheek tension or a repeated excited-source expression across covers. Choose natural, story-appropriate expressions and vary the head angle, gaze and composition across a package. Prefer a relaxed closed-mouth smile, calm confidence or a subtle curious/skeptical reaction when it suits the subject. For the current two-lunch main thumbnail, use a relaxed closed mouth and no exposed teeth. Avoid pursed/straining lips and furrowed grimaces too; hiding teeth alone is not the goal. This supersedes older suggestions that repeatedly encouraged open-mouth/teeth expressions, without banning a natural open-mouth reaction when specifically appropriate or requested. Anchor each revision in real supplied references, never the rejected generated face; compare likeness, mouth anatomy and overall ease before owner review. Preserve older approved art; replace the rejected current candidate and apply this selection rule going forward.
+
 # Split Plate thumbnail creator
 
 This skill is self-contained: real face references travel with the skill. Resolve every path relative to this folder, not the working directory or an old episode. Read [the asset guide](references/face-library.md) and inspect the selected real images before use. Do not routinely ask Tushar to upload the same photos again.
