@@ -74,6 +74,10 @@ For future long-form episodes, read [Intro, music and subscriber treatment](docs
 
 For long-form YouTube edits and reusable long-form rules, use [.agents/skills/splitplate-long-form-editor/SKILL.md](.agents/skills/splitplate-long-form-editor/SKILL.md). Build the picture sequence before matching narration to visible actions and confirmed stories. Frame around food and cooking to reduce clutter; adapt the crop per shot. Record the requested duration, delivery format and credit cap per project rather than inheriting short-form settings.
 
+## Infographic Long-Form and Companion Shorts
+
+For themed recipe compilations that combine real portrait cooking footage with explanatory graphics, and for their infographic-led companion shorts, use [.agents/skills/splitplate-infographic-video/SKILL.md](.agents/skills/splitplate-infographic-video/SKILL.md). The instruction source is [docs/video/infographic-video-agent-instructions.md](docs/video/infographic-video-agent-instructions.md). This format is not a replacement for every standalone recipe short or native landscape cooking film. Reading these instructions does not authorize paid generation, publication, scheduling, or deletion.
+
 ## Reusable Recipe Video Agent Workflow
 
 For recipe-video planning, production, review, or updates to the reusable workflow, read [.agents/skills/splitplate-video-production/SKILL.md](.agents/skills/splitplate-video-production/SKILL.md). It defines production roles, structured handoffs, recipe fidelity, checkpoints, and quality review across recipes. The existing content strategy and `docs/video/` playbooks remain authoritative over its general defaults, including narrative approval, companion cuts, footage allocation, covers, CTAs, and inventory. A request for rules or planning alone does not start video production.
