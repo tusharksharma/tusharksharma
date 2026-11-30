@@ -42,7 +42,7 @@ export async function drawStructuredHero(ctx, layout) {
   if (layout.photoSrc) {
     let img = null;
     try { img = await loadImage(layout.photoSrc); } catch { img = null; }
-    if (img) drawCover(ctx, img, 0, 0, EXPORT_SIZE, stripH);
+    if (img) drawCover(ctx, img, 0, 0, EXPORT_SIZE, stripH, layout.photoPosition);
     // gradient at photo/text boundary
     const g = ctx.createLinearGradient(0, stripH - 90, 0, stripH);
     g.addColorStop(0, "rgba(10, 10, 10, 0)");
@@ -148,7 +148,13 @@ export function HeroStructuredInner({ layout }) {
     <div className="relative w-full h-full bg-neutral-950 overflow-hidden text-white">
       {layout.photoSrc && (
         <div className="absolute inset-x-0 top-0 overflow-hidden" style={{ height: stripH }}>
-          <img src={layout.photoSrc} alt="" className="w-full h-full object-cover" loading="lazy" />
+          <img
+            src={layout.photoSrc}
+            alt=""
+            className="w-full h-full object-cover"
+            style={layout.photoPosition ? { objectPosition: layout.photoPosition } : undefined}
+            loading="lazy"
+          />
           <div
             className="absolute inset-x-0 bottom-0"
             style={{
@@ -246,6 +252,11 @@ export function buildHeroLayout(recipe, curated = {}, { index, total, isCookbook
     recipe.heroImage ||
     null;
 
+  const photoPosition =
+    curated.heroPhotoPosition ||
+    recipe.imagePosition ||
+    null;
+
   const badge = curated.heroBadge !== undefined
     ? curated.heroBadge
     : deriveBadge(recipe, { isCookbook, isSnackBox, isPowerup });
@@ -270,6 +281,7 @@ export function buildHeroLayout(recipe, curated = {}, { index, total, isCookbook
     index, total,
     recipeName: title,
     photoSrc,
+    photoPosition,
     photoStripHeight: curated.heroPhotoStripHeight || HERO_PHOTO_STRIP_HEIGHT,
     badge,
     title,

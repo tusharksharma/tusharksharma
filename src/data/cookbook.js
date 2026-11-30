@@ -1697,6 +1697,7 @@ export const sauces = [
 export const breakfasts = [
   {
     "id": "breakfast-in-a-pinch-bagel",
+    "imagePosition": "center 62%",
     "title": "Breakfast in a Pinch",
     "tagline": "No-cook 2-minute open-faced breakfast: split 1 ROYO plain bagel, spread 1 Laughing Cow wedge onto each half, and layer 2 slices of 365 Organic Black Forest ham on each half (4 slices total) for \u2248210 calories and 28g protein.",
     "heroImage": "/images/breakfast-in-a-pinch-bagel/hero-polished.webp",
@@ -1920,6 +1921,7 @@ export const breakfasts = [
   },
   {
     "id": "microwave-bagel-sando",
+    "imagePosition": "center 58%",
     "title": "Microwave Bagel Sando",
     "tagline": "Hot egg, ham, and cheese bagel sandwich in 80 seconds of microwave time: beat 2 eggs in a bowl, microwave in 20s-30s-30s passes with chopped smoked ham and Velveeta Mexican shreds, and pile onto a split Sola plain bagel for \u2248345 calories and 38g protein.",
     "heroImage": "/images/microwave-bagel-sando/hero-polished.webp",
@@ -4356,6 +4358,7 @@ export const batchPrep = [
 export const quickLunches = [
   {
     "id": "maggi-noodles-and-steak",
+    "imagePosition": "center 64%",
     "title": "Masala Maggi Noodles & Steak Bites Bowl",
     "tagline": "Keep the childhood Masala Maggi nostalgia and bolt on 20g of lean steak protein: 1 packet (70g) Maggi 2-Minute Masala noodles cooked with its Tastemaker seasoning packet + 1 tray (91g) Fresh Additions Fully Cooked Steak Bites in one bowl for 430 calories and 26g protein.",
     "heroImage": "/images/maggi-noodles-and-steak/hero-polished.webp",
@@ -19460,6 +19463,7 @@ const DESSERT_CATALOG = [
   },
   {
     "id": "cookies-and-cream-milkshake-creami",
+    "imagePosition": "center 54%",
     "title": "Cookies & Cream Milkshake Creami",
     "tagline": "Crumbl Creami Cut of the Cookies & Cream Milkshake Cookie ft. MINI OREO\u00ae (10/10): Nurri 2% milk and unflavored whey isolate with 3 HighKey Original chocolate sandwich cookies\u2014one blended into the base, one mixed into the spun pint, and one crumbled on top. About 280 calories and 35g protein for the whole finished pint.",
     "heroImage": "/images/cookies-and-cream-milkshake-creami/hero-polished.webp",
@@ -19694,6 +19698,7 @@ const DESSERT_CATALOG = [
   },
   {
     "id": "brownie-batter-cookie-creami",
+    "imagePosition": "center 56%",
     "title": "Brownie Batter Cookie Creami",
     "tagline": "Crumbl Creami Cut of the Brownie Batter Cookie (8.6/10): Nurri 2% milk and unflavored whey isolate blended with 1 tbsp Ghirardelli unsweetened Dutch-process cocoa, then folded with 1/2 of a warmed Barebells Brownie Batter protein bar. About 325\u2013330 calories and 45g protein for the whole finished pint.",
     "heroImage": "/images/brownie-batter-cookie-creami/hero-polished.webp",
@@ -19922,6 +19927,7 @@ const DESSERT_CATALOG = [
   },
   {
     "id": "cake-batter-cupcake-cookie-creami",
+    "imagePosition": "center 62%",
     "title": "Cake Batter Cupcake Cookie Creami",
     "tagline": "Crumbl Creami Cut of the Cake Batter Cupcake Cookie: Nurri 2% milk and unflavored whey isolate flavored with 1/2 tsp brown butter emulsion and 1/2 tsp vanilla extract, mixed with 1 Quest Bake Shop Birthday Cake Frosted Cookie. About 310 calories and 39g protein for the whole finished pint (Score: 6.7/10).",
     "heroImage": "/images/cake-batter-cupcake-cookie-creami/hero-polished.webp",
@@ -20154,6 +20160,7 @@ const DESSERT_CATALOG = [
   },
   {
     "id": "mint-chip-candy-cane-creami",
+    "imagePosition": "center 64%",
     "title": "Mint Chip feat. Candy Cane Creami",
     "tagline": "Peppermint-chocolate Ninja Creami: Nurri 2% milk and unflavored whey isolate with 1/4 tsp mint extract, respun with 7g Lily\u2019s chocolate melted with 3/4 tsp coconut oil, and topped with 2 crushed mini candy canes. About 310 calories and 35g protein for the whole finished pint.",
     "heroImage": "/images/mint-chip-candy-cane-creami/hero-polished.webp",
@@ -20399,6 +20406,7 @@ const DESSERT_CATALOG = [
   },
   {
     "id": "chocolate-protein-pumpkin-gummies",
+    "imagePosition": "center 62%",
     "title": "Chocolate Protein Pumpkin Gummies",
     "tagline": "Thanksgiving pumpkin-molded chocolate protein gummies inspired by Chef Out West: grass-fed beef gelatin bloomed in cool water, gently warmed with PEScience chocolate protein, cocoa powder, monk-fruit sweetener, and vanilla, then chilled in silicone pumpkin molds. About 93 calories and 18g protein per 1/4 batch.",
     "heroImage": "/images/chocolate-protein-pumpkin-gummies/hero-polished.webp",
@@ -20633,6 +20641,7 @@ const DESSERT_CATALOG = [
   },
   {
     "id": "coffee-toffee-creami",
+    "imagePosition": "center 58%",
     "title": "Coffee Toffee Creami",
     "tagline": "Decaf coffee and English toffee Ninja Creami: 1/2 tbsp decaf instant coffee blended into the Nurri 2% and whey isolate base, then 15g HEATH chocolatey English toffee bits mixed in on Respin. About 300 calories and 34g protein for the whole finished pint.",
     "heroImage": "/images/coffee-toffee-creami/hero-polished.webp",
@@ -21842,6 +21851,7 @@ export const desserts = DESSERT_CATALOG.filter((item) => !item.id.includes("crea
 export const bases = [
   {
     "id": "protein-mashed-popcorn",
+    "imagePosition": "center 70%",
     "title": "Protein Mashed Popcorn",
     "tagline": "Buttery mashed potatoes without a stick of butter: 700g peeled gold potatoes mashed with blended Good Culture 2% cottage cheese, Nurri whole protein milk, and 1 tbsp Kernel Season\u2019s Butter Popcorn Seasoning. Makes 4 servings at \u2248180 calories, 9g protein, and 1.6g fat each.",
     "heroImage": "/images/protein-mashed-popcorn/hero-polished.webp",
@@ -22059,6 +22069,7 @@ export const bases = [
   },
   {
     "id": "crispy-potato-skins",
+    "imagePosition": "center 58%",
     "title": "Crispy Potato Skins",
     "tagline": "Zero-waste crunchy topper for mashed potatoes: save 100g of potato peels, rinse and pat dry, toss with 1 tbsp olive oil and 1 tsp Kernel Season\u2019s Butter Popcorn Seasoning, and air-fry at 325\u00b0F for 15\u201320 minutes until golden and crisp.",
     "heroImage": "/images/crispy-potato-skins/hero-polished.webp",

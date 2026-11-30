@@ -82,15 +82,34 @@ export function loadImage(src) {
   });
 }
 
-export function drawCover(ctx, img, x, y, w, h) {
+export function drawCover(ctx, img, x, y, w, h, position) {
   if (!img) return;
   const iw = img.naturalWidth || img.width;
   const ih = img.naturalHeight || img.height;
   const scale = Math.max(w / iw, h / ih);
   const sw = w / scale;
   const sh = h / scale;
-  const sx = (iw - sw) / 2;
-  const sy = (ih - sh) / 2;
+  let fx = 0.5;
+  let fy = 0.5;
+  if (typeof position === "string" && position.trim()) {
+    const parts = position.trim().split(/\s+/);
+    const parsePart = (p) => {
+      if (!p) return 0.5;
+      if (p.endsWith("%")) return Math.max(0, Math.min(1, parseFloat(p) / 100));
+      if (p === "top" || p === "left") return 0;
+      if (p === "bottom" || p === "right") return 1;
+      return 0.5;
+    };
+    if (parts.length === 1) {
+      if (parts[0] === "top" || parts[0] === "bottom") fy = parsePart(parts[0]);
+      else fx = parsePart(parts[0]);
+    } else {
+      fx = parsePart(parts[0]);
+      fy = parsePart(parts[1]);
+    }
+  }
+  const sx = (iw - sw) * fx;
+  const sy = (ih - sh) * fy;
   ctx.drawImage(img, sx, sy, sw, sh, x, y, w, h);
 }
 
