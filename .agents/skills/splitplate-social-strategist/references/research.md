@@ -49,3 +49,26 @@ Meta's ranking overview was also accessible, but does not establish current exac
 Sources checked November 1: https://about.fb.com/news/2023/06/how-ai-ranks-content-on-facebook-and-instagram/ ; https://support.tiktok.com/en/using-tiktok/growing-your-audience/creator-search-insights ; https://support.tiktok.com/en/using-tiktok/exploring-videos/how-tiktok-recommends-content
 
 Source routing correction: https://support.google.com/youtube/answer/11914225 and https://support.google.com/youtube/answer/12942217 resolved to Video-oriented pages in this check. Do not cite them as Shorts-specific documentation without selecting and reading the Shorts route.
+
+## Maintenance review — December 1, 2026
+
+### November 16 co-viewing change: annotate the measurement boundary
+
+The YouTube Data API revision log says public counts now estimate people watching together on TV across formats; engaged views exclude those co-views. Do not interpret a public-counter increase across this boundary as more playbacks or stronger retention.
+Source, fetched December 1: https://developers.google.com/youtube/data/revision_history
+
+The Analytics/Reporting revision log also changes views and estimatedMinutesWatched for co-viewing. Record metric version, reporting period and device mix before comparing watch-time or follower-conversion rates across November 16. Do not merge older and newer counters without flagging the break.
+Source, fetched December 1: https://developers.google.com/youtube/reporting/revision_history
+
+YouTube's current performance help distinguishes engaged-view-based AVD/percentage viewed from watch hours including co-viewers. Preserve that population distinction; multiplying a displayed average by public views is not a valid reconstruction of watch hours. The help page also describes a co-view rate and temporary co-viewed metric; verify their presence and definitions in the actual export before adjusting figures.
+Source, fetched December 1: https://support.google.com/youtube/answer/12220281
+
+For The Split Plate, mark future YouTube reports that cross this definition boundary and retain actual watch-time/subscriber metrics separately from view-gain momentum. This does not authorize modifying the existing collector, backfilling history or changing publishing cadence.
+
+### Other platforms and evidence limits
+
+TikTok's Creator Search Insights announcement was fetched at its working hyphenated URL, https://newsroom.tiktok.com/creator-search-insights?lang=en . It remains a March 2024 announcement, not new eligibility evidence. The current search-insights help page remains blocked and music help redirects to an inaccessible FAQ. Existing account/region and audio-rights checks remain.
+
+The attempted Instagram official content-protection article at https://creators.instagram.com/blog/introducing-content-protection-on-instagram returned HTTP 429. Do not treat third-party November reports as verification of eligibility, enrollment or enforcement choices. No new Instagram instruction or account action is established.
+
+YouTube's official community index links November Studio/Research updates and October Shorts-originality guidance, but the fetched article bodies were not sufficiently readable to establish detailed behavior. Preserve existing instructions rather than inferring a new ranking formula or account-wide feature availability. Checked December 1: https://support.google.com/youtube/blogs?hl=en .
