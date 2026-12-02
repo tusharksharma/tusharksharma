@@ -2675,6 +2675,8 @@ export const breakfasts = [
   },
   {
     id: "protein-corn-flakes",
+    video: "/videos/protein-corn-flakes/898-Protein-Corn-Flakes-Light.mp4",
+    videoPoster: "/images/protein-corn-flakes/hero.webp",
     title: "Protein Corn Flakes",
     tagline: "The 'this shouldn't work but somehow does' high-protein cereal. Hot Nurri + dry flakes = warm vanilla cereal milk that hits 34g protein.",
     heroImage: "/images/protein-corn-flakes/hero.webp",
@@ -4356,6 +4358,268 @@ export const batchPrep = [
 ];
 
 export const quickLunches = [
+  {
+    "id": "greek-yogurt-tuna-sandwich",
+    "imagePosition": "center 56%",
+    "title": "Greek Yogurt Tuna Sandwich",
+    "tagline": "Blind-taste-tested against mayo (scored 8/10 vs 9/10 for mayo — barely tellable) at ≈125 calories and 23g protein per sandwich on Inked Keto sourdough: 87 fewer calories and 3g more protein than the mayo filling.",
+    "heroImage": "/images/greek-yogurt-tuna-sandwich/hero-polished.webp",
+    "prepImage": "/images/greek-yogurt-tuna-sandwich/spread-on-inked-sourdough.webp",
+    "prepImageCaption": "Flaked chunk light tuna mixed with diced celery, yellow mustard, Dan-O's seasoning, pickle brine, and plain FAGE 0% Greek yogurt spread across two slices of Inked Keto Big Bread Wolf sourdough.",
+    "video": "/videos/greek-yogurt-tuna-sandwich/906-Greek-Yogurt-Tuna-Sandwich.mp4",
+    "videoPoster": "/images/greek-yogurt-tuna-sandwich/hero-polished.webp",
+    "videoVariants": [
+      {
+        "label": "Blind Taste Test: Mayo vs Greek Yogurt",
+        "src": "/videos/greek-yogurt-tuna-sandwich/905-Tuna-Blind-Test.mp4"
+      }
+    ],
+    "calories": 125,
+    "caloriesPerServing": 125,
+    "protein": 23,
+    "proteinPerServing": 23,
+    "servings": 1,
+    "servingSize": "1 sandwich (1 logged Greek yogurt tuna filling serving + 2 slices Inked Keto sourdough)",
+    "time": "5 min",
+    "flavorProfile": "Creamy, bright, briny deli-style tuna salad with crisp celery crunch and tangy mustard-pickle finish",
+    "bestFor": [
+      "Quick Lunch",
+      "High protein",
+      "Cutting-friendly",
+      "5-minute no-cook"
+    ],
+    "useThisWhen": "You want a real tuna salad sandwich during a cut for ≈125 calories and 23g of protein without losing the creamy texture of mayo.",
+    "flavorTarget": "Classic yellow-mustard and pickle-brine deli tuna salad where plain FAGE 0% Greek yogurt stays rich and creamy rather than sour.",
+    "coreRatio": "1 logged Greek yogurt tuna filling serving (65 cal / 15g P) + 2 slices Inked Keto Big Bread Wolf sourdough (60 cal / 8g P) = ≈125 cal & 23g protein.",
+    "splitNote": {
+      "adult": "1 serving of Greek yogurt tuna filling on 2 slices of Inked Keto sourdough (≈125 cal / 23g protein) — or stir leftover mayo and yogurt fillings together for an even richer hybrid.",
+      "kid": "Spread the mild tuna salad onto regular toasted sourdough or serve with crackers and sliced cucumber."
+    },
+    "ingredients": [
+      "--- STARTING AMOUNTS PER BOWL (TWO-BOWL COMPARISON PLAN) ---",
+      "~4 1/2 oz drained Chicken of the Sea chunk light tuna in water, flaked",
+      "~2 tbsp plain FAGE Total 0% Greek yogurt (swap Chosen Foods mayo in a comparison bowl if blind-testing)",
+      "1 1/2 tbsp finely diced celery",
+      "2/3 tsp French's yellow mustard (add an extra teaspoon next time if you want even more classic deli tang)",
+      "Dan-O's seasoning and a splash of pickle brine, to taste",
+      "--- BREAD (PER SANDWICH) ---",
+      "2 slices Inked Keto Big Bread Wolf sourdough (~60 cal, 8g protein, 2g fat, 22g total carbs for 2 slices)"
+    ],
+    "steps": [
+      {
+        "text": "DRAIN & FLAKE TUNA: Drain the Chicken of the Sea chunk light tuna in water thoroughly and flake it finely in a bowl so it absorbs the dressing evenly.",
+        "image": "/images/greek-yogurt-tuna-sandwich/drain-and-flake-tuna.webp",
+        "imageAlt": "Drained and flaked chunk light tuna in a small red ceramic bowl"
+      },
+      {
+        "text": "ADD CELERY, MUSTARD & PICKLE BRINE: Add finely diced celery, French's yellow mustard, Dan-O's seasoning, and a splash of pickle brine.",
+        "image": "/images/greek-yogurt-tuna-sandwich/celery-mustard-seasoning.webp",
+        "imageAlt": "Diced green celery, yellow mustard, and herb seasoning added to flaked tuna"
+      },
+      {
+        "text": "STIR IN FAGE 0% GREEK YOGURT: Spoon in plain FAGE Total 0% Greek yogurt and fold everything together until creamy and cohesive.",
+        "image": "/images/greek-yogurt-tuna-sandwich/add-fage-greek-yogurt.webp",
+        "imageAlt": "Adding thick plain FAGE 0% Greek yogurt to the tuna bowl"
+      },
+      {
+        "text": "MIX SMOOTH: Stir until every flake of tuna is coated and the celery and mustard are evenly distributed (65 cal, 15g protein per logged filling serving).",
+        "image": "/images/greek-yogurt-tuna-sandwich/mixed-greek-yogurt-tuna.webp",
+        "imageAlt": "Creamy freshly mixed Greek yogurt tuna salad in a ceramic bowl"
+      },
+      {
+        "text": "SPREAD ON INKED KETO SOURDOUGH: Spread one serving of Greek yogurt tuna filling across 2 slices of Inked Keto Big Bread Wolf sourdough and slice in half (≈125 cal, 23g protein).",
+        "image": "/images/greek-yogurt-tuna-sandwich/spread-on-inked-sourdough.webp",
+        "imageAlt": "Spreading creamy Greek yogurt tuna salad onto Inked Keto sourdough bread"
+      }
+    ],
+    "troubleshooting": [
+      {
+        "problem": "Greek yogurt tuna tastes slightly tangy compared to mayo",
+        "fix": "Yellow mustard and a splash of pickle brine mask the yogurt tang completely. In Tushar's blindfold taste test, mayo scored 9/10 and Greek yogurt scored 8/10 (barely distinguishable) — adding an extra teaspoon of yellow mustard closes the gap even further."
+      },
+      {
+        "problem": "How the MacroFactor numbers compare to mayo",
+        "fix": "Per equal logged filling serving in MacroFactor: Greek yogurt tuna filling = 65 cal / 15g protein / 0g fat / 1g carbs vs Mayo tuna filling = 152 cal / 12g protein / 11g fat / 0g carbs (87 fewer calories and 3g more protein for Greek yogurt). Adding 2 slices Inked Keto sourdough (~60 cal / 8g protein) brings the sandwich to ≈125 cal / 23g protein (yogurt) vs ≈212 cal / 20g protein (mayo)."
+      }
+    ],
+    "brands": [
+      {
+        "name": "FAGE",
+        "item": "Total 0% Plain Greek Yogurt",
+        "why": "Thick, strained texture mimics mayonnaise without watering down the tuna salad."
+      },
+      {
+        "name": "Inked Keto",
+        "item": "Big Bread Wolf Sourdough",
+        "why": "30 calories and 4g protein per slice (60 cal / 8g protein for 2 slices) with real sourdough chew."
+      },
+      {
+        "name": "Chicken of the Sea",
+        "item": "Chunk Light Tuna in Water",
+        "why": "Ultra-lean pantry protein anchor ready in seconds."
+      },
+      {
+        "name": "Dan-O's",
+        "item": "Original Seasoning",
+        "why": "Savory herb-and-spice boost without extra sodium overload."
+      }
+    ],
+    "mealPrep": {
+      "storage": "Keep the mixed Greek yogurt tuna salad in an airtight container in the fridge for up to 2–3 days; assemble onto bread right before eating.",
+      "lasts": "2–3 days refrigerated (filling only).",
+      "reheat": "Serve cold straight from the fridge, or lightly toast the Inked Keto sourdough before spreading."
+    },
+    "socialHashtags": [
+      "#TunaSandwich",
+      "#HighProteinLunch",
+      "#GreekYogurt",
+      "#30DayCut",
+      "#TheSplitPlate"
+    ],
+    "socialImages": [
+      "/images/greek-yogurt-tuna-sandwich/drain-and-flake-tuna.webp",
+      "/images/greek-yogurt-tuna-sandwich/celery-mustard-seasoning.webp",
+      "/images/greek-yogurt-tuna-sandwich/add-fage-greek-yogurt.webp",
+      "/images/greek-yogurt-tuna-sandwich/mixed-greek-yogurt-tuna.webp",
+      "/images/greek-yogurt-tuna-sandwich/spread-on-inked-sourdough.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "Blind-Tested Swap • Quick Lunch",
+      "heroAccent": "amber",
+      "heroTitle": "Greek Yogurt Tuna Sandwich",
+      "heroStats": [
+        {
+          "value": "≈125 cal",
+          "label": "whole sandwich (2 slices)"
+        },
+        {
+          "value": "23g P",
+          "label": "87 fewer cal than mayo"
+        },
+        {
+          "value": "8/10 vs 9/10",
+          "label": "blindfolded taste test"
+        }
+      ],
+      "hook": "Blind-tested mayo vs FAGE 0% Greek yogurt tuna salad: barely tellable, 87 fewer calories, and 3g more protein — ≈125 calories and 23g protein on two slices of Inked Keto sourdough.",
+      "captionTitle": "Greek Yogurt Tuna Sandwich — ≈125 cal / 23g protein",
+      "captionBody": "My Greek yogurt tuna sandwich comes out to about 125 calories and 23g protein with one logged serving of filling and two slices of Inked Keto sourdough.\n\nBlindfold test verdict: Mayo scored 9/10 and Greek yogurt scored 8/10 — barely tellable, and adding an extra teaspoon of mustard makes it even closer.\n\nMacroFactor comparison (equal filling serving)\n• Greek yogurt tuna filling: 65 cal · 15g protein · 0g fat · 1g carbs\n• Mayo tuna filling: 152 cal · 12g protein · 11g fat · 0g carbs\n• Difference: 87 fewer calories and 3g more protein for Greek yogurt\n• On 2 slices Inked Keto sourdough (~60 cal · 8g protein): ≈125 cal / 23g protein (yogurt) vs ≈212 cal / 20g protein (mayo)\n\nStarting amounts (per bowl)\n• ~4 1/2 oz drained chunk light tuna in water\n• ~2 tbsp plain FAGE Total 0% Greek yogurt\n• 1 1/2 tbsp diced celery\n• 2/3 tsp French's yellow mustard\n• Dan-O's seasoning & a splash of pickle brine to taste\n• 2 slices Inked Keto Big Bread Wolf sourdough\n\nSave this for your next 5-minute high-protein lunch.\n\n#TunaSandwich #HighProteinLunch #GreekYogurt #30DayCut #TheSplitPlate",
+      "heroPhoto": "/images/greek-yogurt-tuna-sandwich/hero-polished.webp",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Greek Yogurt Tuna Filling (65 cal / 15g P logged)",
+          "items": [
+            {
+              "quantity": "~4 1/2 oz",
+              "text": "Drained chunk light tuna in water, flaked"
+            },
+            {
+              "quantity": "~2 tbsp",
+              "text": "Plain FAGE Total 0% Greek yogurt"
+            },
+            {
+              "quantity": "1 1/2 tbsp",
+              "text": "Finely diced crisp celery"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Tangy Deli Flavor & Keto Bread (+60 cal / 8g P)",
+          "items": [
+            {
+              "quantity": "2/3 tsp+",
+              "text": "French's yellow mustard (+1 tsp extra if you want even more tang)"
+            },
+            {
+              "quantity": "To taste",
+              "text": "Dan-O's seasoning & a splash of pickle brine"
+            },
+            {
+              "quantity": "2 slices",
+              "text": "Inked Keto Big Bread Wolf sourdough (~60 cal, 8g protein)"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        {
+          "src": "/images/greek-yogurt-tuna-sandwich/drain-and-flake-tuna.webp",
+          "layout": "side"
+        },
+        {
+          "src": "/images/greek-yogurt-tuna-sandwich/celery-mustard-seasoning.webp",
+          "layout": "side"
+        }
+      ],
+      "methodLabel": "FLAKE, SEASON, FOLD & SPREAD",
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Build the Tuna Salad Bowl",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Drain & flake the tuna dry",
+              "body": "Drain chunk light tuna in water thoroughly and flake finely in a bowl."
+            },
+            {
+              "number": 2,
+              "heading": "Fold in celery, mustard, brine & FAGE 0%",
+              "body": "Stir in diced celery, yellow mustard, Dan-O's seasoning, a splash of pickle brine, and plain FAGE Total 0% Greek yogurt until creamy."
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Spread & Compare the Macros",
+          "items": [
+            {
+              "number": 3,
+              "heading": "Spread on 2 slices Inked Keto sourdough",
+              "body": "Pile one serving of Greek yogurt tuna filling onto 2 slices of Inked Keto sourdough and slice in half."
+            },
+            {
+              "number": 4,
+              "heading": "Optional leftover hack",
+              "body": "If making both bowls for the family, stir leftover mayo and yogurt salads together for a creamy mid-calorie blend."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        {
+          "src": "/images/greek-yogurt-tuna-sandwich/add-fage-greek-yogurt.webp",
+          "layout": "side"
+        },
+        {
+          "src": "/images/greek-yogurt-tuna-sandwich/spread-on-inked-sourdough.webp",
+          "layout": "side"
+        }
+      ],
+      "servingPhoto": {
+        "src": "/images/greek-yogurt-tuna-sandwich/mixed-greek-yogurt-tuna.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Yogurt (≈125 cal / 23g P) vs Mayo (≈212 cal / 20g P)",
+          "items": [
+            {
+              "text": "Equal logged filling serving in MacroFactor: Greek yogurt = 65 cal / 15g P vs Mayo = 152 cal / 12g P (87 fewer calories and 3g more protein). Blindfold taste test: Mayo 9/10 vs Greek Yogurt 8/10."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "Would you pick the 125-cal Greek yogurt tuna sandwich or stick with mayo?"
+    }
+  },
   {
     "id": "maggi-noodles-and-steak",
     "imagePosition": "center 64%",
@@ -21849,6 +22113,262 @@ export const desserts = DESSERT_CATALOG.filter((item) => !item.id.includes("crea
 // with crispy chicken on top, etc.). Eat solo when you need a quick base, or
 // stack them into bigger meals.
 export const bases = [
+  {
+    "id": "homemade-creami-protein-base",
+    "imagePosition": "center 54%",
+    "title": "Homemade Creami Protein Base",
+    "tagline": "Stop paying $8–$10 for store protein pints: this 4-ingredient Ninja CREAMi base comes in around $3.60 for ≈270 calories and 44g protein with whey (or ≈$2.27, 210 calories, and 30g protein without whey) before flavors and mix-ins.",
+    "heroImage": "/images/homemade-creami-protein-base/hero-polished.webp",
+    "prepImage": "/images/homemade-creami-protein-base/whey-sweetener-guar-gum.webp",
+    "prepImageCaption": "12 fl oz Nurri 2% ultra-filtered protein milk, 15g Opportuniteas unflavored whey isolate, 24g Swerve Brown sweetener, 1/8 tsp guar gum, and a pinch of salt — frothed smooth in a Ninja CREAMi pint.",
+    "video": "/videos/homemade-creami-protein-base/907-Stop-Paying-For-Protein-Pints.mp4",
+    "videoPoster": "/images/homemade-creami-protein-base/hero-polished.webp",
+    "calories": 270,
+    "caloriesPerServing": 270,
+    "protein": 44,
+    "proteinPerServing": 44,
+    "servings": 1,
+    "servingSize": "1 whole Ninja CREAMi pint base (before flavors & mix-ins)",
+    "time": "3 min prep + freeze",
+    "flavorProfile": "Clean, neutral, creamy sweet-milk ice cream canvas ready for cocoa, coffee, vanilla, bakery emulsions, and mix-ins",
+    "bestFor": [
+      "Creami Master Base",
+      "Budget-friendly (<$4)",
+      "High protein (44g)",
+      "Custom flavors"
+    ],
+    "useThisWhen": "You want a full Ninja CREAMi pint for under $4 instead of paying $8–$10 at the grocery store — with 44g of protein before you even pick a flavor or mix-in.",
+    "flavorTarget": "Rich, scoopable, ice-crystal-free soft-serve base using ultra-filtered milk, unflavored whey isolate, sweetener, guar gum, and a pinch of salt.",
+    "coreRatio": "12 fl oz Nurri 2% milk + 15g unflavored whey isolate (optional) + 24g Swerve Brown + 1/8 tsp guar gum + pinch of salt = ≈$3.60, 270 cal, 44g protein.",
+    "splitNote": {
+      "adult": "Full example pint with whey: ≈270 calories, 44g protein, ≈$3.60 before flavors/mix-ins. Add black or Dutch cocoa, coffee, vanilla, or bakery emulsions, then spin in chocolate chips, a sandwich cookie, or brownie pieces.",
+      "kid": "Skip the whey for a simpler base (≈210 cal / 30g protein / ≈$2.27) and share scoops with cookie or chocolate chip mix-ins."
+    },
+    "ingredients": [
+      "--- EXAMPLE HOMEMADE WHEY BASE (≈$3.60 · 270 CAL · 44g PROTEIN) ---",
+      "12 fl oz Nurri 2% ultra-filtered protein milk (210 cal, 30g protein — ≈$1.59 at $6.88 / 52 fl oz)",
+      "15g Opportuniteas unflavored grass-fed whey protein isolate (60 cal, 14g protein — ≈$1.32 at $39.99 / 1 lb; omit for a ≈$2.27 / 210 cal / 30g P base)",
+      "24g Swerve Brown sweetener (0 cal — ≈$0.64 at $8.99 / 12 oz)",
+      "1/8 tsp guar gum + a pinch of salt (0 cal — ≈$0.05)",
+      "--- OPTIONAL FLAVORS & MIX-INS (COUNTED SEPARATELY) ---",
+      "Base flavors: black or Dutch cocoa (e.g. Guittard Cocoa Rouge), instant coffee/espresso, vanilla extract, or bakery emulsions",
+      "Mix-ins: chocolate chips, a sandwich cookie, or brownie pieces"
+    ],
+    "steps": [
+      {
+        "text": "POUR 12 FL OZ ULTRA-FILTERED MILK: Pour 12 fl oz of cold Nurri 2% ultra-filtered protein milk into a Ninja CREAMi pint tub (210 cal, 30g protein).",
+        "image": "/images/homemade-creami-protein-base/nurri-milk-pint.webp",
+        "imageAlt": "Nurri 2% ultra-filtered protein milk beside a clear Ninja CREAMi pint filled with 12 fl oz milk"
+      },
+      {
+        "text": "ADD WHEY, SWEETENER, GUAR GUM & SALT: Add 15g Opportuniteas unflavored whey isolate (optional +14g protein), 24g Swerve Brown sweetener, 1/8 tsp guar gum, and a pinch of salt.",
+        "image": "/images/homemade-creami-protein-base/whey-sweetener-guar-gum.webp",
+        "imageAlt": "Adding unflavored whey isolate, Swerve Brown sweetener, guar gum, and salt to the CREAMi pint"
+      },
+      {
+        "text": "CUSTOMIZE YOUR FLAVOR: Keep it plain sweet cream or add black/Dutch cocoa, coffee, vanilla, or bakery emulsions right into the pint.",
+        "image": "/images/homemade-creami-protein-base/cocoa-and-flavor-bases.webp",
+        "imageAlt": "Three Ninja CREAMi pints being customized with Dutch cocoa powder on a wood counter"
+      },
+      {
+        "text": "FROTH COMPLETELY SMOOTH & FREEZE: Use a handheld milk frother to dissolve the whey, sweetener, and guar gum completely with zero clumps, then freeze flat for 24 hours.",
+        "image": "/images/homemade-creami-protein-base/froth-smooth-in-pints.webp",
+        "imageAlt": "Frothed smooth Ninja CREAMi protein bases using a handheld electric milk frother"
+      },
+      {
+        "text": "SPIN & ADD MIX-INS: Spin on Lite Ice Cream (add a splash of milk and re-spin if powdery), then run Mix-In with chocolate chips, a sandwich cookie, or brownie pieces.",
+        "image": "/images/homemade-creami-protein-base/spun-creami-scoop.webp",
+        "imageAlt": "Freshly spun creamy Ninja CREAMi chocolate protein ice cream scoop lifted on a spoon"
+      }
+    ],
+    "troubleshooting": [
+      {
+        "problem": "How the cost compares to store-bought protein pints",
+        "fix": "Store protein pints regularly run $8–$10 (for example, Kroger listed Protein Pints Mint Chip at $7.99 for 16 fl oz / 30g protein, and Sprouts listed 14 fl oz Rivo at $9.99). This 12 fl oz homemade base with whey is ≈$3.60 for 270 calories and 44g protein (or ≈$2.27 without whey for 210 calories and 30g protein), before optional flavors and mix-ins."
+      },
+      {
+        "problem": "Guar gum clumps up when added straight to cold milk",
+        "fix": "Sprinkle the 1/8 tsp guar gum on top of the sweetener and whey and froth immediately with a handheld milk frother so it hydrates evenly with no gel lumps."
+      }
+    ],
+    "brands": [
+      {
+        "name": "Nurri",
+        "item": "2% Ultra-Filtered Protein Milk",
+        "why": "12 fl oz delivers 30g protein for 210 calories and ≈$1.59, giving a rich, creamy frozen texture."
+      },
+      {
+        "name": "Opportuniteas",
+        "item": "Unflavored Grass-Fed Whey Isolate",
+        "why": "Adds 14g pure protein for 60 calories per 15g scoop without changing your chosen flavor."
+      },
+      {
+        "name": "Swerve",
+        "item": "Brown Sweetener",
+        "why": "Zero-calorie brown sugar depth that helps keep the frozen pint scoopable."
+      },
+      {
+        "name": "Bob's Red Mill",
+        "item": "Guar Gum",
+        "why": "Just 1/8 tsp prevents ice crystals and creates thick, bakery-style soft serve."
+      }
+    ],
+    "mealPrep": {
+      "storage": "Prep 3–4 pints at once in 5 minutes and freeze flat on a level freezer shelf so you always have a pint ready to spin.",
+      "lasts": "Up to 1–2 months frozen in sealed Ninja CREAMi pints.",
+      "reheat": "Spin straight from frozen on Lite Ice Cream, add a splash of milk if crumbly, and Re-Spin once."
+    },
+    "socialHashtags": [
+      "#NinjaCreami",
+      "#ProteinIceCream",
+      "#CreamiBase",
+      "#HighProteinDessert",
+      "#TheSplitPlate"
+    ],
+    "socialImages": [
+      "/images/homemade-creami-protein-base/nurri-milk-pint.webp",
+      "/images/homemade-creami-protein-base/whey-sweetener-guar-gum.webp",
+      "/images/homemade-creami-protein-base/cocoa-and-flavor-bases.webp",
+      "/images/homemade-creami-protein-base/froth-smooth-in-pints.webp",
+      "/images/homemade-creami-protein-base/spun-creami-scoop.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "Under $4 vs $8–$10 Pints • Master Base",
+      "heroAccent": "amber",
+      "heroTitle": "Homemade Creami Protein Base",
+      "heroStats": [
+        {
+          "value": "≈$3.60",
+          "label": "vs $8–$10 store pints"
+        },
+        {
+          "value": "270 cal",
+          "label": "whole base w/ whey"
+        },
+        {
+          "value": "44g P",
+          "label": "30g P ($2.27) w/o whey"
+        }
+      ],
+      "hook": "Eight to ten bucks for a store protein pint? This 4-ingredient Ninja CREAMi base comes in under $4 for ≈270 calories and 44g protein before flavors and mix-ins.",
+      "captionTitle": "Stop Paying $8–$10 for Protein Pints — Homemade Creami Base (≈$3.60 · 270 cal · 44g P)",
+      "captionBody": "Eight to ten bucks for a store protein pint? My Ninja CREAMi base comes in around $3.60, and you control every flavor and mix-in.\n\nExample homemade whey base (before flavors & mix-ins)\n• 12 fl oz Nurri 2% ultra-filtered protein milk — 210 cal · 30g P · ≈$1.59\n• 15g Opportuniteas unflavored whey isolate — 60 cal · 14g P · ≈$1.32\n• 24g Swerve Brown sweetener — 0 cal · ≈$0.64\n• 1/8 tsp guar gum + pinch of salt — 0 cal · ≈$0.05\n• Whole example base: ≈$3.60 · 270 calories · 44g protein\n• Without whey: ≈$2.27 · 210 calories · 30g protein\n\nFlavor & mix-in ideas\n• Flavors: black or Dutch cocoa, coffee, vanilla, or bakery emulsions\n• Mix-ins: chocolate chips, a sandwich cookie, or brownie pieces\n\nSave this for your next Creami batch.\n\n#NinjaCreami #ProteinIceCream #HighProteinDessert #TheSplitPlate",
+      "heroPhoto": "/images/homemade-creami-protein-base/hero-polished.webp",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Core Base — ≈$3.60 · 270 cal · 44g P",
+          "items": [
+            {
+              "quantity": "12 fl oz",
+              "text": "Nurri 2% ultra-filtered protein milk (210 cal, 30g P, ≈$1.59)"
+            },
+            {
+              "quantity": "15g (opt.)",
+              "text": "Opportuniteas unflavored whey isolate (60 cal, 14g P, ≈$1.32)"
+            },
+            {
+              "quantity": "24g + 1/8 tsp",
+              "text": "Swerve Brown sweetener (≈$0.64) + guar gum & pinch of salt (≈$0.05)"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Flavor & Mix-In Canvas (Additional)",
+          "items": [
+            {
+              "quantity": "Base flavors",
+              "text": "Black or Dutch cocoa, coffee, vanilla, or bakery emulsions"
+            },
+            {
+              "quantity": "Mix-ins",
+              "text": "Chocolate chips, a sandwich cookie, or brownie pieces"
+            },
+            {
+              "quantity": "No-whey option",
+              "text": "Skip whey for ≈$2.27 · 210 calories · 30g protein"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        {
+          "src": "/images/homemade-creami-protein-base/nurri-milk-pint.webp",
+          "layout": "side"
+        },
+        {
+          "src": "/images/homemade-creami-protein-base/whey-sweetener-guar-gum.webp",
+          "layout": "side"
+        }
+      ],
+      "methodLabel": "POUR, FROTH, FREEZE & SPIN",
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Mix & Flavor Right in the Pint",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Combine milk, whey, sweetener, guar gum & salt",
+              "body": "Add 12 fl oz Nurri 2% milk, 15g unflavored whey, 24g Swerve Brown, 1/8 tsp guar gum, and a pinch of salt to a CREAMi pint."
+            },
+            {
+              "number": 2,
+              "heading": "Add flavors & froth smooth",
+              "body": "Add cocoa, coffee, vanilla, or bakery emulsions and froth with a handheld frother until completely dissolved."
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Freeze Flat & Spin",
+          "items": [
+            {
+              "number": 3,
+              "heading": "Freeze level for 24 hours",
+              "body": "Batch 3–4 pints at once so you never reach for an $8–$10 grocery store pint."
+            },
+            {
+              "number": 4,
+              "heading": "Spin on Lite Ice Cream + Mix-In",
+              "body": "Spin on Lite Ice Cream (re-spin with a splash of milk if needed), then mix in chocolate chips, cookies, or brownie chunks."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        {
+          "src": "/images/homemade-creami-protein-base/cocoa-and-flavor-bases.webp",
+          "layout": "side"
+        },
+        {
+          "src": "/images/homemade-creami-protein-base/froth-smooth-in-pints.webp",
+          "layout": "side"
+        }
+      ],
+      "servingPhoto": {
+        "src": "/images/homemade-creami-protein-base/spun-creami-scoop.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Cost & Macro Proof (Before Flavors & Mix-Ins)",
+          "items": [
+            {
+              "text": "With 15g whey: ≈$3.60 · 270 cal · 44g protein. Without whey: ≈$2.27 · 210 cal · 30g protein. Store protein pints regularly run $7.99–$9.99 for 14–16 fl oz."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "What is your go-to flavor and mix-in combo for a homemade Creami pint?"
+    }
+  },
   {
     "id": "protein-mashed-popcorn",
     "imagePosition": "center 70%",
