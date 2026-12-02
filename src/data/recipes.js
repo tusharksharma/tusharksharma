@@ -28341,6 +28341,12 @@ const recipes = [
     "editorialNotes": [
       "Inventory 883 package: Crispy Corn & Cheese Taco Shells with Birria. Video: 883-Crispy-Corn-Cheese-Birria-Tacos.mp4.",
       "MacroFactor 4-share batch log: 359 cal / 35.5g protein / 22.6g carbs / 15.8g fat / 3g fiber per 1/4 batch. 8 rounds total for 3 adults (2 rounds each) + 2 kids (1 round each + roll)."
+    ],
+    "videoVariants": [
+      {
+        "label": "26s Light Cut",
+        "src": "/videos/crispy-corn-cheese-birria-tacos/893-Crispy-Corn-Cheese-Birria-Tacos-Light.mp4"
+      }
     ]
   }
 ];
