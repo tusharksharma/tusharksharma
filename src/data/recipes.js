@@ -28348,6 +28348,294 @@ const recipes = [
         "src": "/videos/crispy-corn-cheese-birria-tacos/893-Crispy-Corn-Cheese-Birria-Tacos-Light.mp4"
       }
     ]
+  },
+  {
+    "id": 89,
+    "status": "live",
+    "slug": "mac-brulee",
+    "proteinAnchor": "chicken",
+    "mealType": "dinner",
+    "flavorDirection": "cheesy-birria-hot-honey",
+    "splitFriendly": "full",
+    "title": "Mac Brûlée (Crack-Top Protein Mac)",
+    "category": "Family Dinner",
+    "pillar": "Protein Meals",
+    "tags": [
+      "mac-and-cheese",
+      "parmesan-crust",
+      "cottage-cheese",
+      "turkey-pepperoni",
+      "birria-chicken",
+      "hot-honey",
+      "family-dinner",
+      "high-protein"
+    ],
+    "time": "40 min",
+    "servings": 8,
+    "protein": 47,
+    "calories": 471,
+    "image": "/images/mac-brulee/hero-polished.webp",
+    "imagePosition": "center 72%",
+    "prepImage": "/images/mac-brulee/adult-birria-hot-honey-plate.webp",
+    "prepImageCaption": "Crème brûlée, but make it dinner: baked high-protein mac and cheese with chopped turkey pepperoni under a broiled Parmesan-cornstarch lid that cracks when tapped, served with warmed bettergoods birria chicken and Mike's Hot Honey (471 cal / 47g protein as logged on Day 2).",
+    "video": "/videos/mac-brulee/908-Mac-Brulee.mp4",
+    "videoPoster": "/images/mac-brulee/hero-polished.webp",
+    "role": "A crack-top baked high-protein mac and cheese with blended MULU cottage cheese sauce, Velveeta, and chopped turkey pepperoni finished under the broiler with a Parmesan-cornstarch brûlée lid — plated with birria chicken and hot honey for 471 calories and 47g protein",
+    "makeThisWhen": "You want baked mac and cheese night to feel like a showstopper without blowing your cut — yielding 8 squares (2 family dinners) with an actual logged Day 2 adult plate of 471 calories and 47g protein.",
+    "hook": "Crème brûlée, but it's dinner: a broiled Parmesan-cornstarch lid that actually cracks when you tap it over turkey pepperoni protein mac — served with birria chicken and hot honey for 471 calories and 47g protein.",
+    "description": "This 9×13 pan makes 8 squares (two full family dinners for 2 adults and 2 kids). Blend 450g MULU 2% cottage cheese, 270ml fairlife Fat Free milk, 24g Hoosier Hill cheddar powder, and 27g nutritional yeast completely smooth, stir over under-boiled high-protein pasta with 227g Velveeta Original Shreds over lowest heat, and fold in 120g chopped Hormel turkey pepperoni. Bake in a broiler-safe ceramic 9×13 dish at 375°F (covered 15 min, uncovered 5–8 min to dry the surface), dust evenly with 90g grated Parmesan tossed with 5g Argo cornstarch, and broil on HIGH 2.5–4 minutes until deeply golden and crackable. Let rest uncovered 3–5 minutes so the Parmesan lid hardens before tapping with a spoon. On Day 2 of the 30-Day Cut, the filmed adult plate logged in MacroFactor came to 471 calories and 47g protein (0.8 square Mac Brûlée at 328 cal / 29g protein + 1 logged serving bettergoods Birria Chicken at 120 cal / 18g protein + 23 cal Mike's Hot Honey drizzle).",
+    "ingredients": [
+      "--- MAC & CHEESE BASE (8 SQUARES IN A 9×13 BROILER-SAFE CERAMIC DISH) ---",
+      "454g dry high-protein pasta (e.g., Goodles or Carbe Diem penne/curveballs — boiled 2 min less than box time; reserve ~1/2 cup pasta water)",
+      "450g MULU 2% cottage cheese (~2 cups)",
+      "270ml fairlife Fat Free ultra-filtered milk (1 cup + 2 tbsp)",
+      "24g Hoosier Hill cheddar cheese powder (3 tbsp)",
+      "27g nutritional yeast (3 tbsp)",
+      "227g Velveeta Original Shreds (one 8 oz bag)",
+      "120g Hormel Turkey Pepperoni, chopped (~68 slices)",
+      "--- PARMESAN BRÛLÉE LID ---",
+      "90g Great Value 100% Grated Parmesan (~1 cup + 2 tbsp)",
+      "5g Argo cornstarch (scant 2 tsp)",
+      "--- ADULT PLATE TOPPINGS (PER FILMED DAY 2 LOG) ---",
+      "bettergoods Birria Flavored Chicken (85g / 1 logged serving = 120 cal, 18g protein per adult plate; scale up to 113g for extra protein)",
+      "Mike's Hot Honey drizzle (~23 cal as logged on Day 2; optional swap: sliced jalapeño + chili crisp)"
+    ],
+    "executionRules": [
+      "Heat oven to 375°F and spray a 9×13 broiler-safe ceramic dish (never place glass/Pyrex under the broiler). Blend 450g MULU 2% cottage cheese, 270ml fairlife Fat Free milk, 24g cheddar powder, and 27g nutritional yeast completely smooth with zero curds.",
+      "Boil pasta 2 minutes shy of box time, reserving 1/2 cup pasta water. Off heat or over lowest heat, stir the blended sauce and 227g Velveeta shreds into the drained pasta (never simmer, or the cottage cheese sauce splits), loosening with pasta water until glossy, then fold in 120g chopped turkey pepperoni.",
+      "Spread evenly in the 9×13 ceramic dish and bake at 375°F covered 15 minutes, then uncovered 5–8 minutes until the center hits ~160°F and the top surface dries slightly.",
+      "Toss 90g grated Parmesan with 5g cornstarch, shake an even thin layer edge to edge over the baked mac, and broil on HIGH (3–4 inches from the element) for 2.5–4 minutes, rotating 180° halfway and watching closely so corners don't burn. Rest uncovered 3–5 minutes until the lid hardens and cracks when tapped with the back of a spoon."
+    ],
+    "troubleshooting": [
+      {
+        "problem": "The Parmesan lid bends instead of cracking cleanly",
+        "fix": "Two keys: bake uncovered for the last 5–8 minutes to dry the surface before sprinkling the Parmesan-cornstarch mix, and let the pan rest uncovered for 3–5 minutes after broiling (no foil, no lid) so the molten Parmesan hardens into a crisp sheet."
+      },
+      {
+        "problem": "Cottage cheese sauce turns grainy when heating",
+        "fix": "Blend the cottage cheese and milk until 100% velvety smooth first, and melt the Velveeta into the warm pasta over the lowest possible heat — never let the sauce simmer or boil in the pot."
+      },
+      {
+        "problem": "Difference between Day 2 logged plate (471 cal / 47g P) and a full 1/8 square",
+        "fix": "Day 2 MacroFactor logged 0.8 serving of Mac Brûlée (328 cal / 29g P) + 1 serving (85g) bettergoods Birria Chicken (120 cal / 18g P) + Mike's Hot Honey (23 cal) = 471 cal / 47g protein. A full 1/8 square alone is ~410 cal / 38g P (~591–597 cal / 62g P if paired with 113g birria)."
+      }
+    ],
+    "splitCook": {
+      "adult": {
+        "label": "Adult Plate — 0.8 Square Mac Brûlée + Birria Chicken + Mike's Hot Honey (471 cal / 47g P as logged)",
+        "extraIngredients": [
+          "1 logged serving (85g) warmed bettergoods Birria Flavored Chicken (120 cal / 18g P)",
+          "Mike's Hot Honey drizzle (23 cal as logged on Day 2)"
+        ],
+        "steps": [
+          {
+            "text": "TOP WITH BIRRIA CHICKEN & HOT HONEY: Plate your cracked square of turkey-pepperoni Mac Brûlée alongside warmed bettergoods birria chicken and finish with a drizzle of Mike's Hot Honey (471 cal, 47g protein as logged on Day 2).",
+            "images": [
+              "/images/mac-brulee/adult-birria-hot-honey-plate.webp"
+            ]
+          }
+        ]
+      },
+      "kid": {
+        "label": "Kid Plate — Warm Turkey Pepperoni Mac & Cheese Square + Mild Side",
+        "extraIngredients": [
+          "Optional: mild warmed birria chicken pieces on the side (skip hot honey and jalapeño)"
+        ],
+        "steps": [
+          {
+            "text": "PLATE KID SQUARE: Scoop a square of creamy turkey-pepperoni Mac Brûlée onto the kid plate (crispy Parmesan lid optional depending on preference) with mild warmed chicken on the side and no hot honey.",
+            "images": [
+              "/images/mac-brulee/two-plates-split.webp"
+            ]
+          }
+        ]
+      },
+      "sharedIngredients": [
+        "454g dry high-protein pasta + ~1/2 cup reserved pasta water",
+        "450g MULU 2% cottage cheese + 270ml fairlife Fat Free milk + 24g cheddar powder + 27g nutritional yeast",
+        "227g Velveeta Original Shreds + 120g chopped Hormel Turkey Pepperoni",
+        "90g Great Value 100% Grated Parmesan + 5g Argo cornstarch (for the broiled brûlée lid)"
+      ],
+      "sharedSteps": [
+        {
+          "text": "BLEND SAUCE & STIR WITH PASTA + VELVEETA: Blend 450g MULU 2% cottage cheese, 270ml fairlife Fat Free milk, 24g cheddar powder, and 27g nutritional yeast completely smooth. Pour over under-boiled pasta and stir in 227g Velveeta over lowest heat with a splash of pasta water until glossy.",
+          "images": [
+            "/images/mac-brulee/sauce-ribbon-pour.webp"
+          ]
+        },
+        {
+          "text": "FOLD IN TURKEY PEPPERONI & BAKE AT 375°F: Fold 120g chopped Hormel turkey pepperoni all the way through the mac in a sprayed 9×13 broiler-safe ceramic dish. Bake at 375°F covered 15 minutes, then uncovered 5–8 minutes so the top dries slightly.",
+          "images": [
+            "/images/mac-brulee/fold-turkey-pepperoni.webp"
+          ]
+        },
+        {
+          "text": "SPRINKLE PARMESAN + CORNSTARCH LID: Toss 90g grated Parmesan with 5g cornstarch and sprinkle an even, thin layer all the way to the edges with no bare spots.",
+          "images": [
+            "/images/mac-brulee/parmesan-cornstarch-lid.webp"
+          ]
+        },
+        {
+          "text": "BROIL GOLDEN, REST & CRACK WITH A SPOON: Broil on HIGH 2.5–4 minutes (rotating 180° halfway) until deeply golden. Rest uncovered 3–5 minutes until the lid sets hard, tap and crack with the back of a spoon, then cut into 8 squares (2×4).",
+          "images": [
+            "/images/mac-brulee/hero-polished.webp"
+          ]
+        }
+      ]
+    },
+    "socialImages": [
+      "/images/mac-brulee/sauce-ribbon-pour.webp",
+      "/images/mac-brulee/fold-turkey-pepperoni.webp",
+      "/images/mac-brulee/parmesan-cornstarch-lid.webp",
+      "/images/mac-brulee/adult-birria-hot-honey-plate.webp",
+      "/images/mac-brulee/two-plates-split.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "Crack-Top Protein Mac • 8 Squares (2 Dinners)",
+      "heroAccent": "amber",
+      "heroTitle": "Mac Brûlée",
+      "heroStats": [
+        {
+          "value": "471 cal",
+          "label": "logged Day 2 plate"
+        },
+        {
+          "value": "47g P",
+          "label": "mac + birria + hot honey"
+        },
+        {
+          "value": "90g + 5g",
+          "label": "Parmesan + cornstarch lid"
+        }
+      ],
+      "heroPhoto": "/images/mac-brulee/hero-polished.webp",
+      "hook": "Crème brûlée, but make it dinner: a broiled Parmesan-cornstarch lid that cracks when you tap it over turkey-pepperoni protein mac — 471 calories and 47g protein on my plate.",
+      "captionTitle": "Mac Brûlée (Crack-Top Protein Mac) — 471 cal / 47g protein as logged",
+      "captionBody": "Crème brûlée, but make it dinner. The Parmesan-cornstarch lid cracks when you tap it, and there’s chopped turkey pepperoni folded all the way through the mac.\n\nDay 2 adult plate as logged in @macrofactorapp\n• 0.8 serving Mac Brûlée · 328 cal · 29g protein\n• 1 serving bettergoods Birria Chicken · 120 cal · 18g protein\n• Mike’s Hot Honey drizzle · 23 cal\n• Total adult plate: 471 calories · 47g protein\n\n8-square pan (2 family dinners in a 9×13 broiler-safe ceramic dish)\n• 454g dry high-protein pasta, boiled 2 min under box time\n• Sauce: 450g MULU 2% cottage cheese + 270ml fairlife Fat Free milk + 24g Hoosier Hill cheddar powder + 27g nutritional yeast, blended completely smooth\n• 227g Velveeta Original Shreds + 120g Hormel Turkey Pepperoni, chopped\n• Brûlée lid: 90g grated Parmesan + 5g Argo cornstarch\n\nBake 375°F covered 15 min, uncovered 5–8 min, dust edge to edge with Parmesan + cornstarch, broil HIGH 2.5–4 min until deeply golden, rest uncovered 3–5 min, and crack with a spoon.\n\nWho’s cracking it at your house?\n\n#ProteinMacAndCheese #MacBrulee #HighProteinDinner #FamilyMeals #TheSplitPlate",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Blended Protein Cheese Sauce & Pasta (8 Squares)",
+          "items": [
+            {
+              "quantity": "454g dry",
+              "text": "High-protein pasta (boiled 2 min under box time; save 1/2 cup pasta water)"
+            },
+            {
+              "quantity": "450g + 270ml",
+              "text": "MULU 2% cottage cheese + fairlife Fat Free milk"
+            },
+            {
+              "quantity": "24g + 27g",
+              "text": "Hoosier Hill cheddar powder (3 tbsp) + nutritional yeast (3 tbsp)"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Melt, Pepperoni, Brûlée Lid & Toppings",
+          "items": [
+            {
+              "quantity": "227g + 120g",
+              "text": "Velveeta Original Shreds + chopped Hormel Turkey Pepperoni"
+            },
+            {
+              "quantity": "90g + 5g",
+              "text": "Grated Parmesan + Argo cornstarch (broiled crack-top lid)"
+            },
+            {
+              "quantity": "Adult plate",
+              "text": "bettergoods Birria Chicken (85g = 120 cal / 18g P) + Mike's Hot Honey"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/mac-brulee/sauce-ribbon-pour.webp",
+        "/images/mac-brulee/fold-turkey-pepperoni.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Blend Smooth, Fold Pepperoni & Bake at 375°F",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Blend sauce & melt Velveeta on lowest heat",
+              "body": "Blend cottage cheese, milk, cheddar powder, and nutritional yeast completely smooth. Stir with drained pasta, Velveeta, and a splash of pasta water (never simmer), then fold in chopped turkey pepperoni."
+            },
+            {
+              "number": 2,
+              "heading": "Bake 15 min covered + 5–8 min uncovered at 375°F",
+              "body": "Spread in a 9×13 broiler-safe ceramic dish. Baking uncovered dries the top so the broiled crust crisps."
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Broil the Parmesan Lid & Crack",
+          "items": [
+            {
+              "number": 3,
+              "heading": "Dust 90g Parmesan + 5g cornstarch & broil 2.5–4 min",
+              "body": "Sprinkle evenly edge to edge and broil on HIGH (rotate at 1.5 min) until deeply golden — stay close."
+            },
+            {
+              "number": 4,
+              "heading": "Rest 3–5 min uncovered, tap & plate",
+              "body": "Let the lid harden uncovered, crack with the back of a spoon, cut 8 squares, and top adult plates with birria chicken and hot honey."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/mac-brulee/parmesan-cornstarch-lid.webp",
+        "/images/mac-brulee/adult-birria-hot-honey-plate.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/mac-brulee/two-plates-split.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Day 2 Logged Adult Plate: 471 cal · 47g Protein",
+          "items": [
+            {
+              "text": "0.8 square Mac Brûlée (328 cal / 29g P) + 1 serving bettergoods birria chicken (120 cal / 18g P) + Mike's Hot Honey (23 cal) = 471 cal / 47g protein. Kids get a plain creamy turkey-pepperoni mac square."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "Who's getting first tap on the Parmesan brûlée crust at your house?"
+    },
+    "meta": {
+      "macros": {
+        "calories": 471,
+        "protein": 47,
+        "carbs": 44,
+        "fat": 14,
+        "estimated": true
+      },
+      "macroHonesty": "Published headline macros (471 calories, 47g protein) reflect the actual Day 2 MacroFactor dinner log: 0.8 serving of Mac Brûlée (328 cal, 29g protein) + 1 logged serving (85g) of bettergoods Birria Flavored Chicken (120 cal, 18g protein) + Mike's Hot Honey drizzle (23 cal, 0g protein). For reference, the proposed 8-square sheet models a full 1/8 pan square alone at ≈410 calories / 38g protein (or ≈591–597 calories / 62g protein when paired with a heavier 113g portion of birria chicken).",
+      "substitutionNotes": [
+        "Use a broiler-safe ceramic or metal 9×13 pan — never put glass/Pyrex under the broiler.",
+        "If the center ever feels soft instead of crisp, bake the Parmesan-cornstarch mix on parchment at 400°F for 6–9 minutes and lay the crisp sheet directly on top."
+      ]
+    },
+    "mealPrep": {
+      "storage": "Cut the 9×13 pan into 8 squares (2×4): serve 4 squares on Night 1 and refrigerate 4 squares in an airtight container for Night 2 (keeps 3–4 days).",
+      "reheat": "Reheat leftover squares to 165°F in a 350°F oven/air fryer or microwave, then broil 1–2 minutes to re-crisp the Parmesan lid and warm fresh birria chicken alongside.",
+      "lasts": "3–4 days refrigerated."
+    },
+    "editorialNotes": [
+      "Inventory 908 package: Mac Brûlée (Crack-Top Protein Mac). Video: 908-Mac-Brulee.mp4.",
+      "Day 2 MacroFactor adult plate: 471 cal / 47g protein (0.8 serving Mac Brûlée 328 cal / 29g P + 1 serving bettergoods birria chicken 120 cal / 18g P + 23 cal Mike's Hot Honey)."
+    ]
   }
 ];
 

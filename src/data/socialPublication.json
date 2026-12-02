@@ -1253,5 +1253,10 @@
     "initialMainPostDate": null,
     "initialMainCreatedAt": "2026-12-01",
     "firstAddedAt": "2026-12-01"
+  },
+  "mac-brulee": {
+    "initialMainPostDate": null,
+    "initialMainCreatedAt": "2026-12-01",
+    "firstAddedAt": "2026-12-01"
   }
 }
