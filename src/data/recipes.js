@@ -28635,6 +28635,12 @@ const recipes = [
     "editorialNotes": [
       "Inventory 908 package: Mac Brûlée (Crack-Top Protein Mac). Video: 908-Mac-Brulee.mp4.",
       "Day 2 MacroFactor adult plate: 471 cal / 47g protein (0.8 serving Mac Brûlée 328 cal / 29g P + 1 serving bettergoods birria chicken 120 cal / 18g P + 23 cal Mike's Hot Honey)."
+    ],
+    "videoVariants": [
+      {
+        "label": "My Cut Stays on My Plate (Family Table Story)",
+        "src": "/videos/mac-brulee/916-My-Cut-Stays-on-My-Plate.mp4"
+      }
     ]
   }
 ];
