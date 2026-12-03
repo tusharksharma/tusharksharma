@@ -687,3 +687,15 @@ Lunch has repeatedly been ready just as a meeting starts, or cooking has run int
 ### BIO-120: A normal lunch is preferable to a post-workout shake
 
 He enjoys cooking and would rather have a delicious normal lunch after training than drink a protein shake. He still uses protein powder frequently as a recipe ingredient; drinking it as a shake is not his preference. Noodles and tacos are two regular lunches he enjoys that fit his goals. Do not turn this preference into a claim about optimal meal timing or a nutritional disadvantage of shakes.
+
+## Confirmed taco night stories — December 2, 2026
+
+Source: Tushar’s written answers for the crispy corn and cheese birria long-form episode. This adds a family dinner example to the existing lunch and shared-cook entries.
+
+### BIO-121: Taco night gives the kids room to try their own combinations
+
+Taco night is a dinner his family looks forward to. He likes giving the kids a chance to build their own bites and try different combinations. A little mess is part of the fun for him. In this cook, the adults picked up the shells as loaded birria tacos and the kids enjoyed the same shells plain or dipped in crema, with the chicken separate.
+
+### BIO-122: Get the components ready and bake the shells fresh
+
+Tushar tried the corn shells after seeing the idea online. He enjoyed how the cheese held the kernels together and gave them a rich crunch. For the second dinner, he had the corn drained and dried, the cheese shredded and the filling ready. He formed and baked fresh shells again, which made the repeat dinner faster for him.
