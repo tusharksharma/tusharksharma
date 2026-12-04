@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import useTheme from "../hooks/useTheme";
+import SocialLinks from "./SocialLinks";
 
 function ThemeToggle() {
   const [theme, toggleTheme] = useTheme();
@@ -73,6 +74,9 @@ export default function Nav() {
             ))}
           </div>
 
+          {/* Desktop social icons — shown at lg+ so links never crowd */}
+          <SocialLinks variant="nav" location="navbar" />
+
           {/* Theme toggle — visible on every route + breakpoint */}
           <ThemeToggle />
 
@@ -117,6 +121,7 @@ export default function Nav() {
                 {l.label}
               </Link>
             ))}
+            <SocialLinks variant="drawer" location="mobile_drawer" />
           </div>
         </div>
       )}
