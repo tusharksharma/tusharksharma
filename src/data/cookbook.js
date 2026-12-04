@@ -240,7 +240,13 @@ export const sauces = [
   },
   {
     id: "high-protein-cilantro-jalapeno-ranch",
-    video: "/videos/high-protein-cilantro-jalapeno-ranch/ID.411.-.Sauce.Series.Episode.4-.High-Protein.Cilantro.Jalapeno.Ranch.mp4",
+    video: "/videos/high-protein-cilantro-jalapeno-ranch/ID.411.-.Sauce.Series.Episode.4-.High-Protein.Cilantro.Jalapeno.Ranch.mp4",
+    videoVariants: [
+      {
+        label: "35s Light Cut",
+        src: "/videos/high-protein-cilantro-jalapeno-ranch/917-Cilantro-Jalapeno-Ranch-Light.mp4",
+      },
+    ],
     title: "High-Protein Cilantro Jalapeño Ranch",
     tagline: "The viral green sauce from @eatingwithahbaddie, proteinized. 46g protein in the batch.",
     heroImage: "/images/high-protein-cilantro-jalapeno-ranch/hero-high-protein-green-sauce-polished.webp",
@@ -22099,6 +22105,268 @@ const DESSERT_CATALOG = [
     "mealPrep": {
       "storage": "Freeze the unspun base upright and level for up to 1 week. Add the Cinnamon Toast Crunch mix-in and topping right when serving so the cereal stays crisp.",
       "lasts": "Unspun frozen pint keeps 1 week; eat immediately after Respin and topping.",
+      "reheat": "Do not heat the pint."
+    }
+  },
+  {
+    "id": "dubai-style-chocolate-cookie-creami",
+    "imagePosition": "center 44%",
+    "title": "Dubai-Style Chocolate Cookie Creami",
+    "tagline": "Crumbl Creami Cut of the Dubai-Style Chocolate Cookie (7.7/10): a chocolate-pistachio Ninja Creami pint packed with golden dry-toasted kataifi coated in pistachio sweet cream — about 320 calories and 24g protein for the whole pint vs. 980 calories and 15g protein for one Crumbl cookie.",
+    "heroImage": "/images/dubai-style-chocolate-cookie-creami/hero-polished.webp",
+    "prepImage": "/images/dubai-style-chocolate-cookie-creami/toast-kataifi.webp",
+    "prepImageCaption": "7g Eastanbul dried kataifi dry-toasted until golden brown before coating in Sicania pistachio sweet cream for that unmistakable crunch.",
+    "video": "/videos/dubai-style-chocolate-cookie-creami/918-Dubai-Style-Chocolate-Creami.mp4",
+    "videoPoster": "/images/dubai-style-chocolate-cookie-creami/hero-polished.webp",
+    "flavorProfile": "Deep unsweetened cocoa, subtle pistachio backbone, crisp golden toasted kataifi crunch, sweet pistachio cream & sugar-free chocolate drizzle",
+    "useThisWhen": "You want the crunch and flavor hit of the Crumbl Dubai-Style Chocolate Cookie (980 cal / 15g P) in a whole Ninja CREAMi pint for about 320 calories and 24g protein — especially if you're over the Dubai chocolate trend everywhere except for that golden toasted kataifi crunch.",
+    "flavorTarget": "Rich chocolate-pistachio soft-serve base with unmistakable toasted kataifi crunch running through every spoonful, finished with thinned pistachio cream and chocolate syrup. Distinct from the earlier Thin Sandwich Cookie Creami — this remake specifically targets Crumbl's full-size Dubai-Style Chocolate Cookie.",
+    "splitNote": {
+      "adult": "Whole pint including all pistachio drizzle: ≈320 calories and ≈24g protein (rated 7.7/10). Keeps the toasted kataifi crunch front and center at a fraction of the 980-calorie Crumbl cookie.",
+      "kid": "Kids love a scoop of the chocolate Creami topped with a pinch of crunchy golden kataifi and chocolate drizzle (skip or lighten the pistachio cream if anyone avoids tree nuts)."
+    },
+    "socialHashtags": [
+      "#CrumblCreamiCut",
+      "#NinjaCreami",
+      "#Kataifi",
+      "#DubaiChocolate",
+      "#TheSplitPlate"
+    ],
+    "socialImages": [
+      "/images/dubai-style-chocolate-cookie-creami/cocoa-pistachio-base.webp",
+      "/images/dubai-style-chocolate-cookie-creami/toast-kataifi.webp",
+      "/images/dubai-style-chocolate-cookie-creami/spun-mixin-pint.webp",
+      "/images/dubai-style-chocolate-cookie-creami/pistachio-drizzle.webp",
+      "/images/dubai-style-chocolate-cookie-creami/loaded-spoon.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "CrumblCreamiCut • 7.7/10",
+      "heroAccent": "amber",
+      "heroTitle": "Dubai-Style Chocolate Cookie Creami",
+      "heroPhotoPosition": "center 44%",
+      "heroStats": [
+        {
+          "value": "~320",
+          "label": "cal • whole pint"
+        },
+        {
+          "value": "~24g",
+          "label": "protein • whole pint"
+        },
+        {
+          "value": "vs 980",
+          "label": "cal Crumbl cookie"
+        }
+      ],
+      "hook": "I'm over the Dubai chocolate trend — except I'd keep the toasted kataifi for that crunch. Whole Creami pint (~320 cal / ~24g P) vs. 980 cal for one Crumbl cookie.",
+      "captionTitle": "Dubai-Style Chocolate Cookie Creami • ~320 cal / ~24g protein (7.7/10)",
+      "captionBody": "Save this Creami for the toasted kataifi. I gave the pint a 7.7/10.\n\nI'm over the Dubai chocolate trend. I'd keep the kataifi for that crunch. Here's my Crumbl Creami Cut of the Dubai-Style Chocolate Cookie.\n\nOne whole Crumbl cookie has 980 calories and 15g protein. My whole Creami recipe is about 320 calories and 24g protein if I use all the pistachio drizzle.\n\nMakes 1 Creami pint.\n\nBASE\n• 1 cup (8 fl oz) Nurri 2% ultra-filtered milk\n• 1 tbsp unsweetened cocoa powder\n• 1/8 tsp pistachio emulsion\n• 1/8 tsp guar gum\n• 2 tbsp monk fruit sweetener\n• Pinch of salt\n\nMIX-IN\n• 7g kataifi (dry-toasted until golden)\n• 1 tbsp Sicania pistachio sweet cream\n\nTOPPING\n• 1 tbsp Sicania pistachio sweet cream, thinned with a little water\n• 1/2 tsp sugar-free chocolate syrup\n\nWhisk the base smooth, freeze level for 24 hours, and spin in the Creami (re-spin if crumbly). Dry-toast the kataifi until golden. Once cool, coat in the first tablespoon of pistachio cream and run through Mix-In. Scoop and finish with the thinned pistachio cream drizzle and chocolate syrup.\n\n#CrumblCreamiCut #NinjaCreami #Kataifi",
+      "heroPhoto": "/images/dubai-style-chocolate-cookie-creami/hero-polished.webp",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Chocolate-Pistachio Base (1 Pint)",
+          "items": [
+            {
+              "quantity": "1 cup (8 fl oz)",
+              "text": "Nurri 2% ultra-filtered milk (140 cal / 20g P)"
+            },
+            {
+              "quantity": "1 tbsp",
+              "text": "Unsweetened cocoa powder (~10–12 cal / ~1g P)"
+            },
+            {
+              "quantity": "1/8 tsp + 1/8 tsp",
+              "text": "Pistachio emulsion + guar gum"
+            },
+            {
+              "quantity": "2 tbsp + pinch",
+              "text": "Monk fruit sweetener + pinch of salt"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Toasted Kataifi Mix-In & Drizzle",
+          "items": [
+            {
+              "quantity": "7g",
+              "text": "Eastanbul dried kataifi, dry-toasted golden (25 cal)"
+            },
+            {
+              "quantity": "1 tbsp",
+              "text": "Sicania pistachio sweet cream for coating kataifi (70 cal)"
+            },
+            {
+              "quantity": "1 tbsp + water",
+              "text": "Sicania pistachio sweet cream, thinned for drizzle (70 cal)"
+            },
+            {
+              "quantity": "1/2 tsp",
+              "text": "Sugar-free chocolate syrup"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/dubai-style-chocolate-cookie-creami/cocoa-pistachio-base.webp",
+        "/images/dubai-style-chocolate-cookie-creami/toast-kataifi.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Whisk, Freeze 24h & Toast Kataifi",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Whisk base smooth & freeze level 24 hours",
+              "body": "Whisk milk, cocoa powder, 1/8 tsp pistachio emulsion, guar gum, monk fruit sweetener, and salt until completely smooth. Freeze upright and level 24 hours."
+            },
+            {
+              "number": 2,
+              "heading": "Dry-toast 7g kataifi until golden & cool",
+              "body": "Toast dried kataifi in a dry nonstick skillet, stirring constantly until evenly golden and fragrant. Let cool completely so it stays crisp."
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Coat Kataifi, Mix-In & Drizzle",
+          "items": [
+            {
+              "number": 3,
+              "heading": "Spin pint, coat kataifi & run Mix-In",
+              "body": "Spin frozen pint in the Ninja CREAMi (re-spin if crumbly). Stir cooled golden kataifi into 1 tbsp pistachio cream and run on Mix-In."
+            },
+            {
+              "number": 4,
+              "heading": "Scoop & finish with thinned pistachio + chocolate",
+              "body": "Scoop into a mug or bowl and drizzle with the second 1 tbsp pistachio cream thinned with a splash of water plus 1/2 tsp sugar-free chocolate syrup."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/dubai-style-chocolate-cookie-creami/spun-mixin-pint.webp",
+        "/images/dubai-style-chocolate-cookie-creami/pistachio-drizzle.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/dubai-style-chocolate-cookie-creami/loaded-spoon.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Whole Pint (~320 cal / ~24g P) • 7.7/10",
+          "items": [
+            {
+              "text": "Saves ~660 calories vs. one whole Crumbl Dubai-Style Chocolate Cookie (980 cal / 15g P) while delivering 24g protein and full toasted kataifi crunch."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "Are you still riding the Dubai chocolate wave, or are you just here for the toasted kataifi crunch?"
+    },
+    "calories": 320,
+    "caloriesPerServing": 320,
+    "protein": 24,
+    "proteinPerServing": 24,
+    "fat": 14,
+    "fatPerServing": 14,
+    "carbs": 27,
+    "carbsPerServing": 27,
+    "sugar": 18,
+    "sugarPerServing": 18,
+    "servings": 1,
+    "servingSize": "1 whole finished Creami pint (including all pistachio drizzle)",
+    "time": "24 hr freeze + 6 min toast & spin",
+    "bestFor": [
+      "Crumbl Dubai-Style Chocolate Cookie cut",
+      "Toasted kataifi crunch",
+      "High-protein dessert",
+      "Whole-pint macro swap"
+    ],
+    "ingredients": [
+      "--- BASE (1 CREAMI PINT) ---",
+      "1 cup (8 fl oz) Nurri 2% ultra-filtered milk (140 cal, 20g protein)",
+      "1 tbsp unsweetened cocoa powder (~10–12 cal, ~1g protein)",
+      "1/8 tsp pistachio emulsion",
+      "1/8 tsp guar gum, leveled",
+      "2 tbsp monk fruit sweetener",
+      "Pinch of salt",
+      "--- MIX-IN ---",
+      "7g Eastanbul dried kataifi pastry strands, dry-toasted until golden (25 cal, 0.6g protein)",
+      "1 tbsp Sicania pistachio sweet cream (70 cal, 1g protein)",
+      "--- TOPPING ---",
+      "1 tbsp Sicania pistachio sweet cream, thinned with a little water until pourable (70 cal, 1g protein)",
+      "1/2 tsp sugar-free chocolate syrup"
+    ],
+    "steps": [
+      {
+        "text": "WHISK BASE & FREEZE 24 HOURS: Whisk 1 cup Nurri 2% ultra-filtered milk, 1 tbsp unsweetened cocoa powder, 1/8 tsp pistachio emulsion, 1/8 tsp guar gum, 2 tbsp monk fruit sweetener, and a pinch of salt until completely smooth. Freeze upright and level for 24 hours.",
+        "image": "/images/dubai-style-chocolate-cookie-creami/cocoa-pistachio-base.webp",
+        "imageAlt": "Dubai-Style Chocolate Cookie Creami: whisking cocoa and pistachio emulsion into Nurri milk base"
+      },
+      {
+        "text": "DRY-TOAST KATAIFI UNTIL GOLDEN: Add 7g dried kataifi to a dry nonstick skillet over medium-low heat and stir continuously until evenly golden brown and crisp. Transfer off the heat and let cool completely.",
+        "image": "/images/dubai-style-chocolate-cookie-creami/toast-kataifi.webp",
+        "imageAlt": "Dubai-Style Chocolate Cookie Creami: dry-toasting shredded kataifi until golden brown in skillet"
+      },
+      {
+        "text": "SPIN BASE, COAT KATAIFI & RUN MIX-IN: Spin the frozen pint in the Ninja CREAMi (re-spin if crumbly). Stir the cooled golden kataifi into the first 1 tbsp Sicania pistachio sweet cream, pack into the pint, and run on Mix-In.",
+        "image": "/images/dubai-style-chocolate-cookie-creami/spun-mixin-pint.webp",
+        "imageAlt": "Dubai-Style Chocolate Cookie Creami: freshly spun chocolate Creami pint ready for pistachio-coated kataifi Mix-In"
+      },
+      {
+        "text": "SCOOP & FINISH WITH PISTACHIO DRIZZLE: Scoop the spun chocolate-kataifi Creami into a mug or bowl. Thin the second 1 tbsp Sicania pistachio sweet cream with a splash of water and drizzle over the top with 1/2 tsp sugar-free chocolate syrup.",
+        "image": "/images/dubai-style-chocolate-cookie-creami/pistachio-drizzle.webp",
+        "imageAlt": "Dubai-Style Chocolate Cookie Creami: drizzling thinned pistachio sweet cream over chocolate Creami scoops"
+      },
+      {
+        "text": "SERVE IMMEDIATELY FOR PEAK CRUNCH: Dig in right away while the coated kataifi ribbons stay crisp against the cold chocolate-pistachio soft serve.",
+        "image": "/images/dubai-style-chocolate-cookie-creami/loaded-spoon.webp",
+        "imageAlt": "Dubai-Style Chocolate Cookie Creami: loaded spoonful with toasted kataifi crunch and chocolate drizzle"
+      }
+    ],
+    "troubleshooting": [
+      {
+        "problem": "Kataifi turns chewy instead of staying crunchy",
+        "fix": "Let the dry-toasted kataifi cool completely before stirring it into the pistachio cream, and run Mix-In right before scooping — never let mixed kataifi sit overnight in the pint."
+      },
+      {
+        "problem": "Pistachio flavor overpowers the chocolate",
+        "fix": "Stick to 1/8 tsp pistachio emulsion in the base — enough to echo the pistachio cream without muting the cocoa."
+      },
+      {
+        "problem": "Pistachio cream is too thick to drizzle cleanly",
+        "fix": "Stir a few drops of warm water into the second tablespoon of Sicania pistachio cream until it ribbons cleanly off a spoon."
+      }
+    ],
+    "macroHonesty": "Whole-recipe estimate is ≈320 calories and ≈24g protein when using all of the pistachio drizzle vs. 980 calories and 15g protein for one whole Crumbl Dubai-Style Chocolate Cookie (per Crumbl's official profile). Breakdown: 8 fl oz Nurri 2% milk (140 cal, 20g P) + 2 tbsp total Sicania Pistachio Sweet Cream (140 cal, 2g P) + 7g Eastanbul dried kataifi (25 cal, 0.6g P) + 1 tbsp unsweetened cocoa powder (≈10–12 cal, ≈1g P) + negligible calories from monk fruit sweetener, 1/8 tsp pistachio emulsion, 1/8 tsp guar gum, salt, and 1/2 tsp sugar-free chocolate syrup. Note: an earlier Day 4 MacroFactor entry of 243 cal / 22g P covered a partial logged portion, not the full pint + full drizzle. This episode is a distinct Crumbl Creami Cut from the earlier Thin Sandwich Cookie Creami.",
+    "allergens": [
+      "dairy",
+      "tree-nuts",
+      "wheat",
+      "gluten"
+    ],
+    "dietTags": [
+      "high-protein",
+      "make-ahead",
+      "frozen-dessert",
+      "vegetarian"
+    ],
+    "relatedIds": [
+      "dubai-style-chocolate-thin-sandwich-cookie-creami",
+      "pistachio-kataifi-protein-creami",
+      "homemade-creami-protein-base"
+    ],
+    "mealPrep": {
+      "storage": "Freeze the unspun chocolate-pistachio base upright and level for up to 1 week. Store dry-toasted kataifi in an airtight jar at room temperature and coat with pistachio cream right before running Mix-In.",
+      "lasts": "Unspun frozen pint lasts 1 week; serve immediately after Mix-In and drizzle.",
       "reheat": "Do not heat the pint."
     }
   },

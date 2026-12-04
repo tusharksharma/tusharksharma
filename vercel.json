@@ -208,6 +208,10 @@
       "destination": "https://github.com/tusharksharma/tusharksharma/releases/download/site-videos-2026-09/:filename"
     },
     {
+      "source": "/videos/high-protein-cilantro-jalapeno-ranch/917-Cilantro-Jalapeno-Ranch-Light.mp4",
+      "destination": "https://github.com/tusharma88/tsp-videos/releases/download/videos/917-Cilantro-Jalapeno-Ranch-Light.mp4"
+    },
+    {
       "source": "/videos/high-protein-cilantro-jalapeno-ranch/:filename(.+\\.mp4)",
       "destination": "https://github.com/tusharksharma/tusharksharma/releases/download/site-videos-2026-09/:filename"
     },

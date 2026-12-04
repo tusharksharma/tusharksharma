@@ -28642,6 +28642,306 @@ const recipes = [
         "src": "/videos/mac-brulee/916-My-Cut-Stays-on-My-Plate.mp4"
       }
     ]
+  },
+  {
+    "id": 90,
+    "status": "live",
+    "slug": "sheet-pan-chicken-fajitas",
+    "proteinAnchor": "chicken",
+    "mealType": "dinner",
+    "flavorDirection": "smoky-tex-mex-fajita",
+    "splitFriendly": "full",
+    "title": "Sheet Pan Chicken Fajitas",
+    "category": "Family Dinner",
+    "pillar": "Protein Meals",
+    "tags": [
+      "sheet-pan",
+      "chicken-fajitas",
+      "taco-night",
+      "high-protein",
+      "family-dinner",
+      "split-plate",
+      "meal-prep",
+      "tex-mex"
+    ],
+    "time": "30 min",
+    "servings": 6,
+    "protein": 69,
+    "calories": 596,
+    "image": "/images/sheet-pan-chicken-fajitas/hero-polished.webp",
+    "imagePosition": "center 72%",
+    "prepImage": "/images/sheet-pan-chicken-fajitas/sheet-pan-rack-raw.webp",
+    "prepImageCaption": "One sheet pan, two bowls, three orders: frozen peppers and onions spread underneath a wire roasting rack with mild chicken on one side and spicy chicken on the other.",
+    "video": "/videos/sheet-pan-chicken-fajitas/922-Sheet-Pan-Fajitas-Recipe.mp4",
+    "videoPoster": "/images/sheet-pan-chicken-fajitas/hero-polished.webp",
+    "role": "The cure for Short-Order Cook Syndrome: one 425°F sheet pan roasts peppers and onions underneath a wire rack holding mild and spicy chicken breast side by side, then a simple toppings bar builds three custom taco orders from one cook (~596 cal / 69g protein recipe-card adult plate; 563 cal / 66g P as logged on Day 5)",
+    "makeThisWhen": "Everyone at the dinner table wants a different taco order — one wants chicken with no peppers, one wants mild chicken and peppers with nothing spicy, and you want spiced fajitas loaded with cheddar, jalapeños, and High-Protein Cilantro Jalapeño Ranch without cooking three separate pans.",
+    "hook": "One dinner, three orders — without turning into a short-order cook. Put mild and spicy chicken side by side on a wire rack over peppers and onions, roast at 425°F, and let the toppings bar do the splitting.",
+    "description": "This sheet pan chicken fajita system solves Short-Order Cook Syndrome in a single 425°F oven run. For the fast weeknight filmed shortcut, slice boneless skinless chicken breast into 1/2-inch strips, toss into two bowls with Siete Mild and Spicy taco seasoning packets, spread a bag of frozen pepper and onion blend across a parchment-lined sheet pan, set a wire roasting rack right over the veggies, and arrange the mild chicken on one half and spicy chicken on the other. Roasting on the rack keeps the chicken from steaming in vegetable juices while flavorful drippings season the peppers and onions below. Pull when the thickest strip hits 165°F (18–22 minutes starting guidance at 425°F). For the full 2-pan batch (6 adult-equivalent servings / 2 family dinners), use 1,247g (44 oz) raw chicken breast, 600g bell peppers, 360g onion, 18g avocado oil, and the written homemade mild + spicy rubs below. Finish at the table with warmed street tortillas, shredded mild cheddar, sliced jalapeños, and High-Protein Cilantro Jalapeño Ranch (/cookbook/high-protein-cilantro-jalapeno-ranch). Recipe-card adult plate estimate: ≈596 calories, 69g protein, 46g carbs (32g fiber, 15g net), 22g fat; Day 5 MacroFactor logged dinner plate: 563 calories, 66g protein.",
+    "ingredients": [
+      "--- FILMED WEEKNIGHT SHORTCUT (1 SHEET PAN SETUP) ---",
+      "Boneless skinless chicken breast, sliced into 1/2-inch strips and split between two bowls",
+      "Siete Mild Taco Seasoning packet (mild side) + Siete Spicy Taco Seasoning packet (adult side)",
+      "Great Value frozen Pepper & Onion Blend spread on a parchment-lined sheet pan under a wire roasting rack",
+      "--- FULL 2-PAN RECIPE CARD BATCH (6 ADULT SERVINGS / 2 DINNERS) ---",
+      "1,247g (44 oz) raw boneless skinless chicken breast, sliced into 1/2-inch strips (~208g raw per adult plate)",
+      "600g bell peppers (red/orange/yellow/green), sliced + 360g yellow or sweet onion, sliced (~160g raw veggies per plate)",
+      "18g Chosen Foods avocado oil (~1.5 tbsp, split across chicken and veggies)",
+      "Adult Fajita Rub: 10.7g chili powder, 4.6g smoked paprika, 4.0g cumin, 3.0g garlic powder, 2.4g onion powder, 1.0g oregano, 1.5 tsp kosher salt, 3/8 tsp cayenne",
+      "Mild Kid Rub: 1.6g garlic powder, 1.3g onion powder, 1.0g sweet paprika, 1/2 tsp kosher salt",
+      "--- TOPPINGS BAR (PER RECIPE-CARD ADULT PLATE) ---",
+      "4 La Banderita Carb Counter Street Taco tortillas (or Mission Carb Balance street tortillas), warmed",
+      "28g (1 oz) Great Value finely shredded mild cheddar cheese",
+      "2 tbsp High-Protein Cilantro Jalapeño Ranch (/cookbook/high-protein-cilantro-jalapeno-ranch)",
+      "15g sliced pickled or fresh jalapeños"
+    ],
+    "executionRules": [
+      "Heat oven to 425°F and line a rimmed half-sheet pan with parchment paper. Spread peppers and onions in an even single layer across the pan (toss fresh veggies with avocado oil and a pinch of salt; frozen Great Value Pepper & Onion Blend goes straight on).",
+      "Slice chicken breast into even 1/2-inch strips and season in two separate bowls — mild in one bowl, spicy in the other (Siete Mild + Spicy packets for the fast filmed cut, or the homemade mild + adult fajita rubs for the 2-pan batch).",
+      "Set an oven-safe wire roasting rack directly over the peppers and onions and arrange the mild chicken on one half and spicy chicken on the other so the juices baste the veggies without boiling the chicken or cross-spicing the mild side.",
+      "Roast at 425°F for 18–22 minutes as a starting point until the thickest chicken strip reaches 165°F internal temperature (if baking two full recipe-card pans, swap and rotate pans at 10 minutes, then rest 3 minutes before serving)."
+    ],
+    "troubleshooting": [
+      {
+        "problem": "Peppers and onions turn watery instead of lightly roasted",
+        "fix": "Roasting the chicken elevated on a wire rack keeps chicken moisture from pooling directly with the strips and lets hot air circulate; if using frozen pepper-onion blend, give the sheet pan 3–5 extra minutes at 425°F after pulling the wire rack of finished chicken."
+      },
+      {
+        "problem": "Chicken strips dry out before the veggies finish",
+        "fix": "Slice strips to a uniform 1/2-inch thickness and pull the wire rack right at 165°F (usually 18–22 minutes at 425°F) while leaving the veggie pan in for a few extra minutes if you want more char."
+      },
+      {
+        "problem": "Why does the recipe card say 596 cal / 69g P while Day 5 logged 563 cal / 66g P?",
+        "fix": "The recipe card models 208g raw chicken + 160g raw peppers & onion + 4 La Banderita Carb Counter street tortillas + 28g mild cheddar + 2 tbsp Cilantro Jalapeño Ranch + 15g jalapeños (~596 cal / 69g P). Day 5 MacroFactor logged the actual weighed dinner plate served that evening at 563 cal / 66g P."
+      }
+    ],
+    "splitCook": {
+      "adult": {
+        "label": "Order 3 (Adult Everything) — 4 Carb Counter Street Tacos + Spiced Chicken + Peppers + Cheddar + Ranch + Jalapeños (~596 cal / 69g P)",
+        "extraIngredients": [
+          "4 warmed La Banderita Carb Counter street tortillas",
+          "28g finely shredded mild cheddar cheese",
+          "2 tbsp High-Protein Cilantro Jalapeño Ranch (/cookbook/high-protein-cilantro-jalapeno-ranch)",
+          "15g sliced jalapeños"
+        ],
+        "steps": [
+          {
+            "text": "BUILD THE LOADED ADULT PLATE: Load 4 warmed La Banderita Carb Counter street tortillas with spicy fajita chicken, roasted peppers and onions, 28g shredded cheddar, 2 tbsp High-Protein Cilantro Jalapeño Ranch, and 15g sliced jalapeños (~596 cal / 69g protein recipe-card plate; 563 cal / 66g P as logged on Day 5).",
+            "images": [
+              "/images/sheet-pan-chicken-fajitas/hero-polished.webp"
+            ]
+          }
+        ]
+      },
+      "kid": {
+        "label": "Orders 1 & 2 (Mild Kid Plates) — Chicken Only or Mild Chicken + Peppers, Zero Spice",
+        "extraIngredients": [
+          "2–3 warmed street tortillas per kid",
+          "Optional shredded mild cheddar and plain/mild ranch on the side"
+        ],
+        "steps": [
+          {
+            "text": "SERVE TWO CUSTOM KID ORDERS FROM THE SAME PLATTER: Keep the mild chicken strips separate on the serving board so Order 1 gets plain mild chicken tacos with no peppers, and Order 2 gets mild chicken plus sweet roasted peppers and onions with zero heat.",
+            "images": [
+              "/images/sheet-pan-chicken-fajitas/split-chicken-toppings-bar.webp"
+            ]
+          }
+        ]
+      },
+      "sharedIngredients": [
+        "Boneless skinless chicken breast sliced into 1/2-inch strips (filmed shortcut: Siete Mild + Spicy taco packets; full 2-pan card: 1,247g chicken + mild & adult homemade fajita rubs + 18g avocado oil)",
+        "Frozen Great Value Pepper & Onion Blend (or 600g sliced bell peppers + 360g sliced onion)",
+        "Warmed street taco tortillas, shredded mild cheddar, High-Protein Cilantro Jalapeño Ranch, and sliced jalapeños"
+      ],
+      "sharedSteps": [
+        {
+          "text": "SEASON MILD & SPICY CHICKEN IN TWO BOWLS: Slice boneless skinless chicken breast into even 1/2-inch strips. Toss the kid portion in one bowl with Siete Mild taco seasoning (or the mild rub) and the adult portion in a second bowl with Siete Spicy taco seasoning (or the adult fajita rub).",
+          "images": [
+            "/images/sheet-pan-chicken-fajitas/two-seasoned-bowls.webp"
+          ]
+        },
+        {
+          "text": "LAYER PEPPERS BELOW & SPLIT CHICKEN ON WIRE RACK: Spread peppers and onions across a parchment-lined rimmed sheet pan, set a wire roasting rack directly over them, and line up spicy chicken on one half and mild chicken on the other so flavors stay strictly separated.",
+          "images": [
+            "/images/sheet-pan-chicken-fajitas/sheet-pan-rack-raw.webp"
+          ]
+        },
+        {
+          "text": "ROAST AT 425°F TO 165°F INTERNAL: Roast at 425°F for 18–22 minutes until the thickest chicken strip hits 165°F and edges caramelize. Let rest 3 minutes before transferring the mild and spicy halves to separate sides of a serving board.",
+          "images": [
+            "/images/sheet-pan-chicken-fajitas/roasted-fajita-chicken.webp"
+          ]
+        },
+        {
+          "text": "FINISH ROASTED PEPPERS & ONIONS UNDERNEATH: Lift off the wire rack to reveal tender, seasoned bell peppers and onions basted by the roasting juices (return veggies to the oven 3–5 minutes if you want extra char while warming tortillas).",
+          "images": [
+            "/images/sheet-pan-chicken-fajitas/roasted-peppers-onions.webp"
+          ]
+        }
+      ]
+    },
+    "socialImages": [
+      "/images/sheet-pan-chicken-fajitas/two-seasoned-bowls.webp",
+      "/images/sheet-pan-chicken-fajitas/sheet-pan-rack-raw.webp",
+      "/images/sheet-pan-chicken-fajitas/roasted-fajita-chicken.webp",
+      "/images/sheet-pan-chicken-fajitas/roasted-peppers-onions.webp",
+      "/images/sheet-pan-chicken-fajitas/split-chicken-toppings-bar.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "One Dinner • Three Orders • 69g Protein",
+      "heroAccent": "amber",
+      "heroTitle": "Sheet Pan Chicken Fajitas",
+      "heroPhotoPosition": "center 72%",
+      "heroStats": [
+        {
+          "value": "~596 cal",
+          "label": "recipe-card adult plate"
+        },
+        {
+          "value": "69g P",
+          "label": "4 loaded street tacos"
+        },
+        {
+          "value": "1 Pan",
+          "label": "mild + spicy split rack"
+        }
+      ],
+      "hook": "Cure for Short-Order Cook Syndrome: roast peppers & onions under a wire rack with mild chicken on one side and spicy on the other — 1 dinner, 3 custom orders, 69g protein.",
+      "captionTitle": "Sheet Pan Chicken Fajitas — ~596 cal / 69g protein (One Dinner, Three Orders)",
+      "captionBody": "Save this sheet pan chicken fajita recipe for taco night.\n\nI sliced chicken breast and tossed it in two bowls with Siete mild and spicy taco seasoning. I spread frozen peppers and onions on a parchment-lined sheet pan, set a rack above them, and put the two batches of chicken side by side on the rack.\n\nRoast at 425°F until the thickest chicken strip reaches 165°F. My recipe card gives 18 to 22 minutes as a starting point. I warm street tortillas and set the cheddar and jalapeños next to a bowl of High-Protein Cilantro Jalapeño Ranch.\n\nThe recipe-card adult plate is estimated at 596 calories and 69g protein (563 cal / 66g P as logged on Day 5). That's for four La Banderita Carb Counter street tortillas with chicken, peppers and onions, cheddar, ranch, and jalapeños.\n\n#ChickenFajitas #SheetPanChicken #HighProteinDinner #TheSplitPlate",
+      "heroPhoto": "/images/sheet-pan-chicken-fajitas/hero-polished.webp",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Two-Bowl Split Chicken & Sheet Pan Veggies",
+          "items": [
+            {
+              "quantity": "208g raw/plate",
+              "text": "Boneless skinless chicken breast sliced into 1/2-inch strips (1,247g for full 2-pan batch)"
+            },
+            {
+              "quantity": "2 bowls",
+              "text": "Siete Mild + Spicy taco packets (or homemade mild & spicy fajita rubs)"
+            },
+            {
+              "quantity": "160g/plate",
+              "text": "Frozen Pepper & Onion Blend (or 600g bell peppers + 360g onion + 18g avocado oil)"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Three-Order Toppings Bar (Adult Plate)",
+          "items": [
+            {
+              "quantity": "4 tortillas",
+              "text": "La Banderita Carb Counter street taco tortillas, warmed"
+            },
+            {
+              "quantity": "28g (1 oz)",
+              "text": "Great Value finely shredded mild cheddar cheese"
+            },
+            {
+              "quantity": "2 tbsp + 15g",
+              "text": "High-Protein Cilantro Jalapeño Ranch + sliced jalapeños"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/sheet-pan-chicken-fajitas/two-seasoned-bowls.webp",
+        "/images/sheet-pan-chicken-fajitas/sheet-pan-rack-raw.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Split Two Bowls & Rack Over Veggies",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Toss mild & spicy chicken separately",
+              "body": "Slice chicken breast into 1/2-inch strips and season in two bowls so the mild side stays 100% kid-safe."
+            },
+            {
+              "number": 2,
+              "heading": "Set wire rack above peppers & onions",
+              "body": "Spread peppers and onions on parchment, lay a wire rack over top, and line up mild chicken on one side and spicy on the other."
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Roast at 425°F & Build Three Orders",
+          "items": [
+            {
+              "number": 3,
+              "heading": "Roast 18–22 min until 165°F internal",
+              "body": "Roast at 425°F until the thickest strip hits 165°F, rest 3 min, and lift the rack to serve the basted peppers and onions below."
+            },
+            {
+              "number": 4,
+              "heading": "Set out the toppings bar",
+              "body": "Order 1: mild chicken only. Order 2: mild chicken + peppers. Order 3: spicy chicken, peppers, cheddar, Cilantro Jalapeño Ranch & jalapeños."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/sheet-pan-chicken-fajitas/roasted-fajita-chicken.webp",
+        "/images/sheet-pan-chicken-fajitas/roasted-peppers-onions.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/sheet-pan-chicken-fajitas/split-chicken-toppings-bar.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Recipe-Card Adult Plate: ~596 cal · 69g Protein",
+          "items": [
+            {
+              "text": "208g raw chicken + 160g peppers & onion + 4 La Banderita Carb Counter street tortillas + 28g cheddar + 2 tbsp Cilantro Jalapeño Ranch + 15g jalapeños (Day 5 logged MacroFactor plate: 563 cal / 66g P)."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "How many different taco orders get placed at your dinner table on fajita night?"
+    },
+    "meta": {
+      "macros": {
+        "calories": 596,
+        "protein": 69,
+        "carbs": 46,
+        "fat": 22,
+        "estimated": true
+      },
+      "macroHonesty": "Recipe-card adult plate estimate is ≈596 calories, 69g protein, 46g carbs (32g fiber, 15g net), and 22g fat (8.6 cal/g protein) based on 208g raw-weight chicken breast, 160g raw-weight bell peppers and onion, 4 La Banderita Carb Counter Street Taco tortillas, 28g finely shredded mild cheddar, 2 tbsp High-Protein Cilantro Jalapeño Ranch, and 15g jalapeños using the written homemade fajita rub. The filmed shortcut uses Siete Mild and Spicy taco seasoning packets and frozen Great Value Pepper & Onion Blend (no separate weighed totals were captured for the Siete packets). For comparison, Tushar's Day 5 MacroFactor logged dinner plate came to 563 calories and 66g protein.",
+      "substitutionNotes": [
+        "Fast weeknight shortcut: swap the homemade mild & spicy rubs for Siete Mild and Spicy taco seasoning packets and use frozen Great Value Pepper & Onion Blend straight onto parchment.",
+        "Pair with our High-Protein Cilantro Jalapeño Ranch (/cookbook/high-protein-cilantro-jalapeno-ranch) for ~7 cal per tablespoon.",
+        "Swap Mission Carb Balance or regular corn street tortillas depending on your carb/fiber target."
+      ]
+    },
+    "mealPrep": {
+      "storage": "The full 2-pan recipe card yields 6 adult-equivalent servings (2 full family dinners). Store mild chicken, spicy chicken, and roasted peppers & onions in separate airtight containers for 3–4 days.",
+      "reheat": "Warm chicken and veggies in a skillet or air fryer at 375°F for 3–4 minutes until hot, warm fresh tortillas, and top cold with cheddar, jalapeños, and Cilantro Jalapeño Ranch.",
+      "lasts": "3–4 days refrigerated."
+    },
+    "editorialNotes": [
+      "Inventory 921 (Hook: Short-Order Cook Syndrome) & 922 (Recipe: Sheet Pan Chicken Fajitas) two-cut package.",
+      "Primary video: 922-Sheet-Pan-Fajitas-Recipe.mp4; Hook variant: 921-Sheet-Pan-Fajitas-Hook.mp4.",
+      "Cross-links to High-Protein Cilantro Jalapeño Ranch (/cookbook/high-protein-cilantro-jalapeno-ranch)."
+    ],
+    "videoVariants": [
+      {
+        "label": "Short-Order Cook Syndrome (Hook Cut)",
+        "src": "/videos/sheet-pan-chicken-fajitas/921-Sheet-Pan-Fajitas-Hook.mp4"
+      }
+    ]
   }
 ];
 
