@@ -240,12 +240,18 @@ export const sauces = [
   },
   {
     id: "high-protein-cilantro-jalapeno-ranch",
-    video: "/videos/high-protein-cilantro-jalapeno-ranch/ID.411.-.Sauce.Series.Episode.4-.High-Protein.Cilantro.Jalapeno.Ranch.mp4",
-    videoVariants: [
-      {
-        label: "35s Light Cut",
-        src: "/videos/high-protein-cilantro-jalapeno-ranch/917-Cilantro-Jalapeno-Ranch-Light.mp4",
-      },
+    video: "/videos/high-protein-cilantro-jalapeno-ranch/ID.411.-.Sauce.Series.Episode.4-.High-Protein.Cilantro.Jalapeno.Ranch.mp4",
+
+    videoVariants: [
+
+      {
+
+        label: "35s Light Cut",
+
+        src: "/videos/high-protein-cilantro-jalapeno-ranch/917-Cilantro-Jalapeno-Ranch-Light.mp4",
+
+      },
+
     ],
     title: "High-Protein Cilantro Jalapeño Ranch",
     tagline: "The viral green sauce from @eatingwithahbaddie, proteinized. 46g protein in the batch.",
@@ -22368,6 +22374,266 @@ const DESSERT_CATALOG = [
       "storage": "Freeze the unspun chocolate-pistachio base upright and level for up to 1 week. Store dry-toasted kataifi in an airtight jar at room temperature and coat with pistachio cream right before running Mix-In.",
       "lasts": "Unspun frozen pint lasts 1 week; serve immediately after Mix-In and drizzle.",
       "reheat": "Do not heat the pint."
+    }
+  },
+  {
+    "id": "molten-lava-cookie-creami",
+    "imagePosition": "center 46%",
+    "title": "Molten Lava Cookie Creami",
+    "tagline": "Crumbl Creami Cut of the Molten Lava Cookie (10/10): a whey-free black cocoa Ninja Creami drenched in a 20-calorie two-ingredient hot fudge and dusted with Swerve Confectioners — about 175 calories and 22g protein for the entire batch vs. 640 calories and 9g protein for one Crumbl cookie.",
+    "heroImage": "/images/molten-lava-cookie-creami/hero-polished.webp",
+    "prepImage": "/images/molten-lava-cookie-creami/glossy-fudge-topping.webp",
+    "prepImageCaption": "Glossy 20-calorie two-ingredient hot fudge (1 tbsp Maple Grove Farms Sugar Free Butter Flavor syrup + 1 tbsp Dutch-process cocoa) spooned right over spun black cocoa Creami.",
+    "video": "/videos/molten-lava-cookie-creami/925-Molten-Lava-Cookie-Creami.mp4",
+    "videoPoster": "/images/molten-lava-cookie-creami/hero-polished.webp",
+    "flavorProfile": "Deep Oreo-dark black cocoa soft serve, glossy rich two-ingredient hot fudge, light powdered-sugar finish — zero mix-ins needed",
+    "useThisWhen": "You want a pure, ultra-decadent chocolate molten lava cake hit for about 175 calories and 22g protein — and you're completely happy skipping mix-ins in favor of hot fudge over black cocoa (10/10).",
+    "flavorTarget": "Deep, dark black-cocoa ice cream that tastes like an Oreo-dark molten lava cookie base, topped with thick glossy 2-ingredient hot fudge (just butter-flavored sugar-free syrup + Dutch-process cocoa) and a snowy Swerve Confectioners dusting.",
+    "splitNote": {
+      "adult": "Whole finished batch including all the two-ingredient fudge and Swerve dusting: ≈175 calories and ≈22g protein (saves ~465 calories and adds 13g protein vs. one 640-calorie Crumbl Molten Lava Cookie). Rated 10/10.",
+      "kid": "Kids love a scoop of the black-cocoa Creami with a spoonful of the glossy hot fudge and powdered Swerve snow on top — completely whey-free and nut-free."
+    },
+    "socialHashtags": [
+      "#CrumblCreamiCut",
+      "#NinjaCreami",
+      "#ProteinIceCream",
+      "#HotFudge",
+      "#TheSplitPlate"
+    ],
+    "socialImages": [
+      "/images/molten-lava-cookie-creami/black-cocoa-base.webp",
+      "/images/molten-lava-cookie-creami/spun-black-cocoa.webp",
+      "/images/molten-lava-cookie-creami/two-ingredient-fudge-mix.webp",
+      "/images/molten-lava-cookie-creami/glossy-fudge-topping.webp",
+      "/images/molten-lava-cookie-creami/loaded-spoon.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "CrumblCreamiCut • 10/10",
+      "heroAccent": "amber",
+      "heroTitle": "Molten Lava Cookie Creami",
+      "heroPhotoPosition": "center 46%",
+      "heroStats": [
+        {
+          "value": "~175",
+          "label": "cal • whole batch"
+        },
+        {
+          "value": "~22g",
+          "label": "protein • whole batch"
+        },
+        {
+          "value": "vs 640",
+          "label": "cal Crumbl cookie"
+        }
+      ],
+      "hook": "If you're good without mix-ins, 20-calorie two-ingredient hot fudge over black cocoa Creami is a 10/10 — ~175 cal & 22g protein vs. 640 cal for one Crumbl Molten Lava Cookie.",
+      "captionTitle": "Molten Lava Cookie Creami • ~175 cal / ~22g protein (10/10)",
+      "captionBody": "If you're good without mix-ins, hot fudge over black cocoa is a 10/10 for me. 🍫\n\nOne whole Crumbl Molten Lava Cookie has 640 calories and 9g protein. My whole Creami batch comes to about 175 calories and 22g protein with the fudge and dusting included.\n\nBASE (1 Ninja Creami batch)\n• 1 cup Nurri 2% Original ultra-filtered milk\n• 1 tbsp black cocoa powder\n• 2 tbsp zero-calorie monk fruit sweetener\n• 1/8 tsp guar gum\n• Pinch of salt\n\nTWO-INGREDIENT HOT FUDGE (~20 cal)\n• 1 tbsp Maple Grove Farms Sugar Free Butter Flavor syrup\n• 1 tbsp Dutch-process cocoa powder\n\nFINISH\n• Light dusting of Swerve Confectioners\n\nBlend the base smooth, freeze level for 24 hours, and spin on Ice Cream (re-spin if crumbly). Skip mix-ins. Stir the butter syrup and Dutch-process cocoa until glossy and smooth, spoon over the black cocoa Creami, and dust with Swerve Confectioners.\n\nSave this for the two-ingredient fudge.\n\n#CrumblCreamiCut #NinjaCreami #ProteinIceCream",
+      "heroPhoto": "/images/molten-lava-cookie-creami/hero-polished.webp",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Whey-Free Black Cocoa Base (1 Pint)",
+          "items": [
+            {
+              "quantity": "1 cup (8 fl oz)",
+              "text": "Nurri 2% Original ultra-filtered milk (140 cal / 20g P)"
+            },
+            {
+              "quantity": "1 tbsp",
+              "text": "Black cocoa powder (~15 cal / 1g P)"
+            },
+            {
+              "quantity": "2 tbsp",
+              "text": "Zero-calorie monk fruit sweetener"
+            },
+            {
+              "quantity": "1/8 tsp + pinch",
+              "text": "Guar gum + pinch of salt"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "2-Ingredient Hot Fudge (~20 cal) & Dusting",
+          "items": [
+            {
+              "quantity": "1 tbsp",
+              "text": "Maple Grove Farms Sugar Free Butter Flavor syrup (5 cal)"
+            },
+            {
+              "quantity": "1 tbsp",
+              "text": "Dutch-process cocoa powder (~15 cal / ~1g P)"
+            },
+            {
+              "quantity": "Light dust",
+              "text": "Swerve Confectioners through a fine-mesh sieve (0 cal)"
+            },
+            {
+              "quantity": "No mix-ins",
+              "text": "Pure glossy hot fudge over deep black cocoa"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/molten-lava-cookie-creami/black-cocoa-base.webp",
+        "/images/molten-lava-cookie-creami/two-ingredient-fudge-mix.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Blend, Freeze 24h & Spin Smooth",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Blend black cocoa base & freeze 24 hours",
+              "body": "Blend Nurri 2% milk, 1 tbsp black cocoa, 2 tbsp monk fruit sweetener, 1/8 tsp guar gum, and salt until smooth. Freeze upright and level 24 hours."
+            },
+            {
+              "number": 2,
+              "heading": "Spin on Ice Cream (no mix-ins needed)",
+              "body": "Process on Ice Cream and re-spin if crumbly until velvety and scoopable. Scoop into a chilled mug or bowl."
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Stir 2-Ingredient Fudge & Dust",
+          "items": [
+            {
+              "number": 3,
+              "heading": "Stir butter syrup + Dutch cocoa until glossy",
+              "body": "In a small ramekin, stir 1 tbsp Maple Grove Sugar Free Butter Flavor syrup with 1 tbsp Dutch-process cocoa until thick, dark, and glossy."
+            },
+            {
+              "number": 4,
+              "heading": "Spoon hot fudge over top & dust with Swerve",
+              "body": "Pour the glossy fudge over the black cocoa scoops and finish with a light dusting of Swerve Confectioners through a mesh strainer."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/molten-lava-cookie-creami/spun-black-cocoa.webp",
+        "/images/molten-lava-cookie-creami/glossy-fudge-topping.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/molten-lava-cookie-creami/loaded-spoon.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Whole Batch (~175 cal / ~22g P) • 10/10",
+          "items": [
+            {
+              "text": "Saves ~465 calories and adds +13g protein compared to one whole Crumbl Molten Lava Cookie (640 cal / 9g P) — and the two-ingredient fudge alone is worth saving."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "Are you team loaded mix-ins, or does glossy hot fudge over black cocoa hit 10/10 on its own?"
+    },
+    "calories": 175,
+    "caloriesPerServing": 175,
+    "protein": 22,
+    "proteinPerServing": 22,
+    "fat": 6,
+    "fatPerServing": 6,
+    "carbs": 12,
+    "carbsPerServing": 12,
+    "sugar": 5,
+    "sugarPerServing": 5,
+    "servings": 1,
+    "servingSize": "1 whole finished Creami batch (including all fudge and Swerve dusting)",
+    "time": "24 hr freeze + 4 min spin & fudge",
+    "bestFor": [
+      "Crumbl Molten Lava Cookie cut",
+      "10/10 chocolate dessert",
+      "Two-ingredient 20-cal hot fudge",
+      "Under-200-calorie whole pint"
+    ],
+    "ingredients": [
+      "--- WHEY-FREE BLACK COCOA BASE (1 CREAMI BATCH) ---",
+      "1 cup (8 fl oz) Nurri 2% Original ultra-filtered protein milk (140 cal, 20g protein)",
+      "1 tbsp black cocoa powder (~15 cal, 1g protein)",
+      "2 tbsp zero-calorie monk fruit sweetener",
+      "1/8 tsp guar gum, leveled",
+      "Pinch of salt",
+      "--- TWO-INGREDIENT HOT FUDGE TOPPING (~20 CAL) ---",
+      "1 tbsp Maple Grove Farms Sugar Free Butter Flavor syrup (5 cal)",
+      "1 tbsp Dutch-process cocoa powder (~15 cal, ~1g protein)",
+      "--- FINISH ---",
+      "Light dusting of Swerve Confectioners (0 cal)"
+    ],
+    "steps": [
+      {
+        "text": "BLEND & FREEZE BLACK COCOA BASE (24 HR): Blend 1 cup Nurri 2% Original milk, 1 tbsp black cocoa powder, 2 tbsp monk fruit sweetener, 1/8 tsp guar gum, and a pinch of salt until completely smooth. Freeze upright and level for 24 hours.",
+        "image": "/images/molten-lava-cookie-creami/black-cocoa-base.webp",
+        "imageAlt": "Molten Lava Cookie Creami: frozen black cocoa protein base in Ninja CREAMi pint"
+      },
+      {
+        "text": "SPIN ON ICE CREAM (NO MIX-INS): Spin the frozen pint on Ice Cream (re-spin if crumbly) until velvety dark and scoopable. Scoop into a glass mug or serving bowl — no mix-ins needed.",
+        "image": "/images/molten-lava-cookie-creami/spun-black-cocoa.webp",
+        "imageAlt": "Molten Lava Cookie Creami: freshly spun creamy black cocoa ice cream inside the pint"
+      },
+      {
+        "text": "STIR THE TWO-INGREDIENT HOT FUDGE: Combine 1 tbsp Maple Grove Farms Sugar Free Butter Flavor syrup and 1 tbsp Dutch-process cocoa powder in a small ramekin and stir thoroughly until thick, smooth, and glossy.",
+        "image": "/images/molten-lava-cookie-creami/two-ingredient-fudge-mix.webp",
+        "imageAlt": "Molten Lava Cookie Creami: sugar-free butter syrup in a white ramekin with a spoonful of Dutch-process cocoa"
+      },
+      {
+        "text": "SPOON GLOSSY FUDGE OVER THE CREAMI: Pour and spoon the entire two-ingredient fudge sauce over the dark black cocoa scoops so it pools like molten lava.",
+        "image": "/images/molten-lava-cookie-creami/glossy-fudge-topping.webp",
+        "imageAlt": "Molten Lava Cookie Creami: glossy dark two-ingredient hot fudge poured over black cocoa scoops"
+      },
+      {
+        "text": "DUST WITH SWERVE CONFECTIONERS & SERVE: Tap a light snow of Swerve Confectioners through a fine-mesh sieve over the hot fudge and dig in immediately.",
+        "image": "/images/molten-lava-cookie-creami/loaded-spoon.webp",
+        "imageAlt": "Molten Lava Cookie Creami: loaded spoonful of black cocoa ice cream with glossy hot fudge and Swerve dusting"
+      }
+    ],
+    "troubleshooting": [
+      {
+        "problem": "The two-ingredient fudge looks clumpy at first",
+        "fix": "Keep stirring patiently with the back of a small spoon against the ramekin wall — cocoa powder takes 20–30 seconds to hydrate into the syrup, then suddenly turns silky and glossy."
+      },
+      {
+        "problem": "Pint spins powdery after the first Ice Cream cycle",
+        "fix": "Run one Re-Spin cycle (no extra liquid needed with 2% Nurri milk) to bring it to dense, scoopable soft-serve."
+      },
+      {
+        "problem": "Want extra warm lava-cake contrast?",
+        "fix": "Microwave the stirred 2-ingredient fudge ramekin for 6–8 seconds before spooning over the cold black cocoa Creami."
+      }
+    ],
+    "macroHonesty": "Whole-batch estimate is ≈175 calories, ≈22g protein, ≈6g fat, and ≈12g carbs (before base sweetener, guar gum, and Swerve) including all of the two-ingredient hot fudge and dusting — compared to 640 calories, 9g protein, 29g fat, and 85g carbs for one whole Crumbl Molten Lava Cookie (official Crumbl nutrition profile). Breakdown: 1 cup Nurri 2% Original ultra-filtered milk (140 cal, 20g P) + 1 tbsp black cocoa (≈15 cal, 1g P) + 1 tbsp Maple Grove Farms Sugar Free Butter Flavor syrup (5 cal) + 1 tbsp Dutch-process cocoa (≈15 cal midpoint across 10–20 cal labels, ≈1g P; batch range ≈170–180 cal). Saves ~465 calories and adds +13g protein vs. one whole cookie.",
+    "allergens": [
+      "dairy"
+    ],
+    "dietTags": [
+      "high-protein",
+      "low-calorie",
+      "make-ahead",
+      "frozen-dessert",
+      "vegetarian",
+      "gluten-free",
+      "nut-free"
+    ],
+    "relatedIds": [
+      "two-ingredient-sugar-free-hot-fudge",
+      "brownie-batter-cookie-creami",
+      "homemade-creami-protein-base"
+    ],
+    "mealPrep": {
+      "storage": "Freeze the unspun black cocoa base upright and level for up to 1 week. Stir the two-ingredient hot fudge fresh in 30 seconds right before serving.",
+      "lasts": "Unspun frozen pint lasts 1 week; enjoy immediately after spinning and topping.",
+      "reheat": "Do not heat the pint (optional 6–8 sec warm-up for the fudge ramekin only)."
     }
   },
 ];
