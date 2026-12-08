@@ -3629,6 +3629,12 @@ const recipes = [
     "prepImage": "/images/steak-fries/step-07-kid-plate-patties.webp",
     "prepImageCaption": "Kid plates mid-build — pork patties cooked in the steak pan and cut small. Fries come off the shared air-fryer batch next, carrots on the side if they'll take them. No chimichurri, no second cook.",
     "video": "/videos/bavette-steak-fries-chimichurri/bavette-steak-fries-chimichurri-editorial-motion-marcus.mp4",
+    "videoVariants": [
+      {
+        "label": "My Favorite, Their No (Family Yapping Cut)",
+        "src": "/videos/bavette-steak-fries-chimichurri/929-Bavette-Steak-Fries-Chimichurri.mp4"
+      }
+    ],
     "socialImages": [
       "/images/steak-fries/step-01-checkers-fries-air-fried.webp",
       "/images/steak-fries/step-02-sear-bavette.webp",

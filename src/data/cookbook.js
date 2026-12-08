@@ -1708,6 +1708,233 @@ export const sauces = [
 
 export const breakfasts = [
   {
+    "id": "mozz-stick-omelet",
+    "imagePosition": "center 38%",
+    "title": "The Mozz Stick Omelet",
+    "tagline": "A giant mozzarella stick where the breading is a two-layer high-protein omelet rolled around two string cheese sticks and finely chopped turkey pepperoni, dusted with grated Parmesan and dunked in ketchup — 370 calories and 45g protein.",
+    "heroImage": "/images/mozz-stick-omelet/hero-polished.webp",
+    "prepImage": "/images/mozz-stick-omelet/string-cheese-pepperoni.webp",
+    "prepImageCaption": "Two thin covered egg layers cooked on low heat (no flipping) so the omelet is strong enough to roll tightly around two string cheese sticks and chopped turkey pepperoni.",
+    "video": "/videos/mozz-stick-omelet/933-Mozz-Stick-Omelet.mp4",
+    "videoPoster": "/images/mozz-stick-omelet/hero-polished.webp",
+    "calories": 370,
+    "caloriesPerServing": 370,
+    "protein": 45,
+    "proteinPerServing": 45,
+    "servings": 1,
+    "servingSize": "1 full rolled Mozz Stick Omelet (as filmed & logged)",
+    "time": "10 min",
+    "flavorProfile": "Savory pizza-parlor mozzarella pull, smoky turkey pepperoni, nutty grated Parmesan, tangy ketchup dunk",
+    "bestFor": [
+      "High-protein breakfast (45g P)",
+      "Giant cheese pull",
+      "No-flip 2-layer omelet trick",
+      "Under 400 calories"
+    ],
+    "useThisWhen": "You want 45g of protein for 370 calories at breakfast — and you want it to feel like dunking a giant, melty pepperoni mozzarella stick instead of eating another plain scramble.",
+    "flavorTarget": "Tender, flexible golden egg exterior that never cracks when rolled, wrapped around molten mozzarella string cheese and tiny savory bites of turkey pepperoni, finished with freshly grated Parmesan and ketchup (or warm marinara) for dunking.",
+    "coreRatio": "Whole eggs + Egg Beaters cooked in 2 thin covered layers (low heat, no flip) + 2 mozzarella string cheese sticks + chopped Applegate turkey pepperoni + grated BelGioioso Parmesan + ketchup for dunking.",
+    "splitNote": {
+      "adult": "Full rolled omelet as filmed: 370 calories and 45g protein. Top generously with grated Parmesan and dunk into ketchup (or warm marinara if you want full pizza-stick energy).",
+      "kid": "Slice off 2–3 cheesy pinwheels for kids to dunk in ketchup — familiar string cheese + egg + mild pepperoni in handheld bites."
+    },
+    "ingredients": [
+      "Whole eggs (Happy Egg Co. Heritage Free Range) + Egg Beaters Cage-Free Original liquid egg whites, whisked with Italian herbs/seasoning",
+      "2 low-moisture part-skim mozzarella string cheese sticks",
+      "Applegate Naturals Uncured Turkey Pepperoni, chopped tiny",
+      "BelGioioso Parmesan, finely grated (for topping)",
+      "Heinz ketchup for dunking (optional swap: warm marinara sauce)"
+    ],
+    "steps": [
+      {
+        "text": "WHISK EGGS & CHOP PEPPERONI TINY: Whisk your whole eggs, Egg Beaters Original, and seasoning together in one bowl until uniform. Finely dice the Applegate turkey pepperoni so it distributes evenly without tearing the roll.",
+        "image": "/images/mozz-stick-omelet/whisk-eggs.webp",
+        "imageAlt": "The Mozz Stick Omelet: whisking Heritage eggs, Egg Beaters, and seasoning in a ceramic bowl"
+      },
+      {
+        "text": "COOK IN TWO THIN COVERED LAYERS (NO FLIPPING): Pour half the egg mixture into a lightly greased nonstick skillet over low heat, swirl thin, and put the lid on until set. Pour the second thin layer right on top and cover again — building two thin layers makes the omelet strong enough to roll without cracking.",
+        "image": "/images/mozz-stick-omelet/thin-egg-pour.webp",
+        "imageAlt": "The Mozz Stick Omelet: pouring thin golden egg layer into nonstick skillet"
+      },
+      {
+        "text": "LINE UP STRING CHEESE & SCATTER PEPPERONI: Lay two mozzarella string cheese sticks end-to-end along the front edge of the set two-layer omelet and scatter the finely chopped turkey pepperoni across the surface.",
+        "image": "/images/mozz-stick-omelet/string-cheese-pepperoni.webp",
+        "imageAlt": "The Mozz Stick Omelet: two string cheese sticks lined along the omelet edge with chopped turkey pepperoni"
+      },
+      {
+        "text": "TUCK, ROLL TIGHT & COVER TO MELT: Tuck the front egg edge tightly over the string cheese sticks and roll it all the way up with a silicone spatula. Put the lid back on over low/off heat and let it rest covered so the mozzarella melts all the way to the core.",
+        "image": "/images/mozz-stick-omelet/roll-omelet-skillet.webp",
+        "imageAlt": "The Mozz Stick Omelet: rolling the golden omelet tightly around string cheese and pepperoni in the skillet"
+      },
+      {
+        "text": "TOP WITH PARMESAN, SLICE & DUNK: Transfer to a cutting board, shower with freshly grated Parmesan, slice into thick mozzarella-stick segments, and dunk into ketchup (or warm marinara) for a massive cheese pull.",
+        "image": "/images/mozz-stick-omelet/sliced-parmesan-dunk.webp",
+        "imageAlt": "The Mozz Stick Omelet: Parmesan-topped sliced omelet roll dunked into ketchup on a walnut board"
+      }
+    ],
+    "troubleshooting": [
+      {
+        "problem": "Omelet tears when you try to roll it",
+        "fix": "Don't skip the two-layer pour! Cooking the eggs in two thin covered layers on low heat (with zero flipping) creates a flexible, crepe-like double sheet that rolls cleanly without splitting."
+      },
+      {
+        "problem": "String cheese isn't fully melty inside",
+        "fix": "After rolling the omelet in the skillet, put the lid back on and let it rest covered in the residual pan heat for 1–2 minutes before slicing — the trapped steam turns the string cheese molten."
+      },
+      {
+        "problem": "Prefer marinara over ketchup?",
+        "fix": "The filmed serving uses Heinz ketchup for dunking, which keeps it dead simple at breakfast; warm marinara sauce works just as well if you want classic pizza-shop mozzarella stick vibes."
+      }
+    ],
+    "macroHonesty": "Published headline macros (370 calories and 45g protein) are for the complete filmed serving as built and reported by the creator (whole eggs + Egg Beaters Original + 2 part-skim mozzarella string cheese sticks + finely chopped Applegate turkey pepperoni + grated Parmesan + ketchup dip). Exact calories and protein will shift slightly depending on the egg-to-Egg-Beaters ratio, exact pepperoni count, and Parmesan/dip amount you weigh out.",
+    "allergens": [
+      "eggs",
+      "dairy"
+    ],
+    "dietTags": [
+      "high-protein",
+      "low-carb",
+      "gluten-free",
+      "breakfast"
+    ],
+    "mealPrep": {
+      "storage": "Best eaten immediately while the mozzarella core is molten and stretchy. Leftover slices keep refrigerated 1–2 days in an airtight container.",
+      "lasts": "Best fresh; 1–2 days refrigerated.",
+      "reheat": "Warm leftover slices 20–30 seconds in the microwave or 3 minutes in a 350°F air fryer to re-melt the cheese core."
+    },
+    "socialImages": [
+      "/images/mozz-stick-omelet/whisk-eggs.webp",
+      "/images/mozz-stick-omelet/thin-egg-pour.webp",
+      "/images/mozz-stick-omelet/string-cheese-pepperoni.webp",
+      "/images/mozz-stick-omelet/roll-omelet-skillet.webp",
+      "/images/mozz-stick-omelet/sliced-parmesan-dunk.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "High-Protein Breakfast • 45g Protein",
+      "heroAccent": "amber",
+      "heroTitle": "The Mozz Stick Omelet",
+      "heroPhotoPosition": "center 38%",
+      "heroStats": [
+        {
+          "value": "370",
+          "label": "cal • filmed serving"
+        },
+        {
+          "value": "45g",
+          "label": "protein • whole roll"
+        },
+        {
+          "value": "2 Layers",
+          "label": "no-flip roll trick"
+        }
+      ],
+      "heroPhoto": "/images/mozz-stick-omelet/hero-polished.webp",
+      "hook": "This is a mozzarella stick — the breading is a two-layer high-protein omelet. 370 calories, 45g protein, massive cheese pull.",
+      "captionTitle": "The Mozz Stick Omelet • 370 cal / 45g protein",
+      "captionBody": "Save this Mozz Stick Omelet for a high-protein breakfast. My serving came to 370 calories and 45g of protein.\n\nI cooked the eggs and Egg Beaters in 2 thin layers so I could roll them around the string cheese and turkey pepperoni. That's the trick.\n\n• Whisk whole eggs, Egg Beaters Original, and seasoning in one bowl\n• Chop Applegate turkey pepperoni tiny\n• Pour thin layer #1 on low heat, lid on (no flipping), then pour thin layer #2 right on top and cover\n• Line up 2 mozzarella string cheese sticks along the edge + scatter turkey pepperoni\n• Tuck, roll tight, cover to rest and melt\n• Grated Parmesan on top. Ketchup for dunking.\n\n#ProteinBreakfast #OmeletRecipe #TheSplitPlate",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Two-Layer Egg Wrapper",
+          "items": [
+            {
+              "quantity": "Whole + Whites",
+              "text": "Happy Egg Heritage eggs + Egg Beaters Original"
+            },
+            {
+              "quantity": "To taste",
+              "text": "Italian herbs/seasoning, salt & pepper"
+            },
+            {
+              "quantity": "2 thin pours",
+              "text": "Covered on low heat, zero flipping"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Molten Core, Topping & Dip",
+          "items": [
+            {
+              "quantity": "2 sticks",
+              "text": "Low-moisture part-skim mozzarella string cheese"
+            },
+            {
+              "quantity": "Chopped tiny",
+              "text": "Applegate Uncured Turkey Pepperoni"
+            },
+            {
+              "quantity": "Finish",
+              "text": "Grated BelGioioso Parmesan + Heinz ketchup (or marinara)"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/mozz-stick-omelet/whisk-eggs.webp",
+        "/images/mozz-stick-omelet/thin-egg-pour.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Two Thin Layers — No Flipping",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Whisk eggs & dice turkey pepperoni tiny",
+              "body": "Whisk eggs, Egg Beaters, and seasoning smooth in one bowl; finely chop turkey pepperoni so it rolls cleanly."
+            },
+            {
+              "number": 2,
+              "heading": "Pour layer 1 + cover, then layer 2 + cover",
+              "body": "Cook thin on low heat with the lid on. Pouring a second thin layer right on top makes the omelet strong enough to roll."
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Stuff, Roll, Rest & Dunk",
+          "items": [
+            {
+              "number": 3,
+              "heading": "Line up 2 cheese sticks + pepperoni, tuck & roll",
+              "body": "Place two string cheese sticks along the edge, scatter pepperoni, tuck tightly, and roll with a spatula."
+            },
+            {
+              "number": 4,
+              "heading": "Cover to melt, top with Parmesan & dunk",
+              "body": "Cover in the pan to melt the core, transfer to a board, top with grated Parmesan, slice, and dunk in ketchup."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/mozz-stick-omelet/string-cheese-pepperoni.webp",
+        "/images/mozz-stick-omelet/roll-omelet-skillet.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/mozz-stick-omelet/sliced-parmesan-dunk.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Filmed Serving: 370 cal · 45g Protein",
+          "items": [
+            {
+              "text": "Giant mozzarella cheese pull wrapped in a two-layer high-protein omelet with turkey pepperoni, Parmesan, and ketchup dip."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "Are you dunking the Mozz Stick Omelet in ketchup or warm marinara?"
+    }
+  },
+  {
     "id": "breakfast-in-a-pinch-bagel",
     "imagePosition": "center 62%",
     "title": "Breakfast in a Pinch",
