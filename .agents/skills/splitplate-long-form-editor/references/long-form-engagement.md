@@ -89,6 +89,8 @@ These choices should produce an engaging real household film, with food clarity 
 
 Confirmed preference, October 12, 2026: Tushar likes HollywoodBob's conversation-triggered reference inserts and wants this technique considered for future long-form videos. Use a spoken reference or recognizable situation to motivate a brief comic insert, then return immediately to the real cook. This preference comes directly from Tushar; do not present it as a measured retention finding.
 
+Confirmed December 8, 2026: the one-or-two-insert pilot count is retired. Follow [Reference cutaways and source audio](reference-cutaways-and-source-audio.md). Plan at least four distinct, relevant references throughout each full-length edit and use suitable source sounds at several of those beats. The setup, return, discovery, and rights notes in this section still apply.
+
 ### Reference checked
 
 [TheHollywoodBob](https://www.youtube.com/@TheHollywoodBob/videos), official edited-video channel. Target: [Macho Man Bob Savage OWNS The Bridge ft. vsnz, near 18:00](https://www.youtube.com/watch?v=3Hv140Evxh0&t=1080s), player runtime 18:33.
@@ -115,7 +117,7 @@ Record candidates and the selected asset's source, usage basis, time range and p
 
 - During the speech/script pass, flag naturally occurring comparisons, recognizable references, or small incongruities that could earn a visual punchline. Work from Tushar's real conversation or reviewed first-person script. Do not write a forced reference into every chapter.
 - Keep the setup understandable, place the insert just after the triggering word or thought, and return to the same cooking situation while its context is still fresh. Choose a clean hard cut or brief visual/audio bridge according to the joke. Do not explain the punchline afterward.
-- Use only the portion needed for recognition. Roughly 0.5–2 seconds can suit a reaction flash, but let a spoken-reference clip last long enough to deliver its setup/payoff. The verified Bob insert remains visible across samples about five seconds apart, so do not force it into a two-second ceiling. These are editorial choices, not a measured full insert duration. Favor one or two well-earned inserts in a pilot; this is a starting restraint, not a quota.
+- Use only the portion needed for recognition. Roughly 0.5–2 seconds can suit a reaction flash, but let a spoken-reference clip last long enough to deliver its setup/payoff. The verified Bob insert remains visible across samples about five seconds apart, so do not force it into a two-second ceiling. These are editorial choices, not a measured full insert duration. Plan at least four distinct, relevant references across the full edit, per [Reference cutaways and source audio](reference-cutaways-and-source-audio.md). The earlier one-or-two-insert pilot restraint is retired.
 - Preserve the essential cooking step. Put a cutaway between actions or use a compact inset if full-screen interruption would hide the demonstration. Never interrupt the only clear view of a temperature, ingredient amount, doneness check or plate split.
 - Choose assets with documented source and usage basis: the user's own expressive footage, an original graphic/animation, or a suitable licensed or supplied clip. A public video is a reference source, not an automatic reusable asset. Do not lift Bob's finished edit, facecam, soundtrack or branding.
 - Reusing a pre-existing own-footage reaction must be framed as a comic aside; do not imply it is a live response to this dinner. Keep original/generated illustrative inserts distinct from actual cooking and family evidence.
@@ -124,7 +126,7 @@ Record candidates and the selected asset's source, usage basis, time range and p
 
 Original illustration, not approved narration: a line about giving the steak the attention while the microwave handles the sides could trigger a tiny original mission-control graphic, then cut straight back to the steak. Prefer the real spoken moment when one exists.
 
-For each proposed insert, record the exact trigger, source timeline location, chosen asset/source, usage basis, insert duration, return point and purpose in the beat plan. Include it in the finished-preview review. If recognition needs a long explanation, the source is unavailable, or the insert weakens the recipe, omit it. Save successful patterns in a small reusable asset list outside the public repo; do not build an indiscriminate downloaded meme library.
+For each proposed insert, record the exact trigger, source timeline location, chosen asset/source, usage basis, insert duration, return point and purpose in the beat plan. Include it in the finished-preview review. If recognition needs a long explanation, the source is unavailable, or the insert weakens the recipe, drop that candidate and choose another fitting reference so the edit still has at least four. Save successful patterns in a small reusable asset list outside the public repo; do not build an indiscriminate downloaded meme library.
 
 ## User-supplied audio and visual flourishes
 
