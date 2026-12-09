@@ -128,6 +128,31 @@ export const xThoughtCarousels = [
         "Seven family-table moves from Thanksgiving week: a backup dinner for when the plan falls apart, one mac batch that covers three nights, and the same food on every plate, just portioned differently. Save this for the next 5:30 scramble. Full recipes: link in bio.\n\n#FamilyDinner #MealPrep #Thanksgiving",
     },
   },
+  {
+    slug: "seven-ways-to-cut-at-the-family-table",
+    title: "Seven ways to cut at the family table",
+    subtitle: "Plan the favorites in, watch the weekly trend, split the sauce not the meal—what got food made Nov 29–Dec 6.",
+    // Friday publish date for this carousel (not the first daily thought date).
+    initialMainPostDate: "2026-12-11",
+    weekLabel: "Nov 29 – Dec 6, 2026",
+    // First card is the thumbnail (no separate cover); cards 1–7 are the seven daily thoughts.
+    // No Dec 5 post; card 7 is the Dec 6 thought.
+    cards: [
+      { src: "/images/x-thoughts-2026-12-11/x-01.jpg", date: "Nov 29, 2026", label: "1 / 7" },
+      { src: "/images/x-thoughts-2026-12-11/x-02.jpg", date: "Nov 30, 2026", label: "2 / 7" },
+      { src: "/images/x-thoughts-2026-12-11/x-03.jpg", date: "Dec 1, 2026", label: "3 / 7" },
+      { src: "/images/x-thoughts-2026-12-11/x-04.jpg", date: "Dec 2, 2026", label: "4 / 7" },
+      { src: "/images/x-thoughts-2026-12-11/x-05.jpg", date: "Dec 3, 2026", label: "5 / 7" },
+      { src: "/images/x-thoughts-2026-12-11/x-06.jpg", date: "Dec 4, 2026", label: "6 / 7" },
+      { src: "/images/x-thoughts-2026-12-11/x-07.jpg", date: "Dec 6, 2026", label: "7 / 7" },
+    ],
+    caption: {
+      default:
+        "Seven cut-week moves: plan your favorites in, watch the weekly trend instead of one morning, and split the sauce instead of the meal. Save this for the next 5:30 scramble. Full recipes: link in bio.\n\n#FamilyDinner #MacroTracking #HighProtein",
+      tiktok:
+        "Seven cut-week moves: plan your favorites in, watch the weekly trend instead of one morning, and split the sauce instead of the meal. Save this for the next 5:30 scramble. Full recipes: link in bio.\n\n#FamilyDinner #MacroTracking #HighProtein",
+    },
+  },
 ];
 
 export function findXThoughtCarousel(slug) {
