@@ -4598,6 +4598,214 @@ export const batchPrep = [
 
 export const quickLunches = [
   {
+    "id": "buffy-toast-ranch-chips",
+    "imagePosition": "center 60%",
+    "title": "Buffy Toast & Ranch Chips",
+    "tagline": "Three grocery shortcuts, zero cooking, 27g protein in 3 minutes: 1/4 cup Buffy Buffalo Chicken Spread over 2 slices of Inked Keto White toast with 29 Wilde Buttermilk Ranch protein chips on the side (and one right on the toast) — 320 calories as logged.",
+    "heroImage": "/images/buffy-toast-ranch-chips/hero-polished.webp",
+    "prepImage": "/images/buffy-toast-ranch-chips/spread-edge-to-edge.webp",
+    "prepImageCaption": "Two slices of toasted Inked Keto White bread spread edge-to-edge with 1/4 cup Buffy Buffalo Chicken Spread before plating with Wilde Buttermilk Ranch protein chips.",
+    "video": "/videos/buffy-toast-ranch-chips/940-Buffy-Toast-Quick-Lunches.mp4",
+    "videoPoster": "/images/buffy-toast-ranch-chips/hero-polished.webp",
+    "calories": 320,
+    "caloriesPerServing": 320,
+    "protein": 27,
+    "proteinPerServing": 27,
+    "servings": 1,
+    "servingSize": "Full logged lunch plate (2 slices toast + 1/4 cup Buffy + 29 Wilde chips)",
+    "time": "3 min",
+    "flavorProfile": "Creamy tangy buffalo chicken spread on crisp warm keto toast with cool, crunchy buttermilk ranch chips",
+    "bestFor": [
+      "3-minute workday lunch",
+      "Zero-cook grocery shortcuts",
+      "High protein (27g P)",
+      "Under 350 calories"
+    ],
+    "useThisWhen": "You have a three-minute break between meetings and want 27g of protein for 320 calories out of three fridge-and-pantry shortcuts — Buffy Buffalo Chicken Spread is pricey, and still completely worth buying.",
+    "flavorTarget": "Warm, crisp toast carrying creamy tangy buffalo chicken spread, balanced by crunchy, cool buttermilk ranch protein chips (stick one right on top of the toast for crunch in the bite).",
+    "coreRatio": "1/4 cup Buffy Buffalo Chicken Spread (80 cal / 9g P) + 2 slices Inked Keto White bread (70 cal / 8g P) + 29 Wilde Buttermilk Ranch protein chips (170 cal / 10g P) = 320 cal & 27g protein.",
+    "splitNote": {
+      "adult": "Full logged lunch plate: 2 toasted slices Inked Keto White + 1/4 cup Buffy Buffalo Chicken Spread + 29 Wilde Buttermilk Ranch chips = 320 calories and 27g protein.",
+      "kid": "Kids who skip spicy buffalo can pair toasted bread with plain cream cheese or shredded chicken plus a handful of buttermilk ranch chips on the side."
+    },
+    "ingredients": [
+      "1/4 cup Buffy Buffalo Style Chicken Spread (80 cal, 9g protein)",
+      "2 slices Inked Keto White bread, toasted (70 cal, 8g protein)",
+      "29 Wilde Buttermilk Ranch protein chips (170 cal, 10g protein — 1 serving)"
+    ],
+    "steps": [
+      {
+        "text": "TOAST TWO SLICES OF INKED KETO WHITE: Toast 2 slices of Inked Keto White bread until lightly golden and sturdy enough to hold a generous layer of cold spread without turning soft.",
+        "image": "/images/buffy-toast-ranch-chips/toasted-inked-bread.webp",
+        "imageAlt": "Buffy Toast: two toasted slices of Inked Keto White bread on a grey stoneware plate"
+      },
+      {
+        "text": "DOLLOP 1/4 CUP BUFFY SPREAD: Spoon 1/4 cup of Buffy Buffalo Style Chicken Spread evenly across both toasted slices (about 2 tbsp per slice).",
+        "image": "/images/buffy-toast-ranch-chips/scoop-buffy-spread.webp",
+        "imageAlt": "Buffy Toast: two spoonfuls of Buffy Buffalo Chicken Spread placed onto toasted keto bread"
+      },
+      {
+        "text": "SPREAD EDGE TO EDGE: Smooth the creamy buffalo chicken spread all the way to the crusts so every bite has full buffalo flavor.",
+        "image": "/images/buffy-toast-ranch-chips/spread-edge-to-edge.webp",
+        "imageAlt": "Buffy Toast: Buffy Buffalo Chicken Spread smoothed edge-to-edge across both toasted slices"
+      },
+      {
+        "text": "PLATE WITH WILDE RANCH CHIPS (AND STICK ONE ON TOP): Pile 1 serving (29 chips) of Wilde Buttermilk Ranch protein chips alongside the toast and press a crisp chip straight onto the spread before taking your first bite.",
+        "image": "/images/buffy-toast-ranch-chips/plated-with-ranch-chips.webp",
+        "imageAlt": "Buffy Toast & Ranch Chips: finished plate with buffalo chicken toast and Wilde Buttermilk Ranch protein chips"
+      }
+    ],
+    "troubleshooting": [
+      {
+        "problem": "Is Buffy Buffalo Chicken Spread worth the price?",
+        "fix": "Yes — Tushar calls it pricey and still a buy-again because the spread carries the entire plate in 3 minutes with zero prep or cleanup."
+      },
+      {
+        "problem": "Want extra protein on the same plate?",
+        "fix": "Bump the Buffy spread to 1/2 cup (+80 cal / +9g P) or add a side of sliced deli turkey/leftover chicken breast to push past 40g protein."
+      }
+    ],
+    "brands": [
+      {
+        "name": "Buffy Protein",
+        "item": "Buffalo Style Chicken Spread",
+        "why": "80 calories and 9g protein per 1/4 cup — creamy, tangy buffalo chicken straight from the tub."
+      },
+      {
+        "name": "Inked Bread Co.",
+        "item": "Inked Keto White Bread",
+        "why": "35 calories and 4g protein per slice (70 cal / 8g P for 2 slices) that toasts up crisp."
+      },
+      {
+        "name": "Wilde",
+        "item": "Buttermilk Ranch Protein Chips",
+        "why": "170 calories and 10g protein per serving (29 chips) — adds cool ranch crunch right next to (and on top of) buffalo toast."
+      }
+    ],
+    "macroHonesty": "Numbers match Tushar's Day 11 MacroFactor screenshot exactly for the complete filmed plate: 1/4 cup Buffy Buffalo Style Chicken Spread (80 cal, 9g protein) + 2 slices Inked Keto White bread (70 cal, 8g protein) + 29 Wilde Buttermilk Ranch chips (170 cal, 10g protein) = 320 calories and 27g protein total.",
+    "allergens": [
+      "wheat",
+      "dairy",
+      "eggs"
+    ],
+    "dietTags": [
+      "high-protein",
+      "quick-lunch",
+      "no-cook",
+      "low-calorie"
+    ],
+    "mealPrep": {
+      "storage": "Keep Buffy Buffalo Chicken Spread refrigerated and Inked Keto White + Wilde chips stocked in the pantry — assemble fresh in 3 minutes.",
+      "lasts": "Best eaten immediately while the toast is crisp and warm.",
+      "reheat": "Toast the bread fresh; serve the Buffy spread chilled."
+    },
+    "socialHashtags": [
+      "#QuickLunches",
+      "#HighProteinLunch",
+      "#BuffyProtein",
+      "#WildeChips",
+      "#TheSplitPlate"
+    ],
+    "socialImages": [
+      "/images/buffy-toast-ranch-chips/toasted-inked-bread.webp",
+      "/images/buffy-toast-ranch-chips/scoop-buffy-spread.webp",
+      "/images/buffy-toast-ranch-chips/spread-edge-to-edge.webp",
+      "/images/buffy-toast-ranch-chips/plated-with-ranch-chips.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "Quick Lunches • 3 Grocery Shortcuts",
+      "heroAccent": "amber",
+      "heroTitle": "Buffy Toast & Ranch Chips",
+      "heroPhotoPosition": "center 60%",
+      "heroStats": [
+        {
+          "value": "320",
+          "label": "cal • whole plate"
+        },
+        {
+          "value": "27g",
+          "label": "protein • as logged"
+        },
+        {
+          "value": "3 min",
+          "label": "zero-cook assembly"
+        }
+      ],
+      "heroPhoto": "/images/buffy-toast-ranch-chips/hero-polished.webp",
+      "hook": "Toast and chips got me 27g of protein at lunch for 320 calories — 3 grocery shortcuts, zero cooking, and Buffy made the whole plate.",
+      "captionTitle": "Buffy Toast & Ranch Chips • 320 cal / 27g protein",
+      "captionBody": "Toast and chips got me 27g of protein at lunch.\n\nI spread 1/4 cup of Buffy Buffalo Chicken Spread over two slices of Inked Keto White bread. I added a serving of Wilde Buttermilk Ranch chips on the side and stuck one in the toast.\n\n@buffyprotein is pricey. I'd still buy it again. That spread made the whole lunch.\n\n320 calories and 27g protein for the plate, as logged in MacroFactor:\n• 1/4 cup Buffy Buffalo Chicken Spread · 80 cal · 9g P\n• 2 slices Inked Keto White bread · 70 cal · 8g P\n• 29 Wilde Buttermilk Ranch chips · 170 cal · 10g P\n\nTell me your go-to grocery shortcut for lunch.\n\n#QuickLunches #HighProteinLunch #TheSplitPlate",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Three Grocery Shortcuts (320 cal / 27g P)",
+          "items": [
+            {
+              "quantity": "1/4 cup",
+              "text": "Buffy Buffalo Style Chicken Spread (80 cal / 9g P)"
+            },
+            {
+              "quantity": "2 slices",
+              "text": "Inked Keto White bread, toasted (70 cal / 8g P)"
+            },
+            {
+              "quantity": "29 chips",
+              "text": "Wilde Buttermilk Ranch protein chips (170 cal / 10g P)"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/buffy-toast-ranch-chips/toasted-inked-bread.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Toast, Spread & Crunch in 3 Minutes",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Toast 2 slices Inked Keto White",
+              "body": "Toast lightly golden so the bread stays crisp under the cold buffalo chicken spread."
+            },
+            {
+              "number": 2,
+              "heading": "Spread 1/4 cup Buffy edge to edge",
+              "body": "Divide 1/4 cup Buffy Buffalo Style Chicken Spread evenly across both slices."
+            },
+            {
+              "number": 3,
+              "heading": "Serve with 29 Wilde Ranch chips",
+              "body": "Pile Wilde Buttermilk Ranch protein chips on the side and press one right onto the toast for crunch."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/buffy-toast-ranch-chips/scoop-buffy-spread.webp",
+        "/images/buffy-toast-ranch-chips/spread-edge-to-edge.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/buffy-toast-ranch-chips/plated-with-ranch-chips.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Whole Plate (MacroFactor Logged): 320 cal · 27g P",
+          "items": [
+            {
+              "text": "80 cal / 9g P (Buffy) + 70 cal / 8g P (Inked Keto White) + 170 cal / 10g P (Wilde Ranch chips) = 320 cal & 27g protein."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "What's your go-to 3-minute grocery shortcut for lunch?"
+    }
+  },
+  {
     "id": "greek-yogurt-tuna-sandwich",
     "imagePosition": "center 56%",
     "title": "Greek Yogurt Tuna Sandwich",
