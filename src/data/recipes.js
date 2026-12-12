@@ -28948,6 +28948,279 @@ const recipes = [
         "src": "/videos/sheet-pan-chicken-fajitas/921-Sheet-Pan-Fajitas-Hook.mp4"
       }
     ]
+  },
+  {
+    "id": 91,
+    "status": "live",
+    "slug": "churn-four-herb-butter-flank-steak",
+    "proteinAnchor": "beef",
+    "mealType": "dinner",
+    "flavorDirection": "herb-butter-steakhouse",
+    "splitFriendly": "full",
+    "title": "Churn Four Herb Butter Flank Steak",
+    "category": "Family Dinner",
+    "pillar": "Protein Meals",
+    "tags": [
+      "flank-steak",
+      "compound-butter",
+      "steak-night",
+      "green-beans",
+      "high-protein",
+      "family-dinner",
+      "split-plate",
+      "fast"
+    ],
+    "time": "20 min",
+    "servings": 4,
+    "protein": 49,
+    "calories": 460,
+    "image": "/images/churn-four-herb-butter-flank-steak/hero-polished.webp",
+    "imagePosition": "center 56%",
+    "prepImage": "/images/churn-four-herb-butter-flank-steak/steak-pan-green-beans.webp",
+    "prepImageCaption": "The steak-pan trick: while the seared flank steak rests, toss steamed green beans with butter right in the hot steak skillet so they pick up every browned bit.",
+    "video": "/videos/churn-four-herb-butter-flank-steak/Churn-Four-Herb-Butter-Flank-Steak-Preview.mp4",
+    "videoPoster": "/images/churn-four-herb-butter-flank-steak/hero-polished.webp",
+    "role": "A 20-minute weeknight steakhouse split-plate dinner: 6 oz seared flank steak seasoned with salt and Spicy Dan-O's finished with melting Churn Four Herb Butter, green beans tossed in the hot steak pan's browned bits (4 oz for adults, 2 oz for kids), and chicken patties + brioche for kids still warming up to steak",
+    "makeThisWhen": "You want a fast, restaurant-level flank steak dinner finished with melting compound butter and steak-pan green beans, while the kids get the same green beans alongside chicken patties and brioche for extra carbs.",
+    "hook": "Churn Four Herb Butter is my steak go-to — hard-sear 6 oz flank steak, toss the green beans with butter in the hot steak pan while it rests to pick up all the browned bits, and let Four Herb Butter melt right into the sliced steak.",
+    "description": "This fast split-plate steak night hinges on two moves: a hard 2–3 minute per side sear on salt-and-Spicy-Dan-O's-seasoned flank steak, and using the hot steak skillet while the meat rests to toss bag-cooked green beans with butter so they soak up every browned bit of fond. Adults plate 6 oz sliced flank steak topped with a spoonful of melting Churn Four Herb Butter alongside 4 oz steak-pan green beans; kids (who are still warming up to steak) get 2 oz of the same green beans paired with golden chicken patties and toasted brioche.",
+    "ingredients": [
+      "--- ADULT STEAK PLATE (PER SERVING) ---",
+      "6 oz flank steak, patted dry",
+      "Kosher salt + Spicy Dan-O's seasoning, to taste",
+      "Churn Four Herb Butter (grass-fed pasture-raised compound butter — ~1 tbsp spooned over hot sliced steak)",
+      "--- STEAK-PAN GREEN BEANS (SHARED) ---",
+      "Bagged fresh green beans, cooked according to package directions (4 oz per adult plate, 2 oz per kid plate)",
+      "Small pat of butter for tossing green beans in the hot steak pan",
+      "--- KID SPLIT ADD-ONS ---",
+      "Prepared chicken patties (cooked crisp and cut into bite-sized pieces)",
+      "Brioche buns or rolls, lightly toasted (extra kid carbs)"
+    ],
+    "executionRules": [
+      "Season 6 oz flank steak portions evenly with kosher salt and Spicy Dan-O's right before searing.",
+      "Give the flank steak a hard sear in a hot stainless steel or cast-iron skillet for 2–3 minutes per side until deeply crusted, then transfer to a board to rest.",
+      "Cook the green beans according to the bag. While the steak rests, drop the drained green beans directly into the hot steak pan with a knob of butter and toss so they pick up all the browned steak bits.",
+      "Slice the rested flank steak thinly against the grain, plate with 4 oz steak-pan green beans, and spoon Churn Four Herb Butter right onto the hot steak so it melts into every slice. Plate 2 oz green beans with chicken patties and toasted brioche for the kids."
+    ],
+    "troubleshooting": [
+      {
+        "problem": "Flank steak turns chewy",
+        "fix": "Don't overcook past medium-rare/medium (2–3 minutes per side on a hard sear), rest 5 minutes while tossing the beans, and always slice thin directly against the grain."
+      },
+      {
+        "problem": "Green beans taste plain",
+        "fix": "Don't wash the steak skillet! Tossing the hot drained beans with a little butter directly in the steak pan picks up the salted, spiced Dan-O's beef fond in 60 seconds."
+      }
+    ],
+    "splitCook": {
+      "adult": {
+        "label": "Adult Plate — 6 oz Sliced Flank Steak + Melting Churn Four Herb Butter + 4 oz Steak-Pan Green Beans (~460 cal / ~49g P est.)",
+        "extraIngredients": [
+          "~1 tbsp Churn Four Herb Butter spooned over hot sliced steak"
+        ],
+        "steps": [
+          {
+            "text": "FINISH WITH MELTING CHURN FOUR HERB BUTTER: Slice the rested flank steak thinly against the grain, plate with 4 oz steak-pan green beans, and spoon Churn Four Herb Butter directly over the warm slices so it melts into a glossy herb glaze.",
+            "images": [
+              "/images/churn-four-herb-butter-flank-steak/hero-polished.webp"
+            ]
+          }
+        ]
+      },
+      "kid": {
+        "label": "Kid Plate — Diced Golden Chicken Patties + Toasted Brioche + 2 oz Steak-Pan Green Beans",
+        "extraIngredients": [
+          "Prepared chicken patties (air-fried or pan-warmed, cut into bites)",
+          "Toasted brioche bun/roll for extra kid carbs"
+        ],
+        "steps": [
+          {
+            "text": "BUILD THE KID TRAY: Pair 2 oz of the buttery steak-pan green beans with diced golden chicken patties and toasted brioche so kids who are still warming up to steak still share dinner from the same cook.",
+            "images": [
+              "/images/churn-four-herb-butter-flank-steak/kid-chicken-brioche-tray.webp"
+            ]
+          }
+        ]
+      },
+      "sharedIngredients": [
+        "6 oz flank steak per adult seasoned with salt and Spicy Dan-O's",
+        "Bagged green beans (4 oz/adult + 2 oz/kid) + butter for the steak-pan toss",
+        "Churn Four Herb Butter for adult finish; chicken patties + brioche for kids"
+      ],
+      "sharedSteps": [
+        {
+          "text": "SEASON FLANK STEAK WITH SALT & SPICY DAN-O'S: Pat 6 oz flank steak portions dry and season generously with kosher salt and Spicy Dan-O's on both sides.",
+          "images": [
+            "/images/churn-four-herb-butter-flank-steak/season-flank-steak.webp"
+          ]
+        },
+        {
+          "text": "HARD SEAR 2–3 MINUTES PER SIDE: Sear the flank steak in a hot stainless skillet for 2–3 minutes per side until deeply browned, then transfer to rest while leaving all the flavorful browned bits in the pan.",
+          "images": [
+            "/images/churn-four-herb-butter-flank-steak/hard-sear-skillet.webp"
+          ]
+        },
+        {
+          "text": "TOSS GREEN BEANS WITH BUTTER IN THE STEAK PAN: Cook green beans per bag directions, drain, and toss directly in the hot steak pan with a pat of butter to pick up every browned bit (4 oz per adult, 2 oz per kid).",
+          "images": [
+            "/images/churn-four-herb-butter-flank-steak/steak-pan-green-beans.webp"
+          ]
+        }
+      ]
+    },
+    "socialImages": [
+      "/images/churn-four-herb-butter-flank-steak/season-flank-steak.webp",
+      "/images/churn-four-herb-butter-flank-steak/hard-sear-skillet.webp",
+      "/images/churn-four-herb-butter-flank-steak/steak-pan-green-beans.webp",
+      "/images/churn-four-herb-butter-flank-steak/kid-chicken-brioche-tray.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "Steak-Pan Trick • 20-Min Split Plate",
+      "heroAccent": "amber",
+      "heroTitle": "Churn Four Herb Butter Flank Steak",
+      "heroPhotoPosition": "center 56%",
+      "heroStats": [
+        {
+          "value": "~460 cal",
+          "label": "est. adult plate"
+        },
+        {
+          "value": "~49g P",
+          "label": "6 oz flank steak"
+        },
+        {
+          "value": "2–3 min",
+          "label": "hard sear / side"
+        }
+      ],
+      "heroPhoto": "/images/churn-four-herb-butter-flank-steak/hero-polished.webp",
+      "hook": "Save this steak-pan trick: hard-sear 6 oz flank steak, toss green beans with butter right in the steak pan while it rests, and finish with melting Churn Four Herb Butter.",
+      "captionTitle": "Churn Four Herb Butter Flank Steak — Steak-Pan Green Beans & Split Plate",
+      "captionBody": "Save this steak-pan trick for your next flank steak dinner.\n\nI seasoned 6 oz of flank steak with salt and Spicy Dan-O's and gave it a hard sear for 2–3 minutes per side. I cooked the green beans according to the bag, then tossed them with butter in the steak pan so they picked up the browned bits.\n\nWe had 4 oz of beans with our steak. The kids had 2 oz with chicken patties and brioche. My favorite bite was the steak with Four Herb Butter melting over it. @churnfoods\n\n#FlankSteak #CompoundButter #TheSplitPlate",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Adult Steak & Four Herb Butter Finish",
+          "items": [
+            {
+              "quantity": "6 oz / adult",
+              "text": "Flank steak seasoned with kosher salt & Spicy Dan-O's"
+            },
+            {
+              "quantity": "~1 tbsp",
+              "text": "Churn Four Herb Butter (grass-fed compound butter)"
+            },
+            {
+              "quantity": "4 oz / adult",
+              "text": "Green beans tossed in the hot steak pan with butter"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Kids' Split Plate (Same Cook)",
+          "items": [
+            {
+              "quantity": "2 oz / kid",
+              "text": "Same buttery steak-pan green beans"
+            },
+            {
+              "quantity": "1 patty / kid",
+              "text": "Golden chicken patties, diced into bites"
+            },
+            {
+              "quantity": "1 bun",
+              "text": "Toasted brioche for extra kid carbs"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/churn-four-herb-butter-flank-steak/season-flank-steak.webp",
+        "/images/churn-four-herb-butter-flank-steak/hard-sear-skillet.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Hard Sear & Steak-Pan Bean Toss",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Season & hard-sear 2–3 min per side",
+              "body": "Season 6 oz flank steak with salt and Spicy Dan-O's, sear hard 2–3 min per side, and set aside to rest."
+            },
+            {
+              "number": 2,
+              "heading": "Toss green beans in the steak pan with butter",
+              "body": "Cook green beans per bag directions, then toss with butter right in the hot steak skillet to pick up every browned bit."
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Slice, Melt Churn Butter & Split Plates",
+          "items": [
+            {
+              "number": 3,
+              "heading": "Spoon Churn Four Herb Butter over hot sliced steak",
+              "body": "Slice thin against the grain, plate with 4 oz beans, and let Four Herb Butter melt right into the meat."
+            },
+            {
+              "number": 4,
+              "heading": "Serve kids' tray from the same pan",
+              "body": "Plate 2 oz of the same green beans with diced chicken patties and toasted brioche."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/churn-four-herb-butter-flank-steak/steak-pan-green-beans.webp",
+        "/images/churn-four-herb-butter-flank-steak/kid-chicken-brioche-tray.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/churn-four-herb-butter-flank-steak/hero-polished.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Estimated Adult Plate: ~460 cal · ~49g Protein",
+          "items": [
+            {
+              "text": "6 oz seared flank steak + 4 oz steak-pan green beans + ~1 tbsp Churn Four Herb Butter (USDA/label estimate; unweighed pan butter excluded)."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "Do you deglaze your steak pan with veggies after searing, or are you trying this trick next steak night?"
+    },
+    "meta": {
+      "macros": {
+        "calories": 460,
+        "protein": 49,
+        "carbs": 8,
+        "fat": 25,
+        "estimated": true
+      },
+      "macroHonesty": "The filmed package did not supply measured MacroFactor plate totals; headline numbers (≈460 calories, ≈49g protein) are standard USDA/label estimates for one adult plate of 6 oz trimmed cooked flank steak (≈325 cal / 47g P) + 4 oz green beans (≈35 cal / 2g P) + ≈1 tbsp Churn Four Herb Butter (≈100 cal / 11g fat). Additional butter used in the pan for tossing the shared green beans will adjust calories slightly depending on how much you use.",
+      "substitutionNotes": [
+        "Any favorite compound herb butter works if you don't have Churn Four Herb Butter on hand.",
+        "Swap flank steak for bavette or skirt steak using the same 2–3 minute hard sear and thin against-the-grain slice."
+      ]
+    },
+    "mealPrep": {
+      "storage": "Store sliced flank steak and steak-pan green beans in airtight containers up to 3 days refrigerated.",
+      "reheat": "Warm steak gently in a hot skillet for 45–60 seconds with a fresh dab of Churn Four Herb Butter so it stays tender.",
+      "lasts": "3 days refrigerated."
+    },
+    "editorialNotes": [
+      "Preview package: Churn Four Herb Butter Flank Steak (@churnfoods). Video: Churn-Four-Herb-Butter-Flank-Steak-Preview.mp4.",
+      "Adult split: 6 oz flank steak + 4 oz steak-pan green beans + Churn Four Herb Butter; Kid split: 2 oz green beans + chicken patties + brioche."
+    ]
   }
 ];
 

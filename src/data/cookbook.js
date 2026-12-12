@@ -23071,6 +23071,491 @@ const DESSERT_CATALOG = [
       "reheat": "Do not heat the pint (optional 6–8 sec warm-up for the fudge ramekin only)."
     }
   },
+  {
+    "id": "sno-balls-cookie-creami",
+    "imagePosition": "center 50%",
+    "title": "Sno Balls® Cookie Creami",
+    "tagline": "Crumbl Creami Cut of the Sno Balls® Cookie (9/10): velvety cocoa Nurri base re-spun with Jet-Puffed marshmallow creme and finished with pink-tinted marshmallow creme + toasted coconut — 229 calories and 21g protein as logged (~218 cal label estimate) vs. 910 calories and 8g protein for one Crumbl cookie.",
+    "heroImage": "/images/sno-balls-cookie-creami/hero-polished.webp",
+    "prepImage": "/images/sno-balls-cookie-creami/marshmallow-mixin.webp",
+    "prepImageCaption": "1 tbsp Jet-Puffed Marshmallow Creme packed right into the spun chocolate Creami base before a no-liquid Re-Spin.",
+    "video": "/videos/sno-balls-cookie-creami/Sno-Balls-Cookie-Creami-Preview.mp4",
+    "videoPoster": "/images/sno-balls-cookie-creami/hero-polished.webp",
+    "flavorProfile": "Rich chocolate soft serve turned extra thick and gooey from marshmallow creme, topped with sweet pink marshmallow frosting and toasted coconut crunch",
+    "useThisWhen": "You want the chocolate-marshmallow-coconut nostalgia of Crumbl's 910-calorie Sno Balls® Cookie in a whole Ninja CREAMi pint for ~230 calories and 21g protein — and you're here for that 9/10 marshmallow-in-chocolate texture.",
+    "flavorTarget": "Deep cocoa protein soft serve transformed into a thick, scoopable, gooey chocolate-marshmallow base via a no-liquid Jet-Puffed Re-Spin, finished right before serving with fresh pink-tinted marshmallow creme and toasted shredded coconut.",
+    "splitNote": {
+      "adult": "Whole finished pint: 229 calories and 21g protein as logged on Day 5 in MacroFactor (~218 cal / 21g P label-based estimate with all planned topping) vs. 910 calories / 8g protein for one Crumbl cookie. Rated 9/10.",
+      "kid": "Kids love the bright pink marshmallow swirl and toasted coconut flakes over chocolate scoops — completely whey-free and nut-free."
+    },
+    "socialHashtags": [
+      "#CrumblCreamiCut",
+      "#NinjaCreami",
+      "#ProteinIceCream",
+      "#SnoBalls",
+      "#TheSplitPlate"
+    ],
+    "socialImages": [
+      "/images/sno-balls-cookie-creami/spun-chocolate-base.webp",
+      "/images/sno-balls-cookie-creami/marshmallow-mixin.webp",
+      "/images/sno-balls-cookie-creami/marshmallow-swirl-pint.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "CrumblCreamiCut • 9/10",
+      "heroAccent": "amber",
+      "heroTitle": "Sno Balls® Cookie Creami",
+      "heroPhotoPosition": "center 50%",
+      "heroStats": [
+        {
+          "value": "229",
+          "label": "cal • logged pint"
+        },
+        {
+          "value": "21g",
+          "label": "protein • whole pint"
+        },
+        {
+          "value": "vs 910",
+          "label": "cal Crumbl cookie"
+        }
+      ],
+      "hook": "Save this Sno Balls® Cookie Creami for the marshmallow mix-in — the pink topping fought me, and I still gave it a 9/10 (~230 cal / 21g P vs. 910 cal for Crumbl).",
+      "captionTitle": "Sno Balls® Cookie Creami • 229 cal / 21g protein (9/10)",
+      "captionBody": "Save this Sno Balls Cookie Creami for the marshmallow mix-in. The pink topping fought me. I'd still give it a 9/10.\n\nOne whole Crumbl Sno Balls® Cookie has 910 calories and 8g protein. My Creami went into MacroFactor at 229 calories and 21g protein (~218 cal and 21g protein label estimate for the whole pint with all planned topping).\n\nMakes 1 Creami pint.\n\nBASE\n• 1 cup Nurri 2% Original ultra-filtered milk\n• 1 tbsp unsweetened cocoa powder\n• 2 tbsp monk fruit sweetener\n• 1/8 tsp leveled guar gum + pinch of salt\n\nMIX-IN\n• 1 tbsp Jet-Puffed Marshmallow Creme (re-spin without adding liquid)\n\nPINK TOPPING (MAKE RIGHT BEFORE SERVING)\n• 1 tbsp Jet-Puffed Marshmallow Creme tinted with a drop of pink food coloring\n• 1/2 tbsp Great Value sweetened toasted shredded coconut\n\nTip: Tint and spread the pink marshmallow topping fresh right before serving — chilling it ahead makes it set too firm to spread.\n\n#CrumblCreamiCut #NinjaCreami #ProteinIceCream",
+      "heroPhoto": "/images/sno-balls-cookie-creami/hero-polished.webp",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Whey-Free Chocolate Base (1 Pint)",
+          "items": [
+            {
+              "quantity": "1 cup (8 fl oz)",
+              "text": "Nurri 2% Original ultra-filtered milk (140 cal / 20g P)"
+            },
+            {
+              "quantity": "1 tbsp",
+              "text": "Unsweetened cocoa powder (10 cal / ~1g P)"
+            },
+            {
+              "quantity": "2 tbsp",
+              "text": "Zero-calorie monk fruit sweetener"
+            },
+            {
+              "quantity": "1/8 tsp + pinch",
+              "text": "Leveled guar gum + pinch of salt"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Marshmallow Mix-In & Pink Coconut Finish",
+          "items": [
+            {
+              "quantity": "1 tbsp",
+              "text": "Jet-Puffed Marshmallow Creme for no-liquid Re-Spin (22.5 cal)"
+            },
+            {
+              "quantity": "1 tbsp + tint",
+              "text": "Jet-Puffed Marshmallow Creme + drop of pink coloring (22.5 cal)"
+            },
+            {
+              "quantity": "1/2 tbsp",
+              "text": "Great Value sweetened toasted coconut flakes (22.5 cal)"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/sno-balls-cookie-creami/spun-chocolate-base.webp",
+        "/images/sno-balls-cookie-creami/marshmallow-mixin.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Freeze 24h, Spin & Marshmallow Re-Spin",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Blend cocoa base & freeze level 24 hours",
+              "body": "Blend Nurri 2% milk, 1 tbsp cocoa, 2 tbsp monk fruit, 1/8 tsp guar gum, and salt smooth. Freeze level 24 hours."
+            },
+            {
+              "number": 2,
+              "heading": "Spin + add 1 tbsp marshmallow creme + Re-Spin",
+              "body": "Rest 5 minutes on the counter, spin on Ice Cream, add 1 tbsp Jet-Puffed marshmallow creme into the center, and Re-Spin with NO extra liquid."
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Fresh Pink Swirl & Toasted Coconut",
+          "items": [
+            {
+              "number": 3,
+              "heading": "Tint 1 tbsp marshmallow creme pink fresh",
+              "body": "Stir a tiny drop of pink food coloring into 1 tbsp marshmallow creme right before serving (do NOT pre-chill it or it firms up too hard to spread)."
+            },
+            {
+              "number": 4,
+              "heading": "Spread & finish with toasted coconut",
+              "body": "Scoop the gooey chocolate-marshmallow Creami, top with the pink swirl, and sprinkle 1/2 tbsp toasted coconut flakes."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/sno-balls-cookie-creami/marshmallow-swirl-pint.webp",
+        "/images/sno-balls-cookie-creami/hero-polished.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/sno-balls-cookie-creami/hero-polished.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Whole Pint: 229 cal / 21g P (9/10)",
+          "items": [
+            {
+              "text": "Saves ~680 calories and adds +13g protein vs. one Crumbl Sno Balls® Cookie (910 cal / 8g P) while delivering thick, gooey marshmallow-chocolate soft serve."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "Marshmallow creme inside a chocolate Creami — game changer or too sweet?"
+    },
+    "calories": 229,
+    "caloriesPerServing": 229,
+    "protein": 21,
+    "proteinPerServing": 21,
+    "fat": 7,
+    "fatPerServing": 7,
+    "carbs": 19,
+    "carbsPerServing": 19,
+    "sugar": 13,
+    "sugarPerServing": 13,
+    "servings": 1,
+    "servingSize": "1 whole finished Creami pint (Day 5 MacroFactor log)",
+    "time": "24 hr freeze + 5 min rest & spin",
+    "bestFor": [
+      "Crumbl Sno Balls® Cookie cut",
+      "Marshmallow-in-chocolate 9/10",
+      "High-protein dessert",
+      "Under-250-calorie whole pint"
+    ],
+    "ingredients": [
+      "--- WHEY-FREE CHOCOLATE BASE (1 PINT) ---",
+      "1 cup (8 fl oz) Nurri 2% Original ultra-filtered protein milk (140 cal, 20g protein)",
+      "1 tbsp unsweetened cocoa powder (10 cal, ~1g protein)",
+      "2 tbsp zero-calorie monk fruit sweetener",
+      "1/8 tsp leveled guar gum + pinch of salt",
+      "--- MIX-IN ---",
+      "1 tbsp Jet-Puffed Marshmallow Creme (22.5 cal)",
+      "--- PINK FINISH (MAKE RIGHT BEFORE SERVING) ---",
+      "1 tbsp Jet-Puffed Marshmallow Creme tinted with a drop of pink food coloring (22.5 cal)",
+      "1/2 tbsp Great Value Sweetened Toasted Coconut Flakes (22.5 cal)"
+    ],
+    "steps": [
+      {
+        "text": "BLEND & FREEZE CHOCOLATE BASE (24 HR): Blend 1 cup Nurri 2% milk, 1 tbsp unsweetened cocoa powder, 2 tbsp monk fruit sweetener, 1/8 tsp leveled guar gum, and a pinch of salt until smooth. Freeze upright and level for 24 hours.",
+        "image": "/images/sno-balls-cookie-creami/spun-chocolate-base.webp",
+        "imageAlt": "Sno Balls Cookie Creami: spun chocolate Creami base with center well ready for marshmallow creme"
+      },
+      {
+        "text": "SPIN & ADD 1 TBSP MARSHMALLOW CREME: Let the pint sit on the counter for 5 minutes, spin on Ice Cream, make a well, and add 1 tbsp Jet-Puffed Marshmallow Creme.",
+        "image": "/images/sno-balls-cookie-creami/marshmallow-mixin.webp",
+        "imageAlt": "Sno Balls Cookie Creami: spooning Jet-Puffed Marshmallow Creme into the spun chocolate Creami pint"
+      },
+      {
+        "text": "NO-LIQUID RE-SPIN FOR GOOEY TEXTURE: Run a Re-Spin cycle with NO added liquid — the marshmallow creme transforms the chocolate pint into thick, glossy, sticky-gooey soft serve.",
+        "image": "/images/sno-balls-cookie-creami/marshmallow-swirl-pint.webp",
+        "imageAlt": "Sno Balls Cookie Creami: thick glossy chocolate Creami swirled with marshmallow creme after Re-Spin"
+      },
+      {
+        "text": "TINT PINK FRESH & TOP WITH TOASTED COCONUT: Right before serving, stir a tiny drop of pink food coloring into 1 tbsp marshmallow creme (don't pre-chill it or it gets too firm to spread), spoon onto the chocolate scoops, and sprinkle with 1/2 tbsp toasted coconut flakes.",
+        "image": "/images/sno-balls-cookie-creami/hero-polished.webp",
+        "imageAlt": "Sno Balls Cookie Creami: finished chocolate marshmallow Creami topped with pink marshmallow creme and toasted coconut"
+      }
+    ],
+    "troubleshooting": [
+      {
+        "problem": "Pink marshmallow topping sets too firm to spread",
+        "fix": "Mix the pink food coloring into room-temperature Jet-Puffed marshmallow creme right before serving — chilling it in the fridge ahead of time makes it stiff and hard to spread."
+      },
+      {
+        "problem": "Why does MacroFactor say 229 cal while label math says ~218 cal?",
+        "fix": "Tushar's Day 5 MacroFactor entry logged 229 calories, 21g protein, 7g fat, and 19g carbs; summing the current label amounts for 1 cup Nurri 2%, 1 tbsp cocoa, 2 tbsp total Jet-Puffed creme, and 1/2 tbsp toasted coconut totals ~217.5 calories and ~21g protein."
+      }
+    ],
+    "macroHonesty": "Headline macros (229 calories, 21g protein, 7g fat, 19g carbs) match Tushar's Day 5 MacroFactor log for the filmed pint. Label-based estimate for the complete written recipe with all planned topping is ≈218 calories and ≈21g protein (1 cup Nurri 2% Original 140 cal / 20g P + 1 tbsp unsweetened cocoa 10 cal / ~1g P + 2 tbsp total Jet-Puffed Marshmallow Creme 45 cal + 1/2 tbsp Great Value toasted coconut 22.5 cal). Compares to 910 calories and 8g protein for one whole Crumbl Sno Balls® Cookie (official Crumbl nutrition profile).",
+    "allergens": [
+      "dairy",
+      "tree-nuts"
+    ],
+    "dietTags": [
+      "high-protein",
+      "make-ahead",
+      "frozen-dessert",
+      "vegetarian",
+      "gluten-free"
+    ],
+    "relatedIds": [
+      "molten-lava-cookie-creami",
+      "cookies-and-cream-skillet-cookie-creami",
+      "sea-salt-toffee-skillet-cookie-creami"
+    ],
+    "mealPrep": {
+      "storage": "Freeze the unspun cocoa base upright and level for up to 1 week. Mix the pink marshmallow topping fresh right before serving.",
+      "lasts": "Unspun pint keeps 1 week; serve immediately after Re-Spin and topping.",
+      "reheat": "Do not heat the pint."
+    }
+  },
+  {
+    "id": "cookies-and-cream-skillet-cookie-creami",
+    "imagePosition": "center 54%",
+    "title": "Cookies & Cream Skillet Cookie Creami",
+    "tagline": "Crumbl Creami Cut of the Cookies & Cream Skillet Cookie: Dutch-process cocoa Nurri base re-spun with Jet-Puffed marshmallow creme and 3 HighKey sandwich cookies, finished with cookie crumbs and chocolate syrup — 262 calories and 22g protein as logged vs. 730 calories and 6g protein for Crumbl.",
+    "heroImage": "/images/cookies-and-cream-skillet-cookie-creami/hero-polished.webp",
+    "prepImage": "/images/cookies-and-cream-skillet-cookie-creami/cookies-marshmallow-mixin.webp",
+    "prepImageCaption": "1 tbsp Jet-Puffed Marshmallow Creme and crushed HighKey sandwich cookies tucked into the spun Dutch-cocoa Nurri Creami base before Re-Spin.",
+    "video": "/videos/cookies-and-cream-skillet-cookie-creami/Cookies-Cream-Skillet-Cookie-Creami-Preview-v2.mp4",
+    "videoPoster": "/images/cookies-and-cream-skillet-cookie-creami/hero-polished.webp",
+    "flavorProfile": "Deep Dutch-process cocoa soft serve, creamy marshmallow-cookie swirl, crisp dark HighKey cookie crumbs, glossy chocolate syrup finish",
+    "useThisWhen": "You want the gooey cookies-and-cream skillet cookie hit (730 cal / 6g P at Crumbl) in a whole Ninja CREAMi pint for 262 calories and 22g protein — using HighKey sandwich cookies that taste indistinguishable from Oreos once spun into ice cream.",
+    "flavorTarget": "Velvety Dutch-cocoa protein ice cream enriched with a no-liquid marshmallow creme + HighKey sandwich cookie Re-Spin, topped with reserved cookie crumbs and a glossy ribbon of chocolate syrup.",
+    "splitNote": {
+      "adult": "Whole finished pint as logged on Day 12 in MacroFactor: 262 calories and 22g protein (saves ~468 calories and adds +16g protein vs. one Crumbl Cookies & Cream Skillet Cookie at 730 cal / 6g P).",
+      "kid": "Scoop a small bowl with extra reserved HighKey cookie crumbs and a quick drizzle of chocolate syrup."
+    },
+    "socialHashtags": [
+      "#CrumblCreamiCut",
+      "#NinjaCreami",
+      "#ProteinIceCream",
+      "#CookiesAndCream",
+      "#TheSplitPlate"
+    ],
+    "socialImages": [
+      "/images/cookies-and-cream-skillet-cookie-creami/dutch-cocoa-base.webp",
+      "/images/cookies-and-cream-skillet-cookie-creami/cookies-marshmallow-mixin.webp",
+      "/images/cookies-and-cream-skillet-cookie-creami/creamy-respin-scoop.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "CrumblCreamiCut • Day 12",
+      "heroAccent": "amber",
+      "heroTitle": "Cookies & Cream Skillet Creami",
+      "heroPhotoPosition": "center 54%",
+      "heroStats": [
+        {
+          "value": "262",
+          "label": "cal • whole pint"
+        },
+        {
+          "value": "22g",
+          "label": "protein • as logged"
+        },
+        {
+          "value": "vs 730",
+          "label": "cal Crumbl cookie"
+        }
+      ],
+      "hook": "Chocolate syrup over Dutch-cocoa Nurri Creami spun with HighKey sandwich cookies and marshmallow creme — 262 calories and 22g protein vs. 730 cal for Crumbl's Cookies & Cream Skillet Cookie.",
+      "captionTitle": "Cookies & Cream Skillet Cookie Creami • 262 cal / 22g protein",
+      "captionBody": "My Cookies & Cream Skillet Creami came to 262 calories and 22g protein for the pint, as logged.\n\nI finished it with cookie crumbs and chocolate syrup. Crumbl's full-size Cookies & Cream Skillet Cookie is 730 calories and 6g protein.\n\nMakes 1 pint.\n\nBASE\n• 1 cup Nurri 2% protein milk\n• 1 tbsp Dutch-process cocoa\n• 2 tbsp zero-calorie monk fruit sweetener\n• 1/8 tsp guar gum + pinch of salt\n\nMIX-INS & TOPPING\n• 3 HighKey sandwich cookies total (save some crumbs for the top)\n• 1 tbsp Jet-Puffed Marshmallow Creme\n• 1/2 label serving Great Value chocolate syrup\n\nBlend the base and freeze level 24 hours. Rest 5 minutes, spin on Ice Cream, make a well, add marshmallow creme + most of the cookies, and Re-Spin with NO liquid. Scoop, add remaining cookie crumbs, and finish with chocolate syrup.\n\n#CrumblCreamiCut #NinjaCreami #ProteinIceCream",
+      "heroPhoto": "/images/cookies-and-cream-skillet-cookie-creami/hero-polished.webp",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Dutch-Cocoa Nurri Base (1 Pint)",
+          "items": [
+            {
+              "quantity": "1 cup (8 fl oz)",
+              "text": "Nurri 2% ultra-filtered protein milk (140 cal / 20g P)"
+            },
+            {
+              "quantity": "1 tbsp",
+              "text": "Dutch-process cocoa powder"
+            },
+            {
+              "quantity": "2 tbsp",
+              "text": "Zero-calorie monk fruit sweetener"
+            },
+            {
+              "quantity": "1/8 tsp + pinch",
+              "text": "Guar gum + pinch of salt"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Skillet Mix-Ins & Chocolate Syrup Finish",
+          "items": [
+            {
+              "quantity": "3 cookies total",
+              "text": "HighKey sandwich cookies (most mixed in, crumbs saved for top)"
+            },
+            {
+              "quantity": "1 tbsp",
+              "text": "Jet-Puffed Marshmallow Creme (no-liquid Re-Spin)"
+            },
+            {
+              "quantity": "1/2 serving",
+              "text": "Great Value chocolate syrup drizzle"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/cookies-and-cream-skillet-cookie-creami/dutch-cocoa-base.webp",
+        "/images/cookies-and-cream-skillet-cookie-creami/cookies-marshmallow-mixin.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Blend, Freeze 24h & First Spin",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Blend Dutch-cocoa base & freeze 24 hours",
+              "body": "Blend Nurri 2% milk, 1 tbsp Dutch-process cocoa, 2 tbsp monk fruit, 1/8 tsp guar gum, and salt smooth. Freeze level 24 hours."
+            },
+            {
+              "number": 2,
+              "heading": "Rest 5 min & spin on Ice Cream",
+              "body": "Let the pint sit on the counter 5 minutes, process on Ice Cream, and dig a center well."
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Marshmallow + Cookie Re-Spin & Syrup Finish",
+          "items": [
+            {
+              "number": 3,
+              "heading": "Add marshmallow creme + HighKey cookies & Re-Spin",
+              "body": "Pack 1 tbsp Jet-Puffed marshmallow creme and most of the 3 HighKey sandwich cookies into the well, then Re-Spin with NO extra liquid."
+            },
+            {
+              "number": 4,
+              "heading": "Top with reserved crumbs & chocolate syrup",
+              "body": "Scatter the remaining crushed HighKey cookie crumbs over top and finish with 1/2 serving Great Value chocolate syrup."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/cookies-and-cream-skillet-cookie-creami/creamy-respin-scoop.webp",
+        "/images/cookies-and-cream-skillet-cookie-creami/hero-polished.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/cookies-and-cream-skillet-cookie-creami/hero-polished.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Whole Pint (Day 12 Logged): 262 cal · 22g P",
+          "items": [
+            {
+              "text": "Saves ~468 calories and adds +16g protein vs. one Crumbl Cookies & Cream Skillet Cookie (730 cal / 6g P)."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "HighKey sandwich cookies in a chocolate Creami — can you tell the difference from regular Oreos?"
+    },
+    "calories": 262,
+    "caloriesPerServing": 262,
+    "protein": 22,
+    "proteinPerServing": 22,
+    "fat": 9,
+    "fatPerServing": 9,
+    "carbs": 24,
+    "carbsPerServing": 24,
+    "sugar": 13,
+    "sugarPerServing": 13,
+    "servings": 1,
+    "servingSize": "1 whole finished Creami pint (Day 12 MacroFactor log)",
+    "time": "24 hr freeze + 5 min rest & spin",
+    "bestFor": [
+      "Crumbl Cookies & Cream Skillet cut",
+      "HighKey sandwich cookie hack",
+      "High-protein dessert",
+      "Whole-pint macro treat"
+    ],
+    "ingredients": [
+      "--- DUTCH-COCOA BASE (1 PINT) ---",
+      "1 cup (8 fl oz) Nurri 2% ultra-filtered protein milk (140 cal, 20g protein)",
+      "1 tbsp Dutch-process cocoa powder",
+      "2 tbsp zero-calorie monk fruit sweetener",
+      "1/8 tsp guar gum + pinch of salt",
+      "--- MIX-INS & TOPPING ---",
+      "3 HighKey chocolate sandwich cookies total (most for mix-in, crumbs reserved for top)",
+      "1 tbsp Jet-Puffed Marshmallow Creme",
+      "1/2 label serving Great Value chocolate syrup"
+    ],
+    "steps": [
+      {
+        "text": "BLEND & FREEZE DUTCH-COCOA BASE (24 HR): Blend 1 cup Nurri 2% protein milk, 1 tbsp Dutch-process cocoa, 2 tbsp monk fruit sweetener, 1/8 tsp guar gum, and a pinch of salt until smooth. Freeze upright and level for 24 hours.",
+        "image": "/images/cookies-and-cream-skillet-cookie-creami/dutch-cocoa-base.webp",
+        "imageAlt": "Cookies and Cream Skillet Cookie Creami: frozen Dutch-cocoa Nurri milk base in pint"
+      },
+      {
+        "text": "SPIN, ADD MARSHMALLOW CREME & HIGHKEY COOKIES: Rest the pint on the counter 5 minutes, spin on Ice Cream, make a center well, and add 1 tbsp Jet-Puffed Marshmallow Creme plus most of the 3 HighKey sandwich cookies (saving some crumbs for topping).",
+        "image": "/images/cookies-and-cream-skillet-cookie-creami/cookies-marshmallow-mixin.webp",
+        "imageAlt": "Cookies and Cream Skillet Cookie Creami: marshmallow creme and HighKey cookies added to the spun chocolate base"
+      },
+      {
+        "text": "NO-LIQUID RE-SPIN UNTIL CREAMY: Run a Re-Spin without adding extra liquid so the marshmallow creme and HighKey cookies fold into thick, scoopable cookies-and-cream soft serve.",
+        "image": "/images/cookies-and-cream-skillet-cookie-creami/creamy-respin-scoop.webp",
+        "imageAlt": "Cookies and Cream Skillet Cookie Creami: scooping thick creamy cookies and cream soft serve from the pint"
+      },
+      {
+        "text": "TOP WITH COOKIE CRUMBS & CHOCOLATE SYRUP: Scatter the reserved HighKey cookie crumbs over the top and finish with 1/2 serving of Great Value chocolate syrup.",
+        "image": "/images/cookies-and-cream-skillet-cookie-creami/hero-polished.webp",
+        "imageAlt": "Cookies and Cream Skillet Cookie Creami: finished pint topped with crushed cookie crumbs and glossy chocolate syrup"
+      }
+    ],
+    "troubleshooting": [
+      {
+        "problem": "HighKey cookies taste dry on their own",
+        "fix": "Once spun into a marshmallow-creme chocolate Creami, the cookies soften slightly and Tushar says he can't tell them from regular Oreos."
+      },
+      {
+        "problem": "Pint looks crumbly after the first Ice Cream spin",
+        "fix": "Don't add extra milk — adding 1 tbsp Jet-Puffed Marshmallow Creme and running a no-liquid Re-Spin turns it thick and glossy."
+      }
+    ],
+    "macroHonesty": "Headline macros (262 calories, 22g protein) are Tushar's exact Day 12 MacroFactor total for the finished pint (Nurri 2% milk + 1 tbsp Dutch-process cocoa + 3 HighKey sandwich cookies total across mix-in and topping + 1 tbsp Jet-Puffed Marshmallow Creme + 1/2 label serving Great Value chocolate syrup; rounded individual items sum to 263 and MacroFactor groups them at 262). Compares to 730 calories and 6g protein for one full-size Crumbl Cookies & Cream Skillet Cookie (official Crumbl profile).",
+    "allergens": [
+      "dairy",
+      "tree-nuts",
+      "eggs"
+    ],
+    "dietTags": [
+      "high-protein",
+      "make-ahead",
+      "frozen-dessert",
+      "vegetarian"
+    ],
+    "relatedIds": [
+      "sno-balls-cookie-creami",
+      "molten-lava-cookie-creami",
+      "brookies-and-cream-protein-creami"
+    ],
+    "mealPrep": {
+      "storage": "Freeze the unspun Dutch-cocoa base upright and level for up to 1 week. Add marshmallow creme, HighKey cookies, and chocolate syrup right when spinning to serve.",
+      "lasts": "Unspun pint keeps 1 week; enjoy immediately after Re-Spin and topping.",
+      "reheat": "Do not heat the pint."
+    }
+  },
 ];
 
 // Creamis have their own browsing section while other sweets remain Desserts.
