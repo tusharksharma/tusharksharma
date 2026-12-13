@@ -732,3 +732,16 @@ As part of his Crumbl Creami Cut series remaking Crumbl cookies, his Day 12 Cook
 ### BIO-129: ShortSync default music preference
 
 For ShortSync publishing, Tushar wants the platform to pick music by default wherever an automatic music option is available.
+
+
+## Confirmed meal-plan and production preferences — December 13, 2026
+
+Source: Confirmed `Updates to About Me.md` handoff from `Backup-Dinner-Is-Part-of-the-Plan-Package` (December 13, 2026). Checked against existing biography entries for overlap before merging; extends BIO-040 and BIO-124 without replacing earlier dated accounts.
+
+### BIO-130: Planned takeout backup is part of the meal plan
+
+Tushar treats a planned takeout dinner as part of his family's meal plan rather than a failure when meal prep uses up his cooking energy or time runs short. In-N-Out is one of their known backups (extending BIO-040 and BIO-124), framed matter-of-factly at the table as "Tonight's an In-N-Out night."
+
+### BIO-131: Own ElevenLabs voice as default voiceover
+
+Tushar wants his own ElevenLabs voice as the default for voiceovers. Use another voice only when he requests it for a specific edit.
