@@ -153,6 +153,30 @@ export const xThoughtCarousels = [
         "Seven cut-week moves: plan your favorites in, watch the weekly trend instead of one morning, and split the sauce instead of the meal. Save this for the next 5:30 scramble. Full recipes: link in bio.\n\n#FamilyDinner #MacroTracking #HighProtein",
     },
   },
+  {
+    slug: "seven-plans-with-an-exit",
+    title: "Seven plans with an exit",
+    subtitle: "A cheaper Creami base, one batch two sauces, a planned treat and a steak night with one pan—what got food made Dec 4–13.",
+    // Friday publish date for this carousel (not the first daily thought date).
+    initialMainPostDate: "2026-12-18",
+    weekLabel: "Dec 4 – Dec 13, 2026",
+    // First card is the thumbnail (no separate cover); cards 1–7 are the seven daily thoughts.
+    cards: [
+      { src: "/images/x-thoughts-2026-12-18/x-01.jpg", date: "Dec 4, 2026", label: "1 / 7" },
+      { src: "/images/x-thoughts-2026-12-18/x-02.jpg", date: "Dec 6, 2026", label: "2 / 7" },
+      { src: "/images/x-thoughts-2026-12-18/x-03.jpg", date: "Dec 7, 2026", label: "3 / 7" },
+      { src: "/images/x-thoughts-2026-12-18/x-04.jpg", date: "Dec 8, 2026", label: "4 / 7" },
+      { src: "/images/x-thoughts-2026-12-18/x-05.jpg", date: "Dec 9, 2026", label: "5 / 7" },
+      { src: "/images/x-thoughts-2026-12-18/x-06.jpg", date: "Dec 12, 2026", label: "6 / 7" },
+      { src: "/images/x-thoughts-2026-12-18/x-07.jpg", date: "Dec 13, 2026", label: "7 / 7" },
+    ],
+    caption: {
+      default:
+        "Seven small plan-ahead moves from this week: a homemade Creami base for under $4, one chili chicken batch that splits before the sauce, and a plan with an exit so one off-script night doesn't derail the rest. Save this for the next 5:30 scramble. Full recipes: link in bio.\n\n#FamilyDinner #MacroTracking #MealPrep",
+      tiktok:
+        "Seven small plan-ahead moves from this week: a homemade Creami base for under $4, one chili chicken batch that splits before the sauce, and a plan with an exit so one off-script night doesn't derail the rest. Save this for the next 5:30 scramble. Full recipes: link in bio.\n\n#FamilyDinner #MacroTracking #MealPrep",
+    },
+  },
 ];
 
 export function findXThoughtCarousel(slug) {

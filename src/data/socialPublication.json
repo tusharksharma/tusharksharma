@@ -1303,5 +1303,10 @@
     "initialMainPostDate": null,
     "initialMainCreatedAt": "2026-12-11",
     "firstAddedAt": "2026-12-11"
+  },
+  "seven-plans-with-an-exit": {
+    "initialMainPostDate": "2026-12-18",
+    "initialMainCreatedAt": "2026-12-18",
+    "firstAddedAt": "2026-12-18"
   }
 }
