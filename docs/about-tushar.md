@@ -745,3 +745,24 @@ Tushar treats a planned takeout dinner as part of his family's meal plan rather 
 ### BIO-131: Own ElevenLabs voice as default voiceover
 
 Tushar wants his own ElevenLabs voice as the default for voiceovers. Use another voice only when he requests it for a specific edit.
+
+
+## Confirmed prep, tracking, and tasting updates — December 13–14, 2026
+
+Source: Confirmed `Updates to About Me.md` handoffs from `Fitness-Instagram-Meal-Prep-Package` (December 14, 2026), `30-Day-Cut-Day-15-Package` (December 14, 2026), and `MacroFactor-Recipe-Photo-Import-Package` (December 14, 2026), plus owner-confirmed `STORY_SOURCE_NOTES.md` from `Three-Backup-Dinners-Longform` (December 13, 2026). Checked against existing biography entries for overlap before merging; extends BIO-030, BIO-040, BIO-125, and BIO-130–131 without replacing earlier dated accounts.
+
+### BIO-132: Sunday prep cadence and 3-container mix-and-match plan
+
+Tushar's established Sunday prep cadence is every few Sundays. A batch covers three to four dinners for his whole family, with chicken, rice, and ranch ready to mix and match. When Sunday meal prep leaves the family without a cooked meal for Sunday evening itself (or kids' soccer, gymnastics, or martial arts push dinner late), he turns to emergency backup staples — choosing repeat convenience products partly by protein relative to calories, with seekh kebabs as a reliable Indian-grocery staple while other prepared supermarket products rotate.
+
+### BIO-133: Verbatim shot-by-shot script adherence for scripted skits
+
+When Tushar supplies a shot-by-shot script for a hands-only skit (such as *How Fitness Instagram Expects Me to Meal Prep*), he wants the script followed verbatim in his saved Tushar voiceover, with any footage gaps checked against supplied clips before adapting the visuals.
+
+### BIO-134: MacroFactor Import with AI for batch recipes
+
+Tushar likes MacroFactor's **Import with AI** feature (under Create Recipe) for logging recipe calories without typing everything by hand. He demonstrated it by photographing his batch turkey bacon and Velveeta egg muffin recipe (drafting at 100 calories and 10.7 g protein per muffin) and reviewing the imported draft amounts and servings before logging.
+
+### BIO-135: Day 15 tasting verdicts — Barebells Peanut Butter and Garcia Foods tacos
+
+On Day 15 of his 30-day cut (December 13, 2026), Tushar scored Barebells Peanut Butter 9.1/10 (placing it sixth on his Advent leaderboard as of Day 15), noting that he liked its straightforward peanut butter flavor. He also liked the macros on the Garcia Foods Cilantro Lime Chicken Street Taco Kit, though he found the taste just okay and is unsure he would buy it again.
