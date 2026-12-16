@@ -766,3 +766,21 @@ Tushar likes MacroFactor's **Import with AI** feature (under Create Recipe) for 
 ### BIO-135: Day 15 tasting verdicts — Barebells Peanut Butter and Garcia Foods tacos
 
 On Day 15 of his 30-day cut (December 13, 2026), Tushar scored Barebells Peanut Butter 9.1/10 (placing it sixth on his Advent leaderboard as of Day 15), noting that he liked its straightforward peanut butter flavor. He also liked the macros on the Garcia Foods Cilantro Lime Chicken Street Taco Kit, though he found the taste just okay and is unsure he would buy it again.
+
+
+## Confirmed household drink habits, tasting verdicts, and family recipes — December 14–15, 2026
+
+Source: Confirmed `Updates to About Me.md` handoffs from `30-Day-Cut-Day-16-Package` (December 14, 2026 Pacific), `Packaged-vs-Homemade-Hot-Cocoa-Package` (December 15, 2026 Pacific), and `Red-Chicken-Enchiladas-Package` (December 15, 2026 Pacific). Checked against existing biography entries for overlap before merging; extends BIO-094, BIO-120, and BIO-135 without replacing earlier dated accounts.
+
+### BIO-136: Kids' ultra-filtered milk, monk fruit familiarity, and blind hot cocoa taste test
+
+Tushar's household uses ultra-filtered milk for the kids. His girls are familiar with monk fruit as a sweetener and rarely drink hot chocolate. In a December 15 blind hot cocoa taste test where both mugs used Nurri 2%, his daughter liked both without knowing it was a test and picked the homemade Dutch-cocoa and monk fruit version when asked to choose. Tushar liked both as well, describing the store-bought Abuelita packet as familiar and the homemade Dutch cocoa version as richer and more chocolatey.
+
+### BIO-137: Day 16 tasting verdict — Barebells Banana Caramel and Mint Chip Creami
+
+On Day 16 of his 30-day cut (December 14, 2026), Tushar rated the Barebells Banana Caramel Soft Protein Bar 7.8/10, noting that he tasted the banana flavor through the chocolate (tracked separately from the Banana Bread bar he scored 6.8/10). His Day 16 dessert was Mint Chip Creami, with the recipe planned to be shared separately.
+
+### BIO-138: Red chicken enchiladas batch dinner formula
+
+Tushar's red chicken enchilada recipe uses a blended cottage cheese and milk filling, shredded chicken, and homemade mild red sauce. The printed batch makes 16 enchiladas for eight adult servings (two family dinners) and pairs them with fire-roasted corn stirred with nonfat plain skyr, cotija, lime, and chili.
+

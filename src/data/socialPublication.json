@@ -1308,5 +1308,15 @@
     "initialMainPostDate": "2026-12-18",
     "initialMainCreatedAt": "2026-12-18",
     "firstAddedAt": "2026-12-18"
+  },
+  "red-chicken-enchiladas": {
+    "initialMainPostDate": null,
+    "initialMainCreatedAt": "2026-12-15",
+    "firstAddedAt": "2026-12-15"
+  },
+  "homemade-protein-hot-cocoa": {
+    "initialMainPostDate": null,
+    "initialMainCreatedAt": "2026-12-15",
+    "firstAddedAt": "2026-12-15"
   }
 }

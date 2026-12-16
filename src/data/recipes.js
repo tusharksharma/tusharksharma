@@ -29221,6 +29221,337 @@ const recipes = [
       "Preview package: Churn Four Herb Butter Flank Steak (@churnfoods). Video: Churn-Four-Herb-Butter-Flank-Steak-Preview.mp4.",
       "Adult split: 6 oz flank steak + 4 oz steak-pan green beans + Churn Four Herb Butter; Kid split: 2 oz green beans + chicken patties + brioche."
     ]
+  },
+  {
+    "id": 92,
+    "status": "live",
+    "slug": "red-chicken-enchiladas",
+    "proteinAnchor": "chicken",
+    "mealType": "dinner",
+    "flavorDirection": "mild-red-enchilada-comfort",
+    "splitFriendly": "full",
+    "title": "Red Chicken Enchiladas with Creamy Protein Corn",
+    "category": "Family Dinner",
+    "pillar": "Protein Meals",
+    "tags": [
+      "chicken-enchiladas",
+      "cottage-cheese",
+      "batch-dinner",
+      "two-nights",
+      "creamy-corn",
+      "high-protein",
+      "family-dinner",
+      "split-plate"
+    ],
+    "time": "55 min",
+    "servings": 8,
+    "protein": 43,
+    "calories": 530,
+    "image": "/images/red-chicken-enchiladas/hero-polished.webp",
+    "imagePosition": "center 48%",
+    "prepImage": "/images/red-chicken-enchiladas/step-3-roll-and-sauce.webp",
+    "prepImageCaption": "Sixteen rolled yellow corn tortillas lined seam-side down in a 9x13 dish and ribboned with homemade mild red enchilada sauce before adding cheese and baking.",
+    "video": "/videos/red-chicken-enchiladas/Red-Chicken-Enchiladas-4K-HDR.mp4",
+    "videoPoster": "/images/red-chicken-enchiladas/hero-polished.webp",
+    "role": "One bake, two nights of family dinner (16 enchiladas / 8 adult servings): shredded chicken breast folded with blended cottage cheese, milk, cheese, and homemade mild red sauce, baked bubbling at 375°F and paired with fire-roasted corn stirred with plain 0% skyr, cotija, lime, and chili",
+    "makeThisWhen": "You want one 9x13 bake that covers two full family dinner nights (16 enchiladas + 8 creamy fire-roasted corn sides) at ~530 calories and 43g protein per adult plate without cooking separate mild kid meals.",
+    "hook": "One bake, two nights of red chicken enchiladas with creamy protein corn — 16 rolled enchiladas stuffed with blended cottage cheese and shredded chicken, drenched in homemade mild red sauce, for ~530 calories and 43g protein per adult plate.",
+    "description": "This make-once, eat-twice split-plate enchilada bake packs 43g protein into a full two-enchilada plate plus creamy fire-roasted corn by blending Mulu 2% cottage cheese and Fairlife fat-free milk straight into shredded chicken breast, half the Velveeta Mexican Style Shreds, cumin, and homemade mild red sauce. Because the sauce uses an American-style mild chili powder blend instead of hot cayenne, the whole 9x13 tray works for adults and kids alike — adults plate 2 enchiladas plus 1/8 of the chili-lime skyr corn (~530 cal / 43g P), while kids get 1 enchilada plus a mild scoop of corn (skip the extra chili dusting if preferred).",
+    "ingredients": [
+      "--- ENCHILADAS (MAKES 16 / 8 ADULT SERVINGS) ---",
+      "1.5 lb (680 g) raw boneless skinless chicken breast, cooked and shredded",
+      "16 soft yellow corn tortillas (5.5–6 inch, e.g., Mission Super Soft)",
+      "339 g Mulu 2% cottage cheese (3 x 113 g servings)",
+      "1/4 cup Fairlife fat-free milk",
+      "226 g Velveeta Mexican Style Shreds, divided (113 g in filling, 113 g on top)",
+      "1 tsp ground cumin",
+      "--- HOMEMADE MILD RED SAUCE ---",
+      "1 tbsp avocado oil",
+      "30 g all-purpose flour",
+      "2 tbsp mild American-style chili powder blend (not cayenne or pure hot chili powder)",
+      "2 tsp ground cumin, 1 tsp garlic powder, 1 tsp dried oregano",
+      "60 g tomato paste",
+      "4 cups chicken broth or bone broth",
+      "1 tbsp cornstarch + 1 tbsp cold water (slurry)",
+      "1–2 tsp apple cider vinegar and kosher salt to taste",
+      "--- CREAMY PROTEIN CORN (8 SIDES) ---",
+      "24 oz (680 g / two 12 oz bags) Birds Eye Fire Roasted Corn",
+      "300 g Siggi's plain 0% yogurt / skyr (2 x 150 g cups)",
+      "24 g cotija cheese (Chili Lime Grated Cotija)",
+      "Fresh lime juice and chili powder to taste"
+    ],
+    "executionRules": [
+      "Build the mild red sauce first: cook 30 g flour in 1 tbsp avocado oil over medium-low for 1 min, stir in spices 20 sec, add tomato paste, whisk in 4 cups broth, simmer 10–15 min, then whisk in the 1 tbsp cornstarch + 1 tbsp cold water slurry for 1–2 min so it coats a spoon while still pouring cleanly. Finish with apple cider vinegar and salt.",
+      "Blend 339 g Mulu 2% cottage cheese with 1/4 cup Fairlife fat-free milk until completely smooth before folding into the shredded chicken, 113 g Velveeta shreds, 1 tsp cumin, and 1/2 cup thickened red sauce.",
+      "Microwave yellow corn tortillas in batches under a damp paper towel for 30–45 seconds until warm and flexible — fill and roll immediately so they never crack.",
+      "Spread 1/2 cup red sauce across the bottom of a 9x13-inch baking dish, lay all 16 rolls seam-side down (2 end-to-end across the 13-inch side in 8 rows; use a second dish if crowded), cover exposed edges with all remaining sauce and the remaining 113 g Velveeta shreds, then bake covered with foil at 375°F for 30–40 min and uncovered for ~5 min until the center reaches 165°F. Rest 5 min.",
+      "Heat the fire-roasted corn per package directions letting excess liquid evaporate, cool slightly so the dairy stays velvety, then stir in 300 g Siggi's 0% yogurt, 24 g cotija, lime juice, and chili powder. Keep corn and dairy separate until serving if reheating for night two."
+    ],
+    "troubleshooting": [
+      {
+        "problem": "Corn tortillas crack or split when rolling",
+        "fix": "Warm them in small batches wrapped in a damp paper towel in the microwave for 30–45 seconds right before rolling — cold corn tortillas always tear."
+      },
+      {
+        "problem": "Red sauce is too thin or pools at the bottom",
+        "fix": "Don't skip the 1 tbsp cornstarch + 1 tbsp cold water slurry whisked into the simmering sauce for 1–2 min and rested 2–3 min; it thickens the sauce so it coats a spoon and clings to every roll."
+      },
+      {
+        "problem": "Creamy corn curdles or gets watery when reheated",
+        "fix": "Let the hot fire-roasted corn evaporate excess moisture and cool slightly before folding in the 0% skyr. For night-two leftovers, reheat plain corn first and stir in fresh skyr, cotija, and lime at serving time."
+      }
+    ],
+    "splitCook": {
+      "adult": {
+        "label": "Adult Plate — 2 Red Chicken Enchiladas + 1/8 Creamy Fire-Roasted Corn (~530 cal / 43g P)",
+        "extraIngredients": [
+          "Extra fresh lime squeeze + dusting of chili powder over the creamy cotija corn (optional)"
+        ],
+        "steps": [
+          {
+            "text": "PLATE 2 ENCHILADAS + CREAMY CORN: After resting the baked 9x13 tray 5 minutes, serve 2 cheesy red chicken enchiladas (~357 cal / 35g P) alongside 1/8 of the fire-roasted skyr-cotija corn (~175 cal / 8g P) with an extra squeeze of lime.",
+            "images": [
+              "/images/red-chicken-enchiladas/hero-polished.webp"
+            ]
+          }
+        ]
+      },
+      "kid": {
+        "label": "Kid Plate — 1 Mild Red Chicken Enchilada + Creamy Corn",
+        "extraIngredients": [
+          "Optional: scoop a plain or yogurt-only corn portion before dusting extra chili powder on top"
+        ],
+        "steps": [
+          {
+            "text": "SERVE MILD KID PORTION FROM THE SAME TRAY: Because the homemade red sauce uses a mild American-style chili powder blend (no cayenne), kids eat straight from the same 9x13 pan — plate 1 enchilada with a side of creamy fire-roasted corn (before any extra adult chili garnish).",
+            "images": [
+              "/images/red-chicken-enchiladas/hero-polished.webp"
+            ]
+          }
+        ]
+      },
+      "sharedIngredients": [
+        "1.5 lb (680 g raw) shredded chicken breast + 339 g Mulu 2% cottage cheese + 1/4 cup Fairlife fat-free milk + 226 g Velveeta Mexican Style Shreds",
+        "16 soft yellow corn tortillas + homemade mild red enchilada sauce (avocado oil, flour, mild chili powder blend, cumin, garlic powder, oregano, tomato paste, 4 cups broth, cornstarch slurry, apple cider vinegar)",
+        "24 oz Birds Eye fire-roasted corn + 300 g Siggi's 0% plain yogurt + 24 g cotija + lime & chili"
+      ],
+      "sharedSteps": [
+        {
+          "text": "SIMMER & THICKEN THE HOMEMADE MILD RED SAUCE: Heat 1 tbsp avocado oil over medium-low, cook 30 g flour 1 min, stir in 2 tbsp mild chili powder blend, 2 tsp cumin, 1 tsp garlic powder, and 1 tsp oregano for 20 sec, add 60 g tomato paste, whisk in 4 cups broth, and simmer 10–15 min. Whisk in 1 tbsp cornstarch + 1 tbsp cold water for 1–2 min, rest 2–3 min, and finish with 1–2 tsp apple cider vinegar and salt.",
+          "images": [
+            "/images/red-chicken-enchiladas/step-1-red-sauce.webp"
+          ]
+        },
+        {
+          "text": "BLEND COTTAGE CHEESE & MIX CREAMY CHICKEN FILLING: Blend 339 g Mulu 2% cottage cheese and 1/4 cup Fairlife fat-free milk completely smooth. Fold into the cooked shredded chicken with 113 g Velveeta Mexican Style Shreds, 1 tsp cumin, and 1/2 cup thickened red sauce.",
+          "images": [
+            "/images/red-chicken-enchiladas/step-2-creamy-filling.webp"
+          ]
+        },
+        {
+          "text": "WARM TORTILLAS, ROLL & SAUCE SEAM-SIDE DOWN: Heat oven to 375°F. Microwave 16 yellow corn tortillas under a damp paper towel in batches for 30–45 sec. Spread 1/2 cup red sauce in a 9x13-inch dish, divide filling across all 16 tortillas, roll, arrange seam-side down, and coat exposed edges with all remaining red sauce.",
+          "images": [
+            "/images/red-chicken-enchiladas/step-3-roll-and-sauce.webp"
+          ]
+        },
+        {
+          "text": "TOP WITH CHEESE & BAKE BUBBLING: Scatter the remaining 113 g Velveeta Mexican Style Shreds over the sauced rolls, cover tightly with foil, and bake 30–40 min at 375°F. Uncover for ~5 min until golden and bubbling (center at 165°F), then rest 5 min.",
+          "images": [
+            "/images/red-chicken-enchiladas/step-4-baked-tray.webp"
+          ]
+        },
+        {
+          "text": "FOLD THE CREAMY PROTEIN CORN SIDE: Heat 24 oz Birds Eye fire-roasted corn per package directions so excess liquid evaporates. Cool slightly, then fold in 300 g Siggi's 0% plain yogurt, 24 g cotija, fresh lime juice, and chili powder to taste.",
+          "images": [
+            "/images/red-chicken-enchiladas/step-5-creamy-corn.webp"
+          ]
+        }
+      ]
+    },
+    "socialImages": [
+      "/images/red-chicken-enchiladas/step-1-red-sauce.webp",
+      "/images/red-chicken-enchiladas/step-2-creamy-filling.webp",
+      "/images/red-chicken-enchiladas/step-3-roll-and-sauce.webp",
+      "/images/red-chicken-enchiladas/step-4-baked-tray.webp",
+      "/images/red-chicken-enchiladas/step-5-creamy-corn.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "One Bake • Two Dinner Nights",
+      "heroAccent": "amber",
+      "heroTitle": "Red Chicken Enchiladas",
+      "heroPhotoPosition": "center 48%",
+      "heroStats": [
+        {
+          "value": "~530 cal",
+          "label": "2 rolls + corn"
+        },
+        {
+          "value": "43g P",
+          "label": "per adult plate"
+        },
+        {
+          "value": "16 rolls",
+          "label": "8 servings / 2 nights"
+        }
+      ],
+      "heroPhoto": "/images/red-chicken-enchiladas/hero-polished.webp",
+      "hook": "One 9x13 bake gives you 16 creamy cottage-cheese chicken enchiladas and 8 sides of fire-roasted skyr-cotija corn — two family dinners from a single cook.",
+      "captionTitle": "Red Chicken Enchiladas + Creamy Protein Corn • ~530 cal / 43g P",
+      "captionBody": "One bake, two nights of red chicken enchiladas with creamy protein corn.\n\nMakes 16 enchiladas and 8 corn sides. Two enchiladas + 1/8 of the corn batch ≈ 530 cal, 43g protein, 51g carbs, 16g fat using chicken broth.\n\nSave this for enchilada night.\n\n#TheSplitPlate #HighProteinDinner #ChickenEnchiladas",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Creamy Chicken Enchiladas (Makes 16)",
+          "items": [
+            {
+              "quantity": "1.5 lb raw",
+              "text": "Chicken breast (680 g), cooked & shredded"
+            },
+            {
+              "quantity": "16",
+              "text": "Soft yellow corn tortillas (5.5–6 in)"
+            },
+            {
+              "quantity": "339 g",
+              "text": "Mulu 2% cottage cheese + 1/4 cup Fairlife fat-free milk"
+            },
+            {
+              "quantity": "226 g",
+              "text": "Velveeta Mexican Style Shreds, divided + 1 tsp cumin"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Homemade Mild Red Sauce & Creamy Corn",
+          "items": [
+            {
+              "quantity": "Red sauce",
+              "text": "1 tbsp avocado oil, 30 g flour, 2 tbsp mild chili powder, 2 tsp cumin, 1 tsp garlic, 1 tsp oregano, 60 g tomato paste, 4 cups broth, 1 tbsp cornstarch slurry, 1–2 tsp ACV"
+            },
+            {
+              "quantity": "24 oz",
+              "text": "Birds Eye Fire Roasted Corn"
+            },
+            {
+              "quantity": "300 g",
+              "text": "Siggi's plain 0% yogurt (skyr)"
+            },
+            {
+              "quantity": "24 g",
+              "text": "Cotija cheese + fresh lime juice & chili powder"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/red-chicken-enchiladas/step-1-red-sauce.webp",
+        "/images/red-chicken-enchiladas/step-2-creamy-filling.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Sauce, Creamy Filling & Roll",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Simmer & thicken mild red sauce",
+              "body": "Cook flour in avocado oil 1 min, bloom spices 20 sec, whisk in tomato paste & broth, simmer 10–15 min, thicken with cornstarch slurry 1–2 min, finish with ACV & salt."
+            },
+            {
+              "number": 2,
+              "heading": "Blend cottage cheese into shredded chicken",
+              "body": "Blend cottage cheese + Fairlife milk smooth, then fold with shredded chicken, 113 g Velveeta shreds, cumin, and 1/2 cup red sauce."
+            },
+            {
+              "number": 3,
+              "heading": "Warm tortillas 30–45 sec & roll seam-side down",
+              "body": "Microwave tortillas under a damp paper towel, fill and roll all 16 seam-side down over 1/2 cup sauce in a 9x13 dish."
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Bake Bubbling & Stir Creamy Corn",
+          "items": [
+            {
+              "number": 4,
+              "heading": "Bake at 375°F covered 30–40 min, uncovered 5 min",
+              "body": "Coat rolls with remaining red sauce and 113 g Velveeta shreds; bake covered until 165°F center, uncover 5 min, rest 5 min."
+            },
+            {
+              "number": 5,
+              "heading": "Fold fire-roasted corn with 0% skyr & cotija",
+              "body": "Heat corn until dry, cool slightly, and fold in 300 g Siggi's 0% yogurt, 24 g cotija, lime juice, and chili powder."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/red-chicken-enchiladas/step-3-roll-and-sauce.webp",
+        "/images/red-chicken-enchiladas/step-4-baked-tray.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/red-chicken-enchiladas/step-5-creamy-corn.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Verified Adult Plate: ~530 cal · 43g Protein · 51g Carbs · 16g Fat",
+          "items": [
+            {
+              "text": "Two enchiladas (~357 cal / 35g P / 33g C / 9g F) + 1/8 creamy fire-roasted corn side (~175 cal / 8g P / 19g C / 7g F) using regular Swanson chicken broth."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "Are you team red enchiladas or green enchiladas on weeknight batch-bake night?"
+    },
+    "meta": {
+      "macros": {
+        "calories": 530,
+        "protein": 43,
+        "carbs": 51,
+        "fat": 16,
+        "estimated": true
+      },
+      "allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "dietTags": [],
+      "proteinTags": [
+        "chicken"
+      ],
+      "splitAxes": [
+        "portion",
+        "garnish"
+      ],
+      "effortTags": [
+        "batch-cook",
+        "oven-bake"
+      ],
+      "macroHonesty": "Calculated independently from unrounded nutrition labels across the full 16-enchilada / 8-serving batch (4,252 cal · 342.9 g protein · 408.0 g carbs · 130.5 g fat) using 680 g raw boneless skinless chicken breast, Mission Super Soft Yellow Corn Tortillas, Mulu 2% cottage cheese, Fairlife fat-free milk, Velveeta Mexican Style Shreds, regular Swanson chicken broth, Birds Eye Fire Roasted Corn, Siggi's 0% plain yogurt, and Bettergoods Chili Lime Grated Cotija. Per adult plate (2 enchiladas + 1/8 corn): ~530 cal, ~43 g protein, ~51 g carbs, ~16 g fat (two enchiladas ≈357 cal / 35 g P; one corn side ≈175 cal / 8 g P). Note: the kitchen printed card showed a provisional ~470 cal estimate assuming 90 cal/85 g corn, whereas the matching 12 oz Birds Eye Fire Roasted Corn label is 140 cal/85 g (+50 cal/plate because the packaged corn already contains oil; no extra oil is added in the pan). Using higher-protein bone broth instead of regular chicken broth increases protein slightly.",
+      "substitutionNotes": [
+        "Swap regular chicken broth for high-protein chicken bone broth in the red sauce to add ~4–5g extra protein per plate.",
+        "For gluten-free enchiladas, replace the 30 g all-purpose flour roux with cornstarch slurry only (the corn tortillas are naturally gluten-free).",
+        "Any 0% plain Greek yogurt works in place of Siggi's 0% plain skyr in the creamy fire-roasted corn."
+      ]
+    },
+    "mealPrep": {
+      "storage": "Refrigerate reserved enchiladas within 2 hours; use within 3–4 days of the chicken's original cook date, or freeze. Assembly does not restart the storage clock. Keep plain corn separate from the skyr/cotija mixture until serving if reheating.",
+      "reheat": "Reheat reserved enchiladas covered with foil at 350°F (or microwave covered) until the center reaches 165°F. Warm corn first, cool slightly, then stir in fresh skyr, cotija, and lime.",
+      "lasts": "3–4 days from original chicken cook date (or freeze up to 2 months)."
+    },
+    "editorialNotes": [
+      "Approved FINAL package: Red Chicken Enchiladas (Dec 15, 2026). Video: Red-Chicken-Enchiladas-4K-HDR.mp4.",
+      "Independent label audit replaces the printed card's provisional 90 cal/85 g corn figure with the verified 140 cal/85 g Birds Eye Fire Roasted Corn label (~530 cal / 43 g P per adult plate)."
+    ]
   }
 ];
 

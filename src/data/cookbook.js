@@ -23555,7 +23555,198 @@ const DESSERT_CATALOG = [
       "lasts": "Unspun pint keeps 1 week; enjoy immediately after Re-Spin and topping.",
       "reheat": "Do not heat the pint."
     }
-  },
+  },,
+  {
+    "id": "homemade-protein-hot-cocoa",
+    "imagePosition": "center 60%",
+    "title": "Homemade Protein Hot Cocoa",
+    "tagline": "Three ingredients, 5 minutes, 15–16g protein and 3g total sugar (0g added) per mug: 6 fl oz Nurri 2% ultra-filtered milk whisked with Dutch-process cocoa powder and monk fruit — saves ~90 calories and 17g sugar vs. a store-bought hot cocoa packet, and Tushar's daughter picked it in a blind taste test.",
+    "heroImage": "/images/homemade-protein-hot-cocoa/hero-polished.webp",
+    "prepImage": "/images/homemade-protein-hot-cocoa/step-2-whisk-cocoa.webp",
+    "prepImageCaption": "Whisking 1½ tbsp Guittard Dutch-process cocoa powder and 1 tbsp monk fruit sweetener directly into warm Nurri 2% ultra-filtered milk until smooth and velvety.",
+    "video": "/videos/homemade-protein-hot-cocoa/Hot-Cocoa-Taste-Test-4K-HDR.mp4",
+    "videoPoster": "/images/homemade-protein-hot-cocoa/hero-polished.webp",
+    "calories": 143,
+    "caloriesPerServing": 143,
+    "protein": 15,
+    "proteinPerServing": 15,
+    "servings": 1,
+    "servingSize": "1 mug (6 fl oz Nurri 2% + 1½ tbsp Dutch cocoa + 1 tbsp monk fruit, before toppings)",
+    "time": "5 min",
+    "flavorProfile": "Deep, rich, velvety Dutch-process dark hot chocolate with zero chalkiness and none of the excess sugar of instant packets",
+    "bestFor": [
+      "Kid-approved blind taste test winner",
+      "15–16g protein per mug",
+      "0g added sugar (17g less sugar than packet)",
+      "5-minute stovetop treat"
+    ],
+    "useThisWhen": "You or the kids want cozy stovetop hot chocolate without the 20g sugar hit of an instant packet — whisking Dutch-process cocoa and monk fruit into Nurri 2% ultra-filtered milk delivers 15g protein from the milk alone and beat store-bought Abuelita in a blind taste test.",
+    "flavorTarget": "Richer and noticeably more chocolatey than a classic instant hot cocoa envelope, with silky body from 2% ultra-filtered milk and clean sweetness from monk fruit.",
+    "coreRatio": "Homemade Mug (6 fl oz Nurri 2% + 1½ tbsp Guittard Dutch cocoa + 1 tbsp monk fruit) = 143 cal · 15–16g protein · 3g total sugar (0g added) vs. Store-Bought Packet Mug (same 6 fl oz Nurri 2% + 1 packet Abuelita mix) = 233 cal · 18g protein · 20g total sugar (11g added). Homemade saves ~90 calories and 17g total sugar before optional toppings.",
+    "splitNote": {
+      "adult": "1 steaming mug (before optional mini marshmallows): 143 calories, 15–16g protein, 3g naturally occurring milk sugar, 0g added sugar.",
+      "kid": "Kid-tested and blind-taste-test approved — Tushar's daughter liked both mugs and picked the homemade Dutch cocoa version when asked to choose. Let warm milk cool to a safe sipping temperature for young kids and add a few mini marshmallows if you like."
+    },
+    "ingredients": [
+      "--- HOMEMADE PROTEIN HOT COCOA (1 MUG) ---",
+      "6 fl oz Nurri 2% ultra-filtered milk (112.5 cal, 15g protein, 3g natural sugar, 0g added sugar)",
+      "1½ tbsp Dutch-process cocoa powder (Guittard Cocoa Rouge: ~30 cal, <1.5g protein, 0g sugar)",
+      "1 tbsp monk fruit sweetener (zero-calorie monk fruit/erythritol blend)",
+      "Optional topping: a few mini marshmallows (excluded from base macro estimate)",
+      "--- PACKET COMPARISON BENCHMARK (1 MUG) ---",
+      "6 fl oz Nurri 2% ultra-filtered milk + 1 packet store-bought instant hot cocoa mix (e.g., Abuelita: 233 cal, 18g protein, 20g total sugar, 11g added sugar)"
+    ],
+    "steps": [
+      {
+        "text": "WARM THE ULTRA-FILTERED MILK: Pour 6 fl oz Nurri 2% ultra-filtered milk into a small saucepan over medium-low heat and warm gently until steaming around the edges (do not boil).",
+        "image": "/images/homemade-protein-hot-cocoa/step-1-warm-milk.webp",
+        "imageAlt": "Small stainless steel saucepan warming 6 fl oz ultra-filtered milk beside pinch bowls of Dutch-process cocoa powder and monk fruit sweetener"
+      },
+      {
+        "text": "WHISK IN DUTCH COCOA & MONK FRUIT: Add 1½ tbsp Dutch-process cocoa powder and 1 tbsp monk fruit sweetener directly into the warm milk and whisk continuously until completely dissolved, glossy, and smooth with no dry pockets.",
+        "image": "/images/homemade-protein-hot-cocoa/step-2-whisk-cocoa.webp",
+        "imageAlt": "Rich dark Dutch-process hot cocoa being whisked smooth in a small stainless steel saucepan on the stovetop"
+      },
+      {
+        "text": "POUR INTO A MUG & TOP IF YOU LIKE: Pour the steaming velvety hot cocoa into a mug, top with a few optional mini marshmallows, and let cool slightly before serving to kids.",
+        "image": "/images/homemade-protein-hot-cocoa/step-3-pour-mug.webp",
+        "imageAlt": "Finished ribbed clear glass mug of steaming homemade Dutch-process protein hot cocoa topped with mini marshmallows on a warm oak butcher block"
+      }
+    ],
+    "socialHashtags": [
+      "#HotCocoa",
+      "#HighProteinRecipes",
+      "#ProteinDessert",
+      "#TheSplitPlate",
+      "#KidApproved"
+    ],
+    "socialImages": [
+      "/images/homemade-protein-hot-cocoa/step-1-warm-milk.webp",
+      "/images/homemade-protein-hot-cocoa/step-2-whisk-cocoa.webp",
+      "/images/homemade-protein-hot-cocoa/step-3-pour-mug.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "Blind Taste Test Winner • 0g Added Sugar",
+      "heroAccent": "amber",
+      "heroTitle": "Homemade Protein Hot Cocoa",
+      "heroPhotoPosition": "center 60%",
+      "heroStats": [
+        {
+          "value": "143 cal",
+          "label": "vs 233 packet"
+        },
+        {
+          "value": "15–16g P",
+          "label": "from Nurri 2%"
+        },
+        {
+          "value": "3g sugar",
+          "label": "17g less sugar"
+        }
+      ],
+      "heroPhoto": "/images/homemade-protein-hot-cocoa/hero-polished.webp",
+      "hook": "Packaged vs. homemade hot cocoa in a blind taste test — both used 6 fl oz Nurri 2% for 15g protein from the milk alone, and my daughter picked homemade (17g less sugar per mug).",
+      "captionTitle": "Homemade Protein Hot Cocoa • 143 cal / 15–16g P / 3g Sugar",
+      "captionBody": "My daughter liked both hot cocoas. When I asked her to pick one, she went for homemade. ☕\n\nI used the same Nurri 2% in both. Store-bought mix (233 cal · 18g P · 20g sugar) had that familiar hot chocolate taste, while Dutch cocoa and monk fruit (143 cal · 15–16g P · 3g sugar) was richer, more chocolatey, and saved ~17g sugar per mug.\n\n#HotCocoa #HighProteinRecipes #TheSplitPlate",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Homemade Mug (143 cal · 15–16g P · 3g Sugar)",
+          "items": [
+            {
+              "quantity": "6 fl oz",
+              "text": "Nurri 2% ultra-filtered milk (15g protein)"
+            },
+            {
+              "quantity": "1½ tbsp",
+              "text": "Dutch-process cocoa powder (Guittard Cocoa Rouge)"
+            },
+            {
+              "quantity": "1 tbsp",
+              "text": "Monk fruit sweetener (zero-calorie blend)"
+            },
+            {
+              "quantity": "Optional",
+              "text": "Mini marshmallows on top (excluded from base macros)"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Side-by-Side vs. Packet Mix (233 cal · 20g Sugar)",
+          "items": [
+            {
+              "quantity": "Packet A",
+              "text": "233 cal · 18g protein · 20g total sugar (11g added)"
+            },
+            {
+              "quantity": "Homemade B",
+              "text": "143 cal · 15–16g protein · 3g total sugar (0g added)"
+            },
+            {
+              "quantity": "Savings",
+              "text": "~90 fewer calories & 17g less total sugar per mug"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/homemade-protein-hot-cocoa/step-1-warm-milk.webp",
+        "/images/homemade-protein-hot-cocoa/hero-polished.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "5-Minute Stovetop Method",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Warm 6 fl oz Nurri 2% milk",
+              "body": "Heat gently in a small saucepan over medium-low until steaming around the edges."
+            },
+            {
+              "number": 2,
+              "heading": "Whisk in Dutch cocoa & monk fruit",
+              "body": "Whisk 1½ tbsp Dutch-process cocoa and 1 tbsp monk fruit into the warm milk until silky and smooth."
+            },
+            {
+              "number": 3,
+              "heading": "Pour & top with mini marshmallows",
+              "body": "Pour into a mug and add a few mini marshmallows if you like."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/homemade-protein-hot-cocoa/step-2-whisk-cocoa.webp",
+        "/images/homemade-protein-hot-cocoa/step-3-pour-mug.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/homemade-protein-hot-cocoa/hero-polished.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Per Homemade Mug (Before Toppings): 143 cal · 15–16g Protein · 3g Sugar",
+          "items": [
+            {
+              "text": "6 fl oz Nurri 2% contributes 112.5 cal, 15g protein, and 3g naturally occurring milk sugar; 1½ tbsp Guittard Cocoa Rouge adds ~30 cal and <1.5g protein (0g added sugar with zero-calorie monk fruit)."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "Would you pick the classic nostalgic hot cocoa packet or richer homemade Dutch cocoa with 17g less sugar?"
+    },
+    "macroHonesty": "Estimated per assembled 6 fl oz mug before optional marshmallow toppings using product nutrition panels: 6 fl oz Nurri 2% ultra-filtered milk = 112.5 cal, 15g protein, 3g naturally occurring sugar, 0g added sugar (0.75x of the 8 fl oz label: 150 cal / 20g P / 4g sugar). Homemade Mug B adds 1½ tbsp Guittard Cocoa Rouge (~30 cal, <1.5g protein, 0g sugar) + 1 tbsp zero-calorie monk fruit/erythritol blend = 143 cal, 15–16g protein, 3g total sugar, 0g added sugar. Store-bought Mug A adds 1 envelope Abuelita Instant Hot Chocolate Mix (120 cal, 3g protein, 17g total sugar, 11g added sugar) = 233 cal, 18g protein, 20g total sugar, 11g added sugar. Homemade saves ~90 calories and 17g total sugar per mug.",
+    "editorialNotes": [
+      "Approved final package: Packaged vs. Homemade Hot Cocoa (Dec 15, 2026). Video: Hot-Cocoa-Taste-Test-4K-HDR.mp4.",
+      "Blind taste test result: Tushar's daughter liked both mugs and picked Mug B (homemade Dutch cocoa + monk fruit) when asked to choose."
+    ]
+  }
 ];
 
 // Creamis have their own browsing section while other sweets remain Desserts.
