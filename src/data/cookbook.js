@@ -3902,6 +3902,12 @@ export const breakfasts = [
     prepImage: "/images/microwave-protein-pancake-bowl/batter-polished.webp",
     prepImageCaption: "Whisked egg, Fairlife milk, Greek yogurt, flour, vanilla protein, and baking powder batter ready for the microwave.",
     video: "/videos/microwave-protein-pancake-bowl/815-Microwave-Protein-Pancake-Bowl.mp4",
+    videoVariants: [
+      {
+        label: "POV Batch-Prep Cut (4K HDR)",
+        src: "/videos/microwave-protein-pancake-bowl/Pancake-Bowl-POV-4K-HDR-FINAL.mp4",
+      },
+    ],
     videoPoster: "/images/microwave-protein-pancake-bowl/hero-polished.webp",
     socialHashtags: [
       "#TheSplitPlate",
@@ -4328,6 +4334,210 @@ export const breakfasts = [
       "reheat": "Warm gently in 15-second microwave bursts at 50% power so the curds do not toughen."
     }
   },
+  {
+    "id": "turkey-bacon-velveeta-egg-muffins",
+    "imagePosition": "center 50%",
+    "title": "Turkey Bacon & Velveeta Protein Egg Muffins",
+    "tagline": "Three homemade egg muffins for the same 300 calories as two Starbucks Bacon & Gruyère Egg Bites — with 35g protein instead of 19g. Baked in a 12-cup pan from blended Mulu 2% cottage cheese, Egg Beaters, whole eggs, chopped uncured turkey bacon, and Velveeta shreds, finished with Lao Gan Ma chili crisp.",
+    "heroImage": "/images/turkey-bacon-velveeta-egg-muffins/hero-polished.webp",
+    "prepImage": "/images/turkey-bacon-velveeta-egg-muffins/step-2-pour-egg-batter.webp",
+    "prepImageCaption": "Pouring silky blended cottage cheese and egg batter over chopped uncured turkey bacon and Velveeta Mexican Style Shreds in a lightly oiled 12-cup muffin pan.",
+    "video": "/videos/turkey-bacon-velveeta-egg-muffins/Egg-Muffins-4K-HDR.mp4",
+    "videoPoster": "/images/turkey-bacon-velveeta-egg-muffins/hero-polished.webp",
+    "calories": 300,
+    "caloriesPerServing": 300,
+    "protein": 35,
+    "proteinPerServing": 35,
+    "servings": 4,
+    "servingSize": "3 egg muffins (before optional chili crisp; 12-muffin batch = 4 servings; ~100 cal / 12g P per muffin)",
+    "time": "35 min",
+    "flavorProfile": "Fluffy, rich, cheesy savory baked egg bites loaded with smoky uncured turkey bacon and finished with crunchy, savory Lao Gan Ma chili crisp",
+    "bestFor": [
+      "Beats Starbucks Egg Bites (35g P vs 19g P at 300 cal)",
+      "12-muffin batch breakfast prep",
+      "Air-fryer reheat in 4–6 min",
+      "~100 cal & 12g P per muffin"
+    ],
+    "useThisWhen": "You love Starbucks Bacon & Gruyère Egg Bites (300 cal / 19g protein for 2 bites) but want 3 richer, cheesier homemade muffins packing 35g protein for the exact same 300 calories — ready all week from one 12-cup bake.",
+    "flavorTarget": "Tender, custardy baked egg muffins (never rubbery thanks to blended 2% cottage cheese) with real smoky turkey bacon and melty Velveeta in every bite, plus an optional glossy spoonful of Lao Gan Ma chili crisp on top.",
+    "coreRatio": "Homemade serving (3 muffins, before chili crisp) = ~300 cal · 35g protein · 5g carbs · 15g fat (~100 cal / 12g P each) vs. Starbucks U.S. Bacon & Gruyère Egg Bites (2 bites, 130 g) = 300 cal · 19g protein. Batch of 12 = ~1,200 cal · 141g protein.",
+    "splitNote": {
+      "adult": "3 baked egg muffins (~300 cal / 35g protein / 5g carbs / 15g fat before chili crisp), finished with a spoonful of Lao Gan Ma chili crisp.",
+      "kid": "Kids get 1–2 mild cheesy turkey-bacon egg muffins straight from the same 12-cup pan — completely chili-free before adults add chili crisp at the table."
+    },
+    "ingredients": [
+      "--- 12-MUFFIN BATCH (4 SERVINGS OF 3 MUFFINS) ---",
+      "6 large eggs",
+      "1 cup Egg Beaters Original",
+      "226 g Mulu 2% high-protein cottage cheese",
+      "6 slices Marketside Real Wood Smoked Uncured Turkey Bacon, cooked lightly crisp, blotted & chopped",
+      "56 g Velveeta Mexican Style Shreds",
+      "1 tsp avocado oil, for brushing the 12-cup muffin pan",
+      "1/2 tsp garlic powder",
+      "1/4 tsp black pepper",
+      "1/2 tsp dried chives (optional)",
+      "Lao Gan Ma chili crisp (optional at serving; excluded from base macros)"
+    ],
+    "steps": [
+      {
+        "text": "PREP PAN, COOK BACON & LOAD WELLS: Heat oven to 325°F and lightly brush all 12 wells of a muffin pan (such as a ceramic-coated Caraway pan) with 1 tsp avocado oil. Cook 6 slices uncured turkey bacon until lightly crisp, blot, chop, and divide bacon and 56 g Velveeta shreds evenly among all 12 wells.",
+        "image": "/images/turkey-bacon-velveeta-egg-muffins/step-1-bacon-cheese-wells.webp",
+        "imageAlt": "12-cup matte-grey muffin pan evenly filled with chopped smoky turkey bacon and shredded Velveeta Mexican Style cheese"
+      },
+      {
+        "text": "BLEND COTTAGE CHEESE BASE & POUR 3/4 FULL: Blend 226 g Mulu 2% cottage cheese with a splash of the Egg Beaters until completely smooth. Whisk 6 large eggs and remaining Egg Beaters in a bowl, stir in the smooth cottage cheese, 1/2 tsp garlic powder, 1/4 tsp black pepper, and optional dried chives (no added salt needed), then pour into wells no more than 3/4 full.",
+        "image": "/images/turkey-bacon-velveeta-egg-muffins/step-2-pour-egg-batter.webp",
+        "imageAlt": "Silky blended cottage cheese and egg batter pouring smoothly over turkey bacon and cheese in a 12-cup muffin pan"
+      },
+      {
+        "text": "BAKE AT 325°F & FINISH WITH CHILI CRISP: Bake 22–28 minutes (check at 20 min) until puffed, lightly golden, and centers reach 160°F. Rest 5 minutes, lift out with a silicone spatula, and top adult servings with Lao Gan Ma chili crisp. Reheat chilled muffins in the air fryer at 300°F for 4–6 minutes (to 165°F).",
+        "image": "/images/turkey-bacon-velveeta-egg-muffins/step-3-baked-tray.webp",
+        "imageAlt": "Twelve freshly baked, tall, puffed golden turkey bacon and Velveeta protein egg muffins in a 12-cup muffin pan"
+      }
+    ],
+    "socialHashtags": [
+      "#TheSplitPlate",
+      "#EggMuffins",
+      "#HighProteinBreakfast",
+      "#MealPrep",
+      "#ChiliCrisp"
+    ],
+    "socialImages": [
+      "/images/turkey-bacon-velveeta-egg-muffins/step-1-bacon-cheese-wells.webp",
+      "/images/turkey-bacon-velveeta-egg-muffins/step-2-pour-egg-batter.webp",
+      "/images/turkey-bacon-velveeta-egg-muffins/step-3-baked-tray.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "35g Protein vs Starbucks 19g • 300 Cal",
+      "heroAccent": "amber",
+      "heroTitle": "Turkey Bacon & Velveeta Egg Muffins",
+      "heroPhotoPosition": "center 50%",
+      "heroStats": [
+        {
+          "value": "~300 cal",
+          "label": "3 muffins"
+        },
+        {
+          "value": "35g P",
+          "label": "vs 19g Starbucks"
+        },
+        {
+          "value": "12 muffins",
+          "label": "4 prep servings"
+        }
+      ],
+      "heroPhoto": "/images/turkey-bacon-velveeta-egg-muffins/hero-polished.webp",
+      "hook": "Three homemade turkey bacon and Velveeta egg muffins for the exact same 300 calories as two Starbucks Bacon & Gruyère Egg Bites — packing 35g protein instead of 19g.",
+      "captionTitle": "Turkey Bacon & Velveeta Egg Muffins • ~300 cal / 35g P (3 Muffins)",
+      "captionBody": "Three of my egg muffins for about the same calories as two Starbucks egg bites.\n\nStarbucks Bacon & Gruyère (2 bites): 300 cal · 19g protein.\nHomemade (3 muffins, before chili crisp): ~300 cal · 35g protein (~100 cal / 12g P each).\n\n#TheSplitPlate #EggMuffins #HighProteinBreakfast",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Egg & Cottage Cheese Base (Makes 12)",
+          "items": [
+            {
+              "quantity": "6 large",
+              "text": "Whole eggs"
+            },
+            {
+              "quantity": "1 cup",
+              "text": "Egg Beaters Original"
+            },
+            {
+              "quantity": "226 g",
+              "text": "Mulu 2% high-protein cottage cheese"
+            },
+            {
+              "quantity": "Spices",
+              "text": "1/2 tsp garlic powder, 1/4 tsp black pepper, 1/2 tsp dried chives (optional)"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Bacon, Cheese & Finish",
+          "items": [
+            {
+              "quantity": "6 slices",
+              "text": "Uncured turkey bacon, cooked crisp & chopped"
+            },
+            {
+              "quantity": "56 g",
+              "text": "Velveeta Mexican Style Shreds"
+            },
+            {
+              "quantity": "1 tsp",
+              "text": "Avocado oil for greasing the 12-cup pan"
+            },
+            {
+              "quantity": "Optional",
+              "text": "Lao Gan Ma chili crisp at serving"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/turkey-bacon-velveeta-egg-muffins/step-1-bacon-cheese-wells.webp",
+        "/images/turkey-bacon-velveeta-egg-muffins/step-2-pour-egg-batter.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Bake at 325°F (22–28 Min)",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Load chopped turkey bacon & Velveeta",
+              "body": "Oil a 12-cup pan with 1 tsp avocado oil and divide crisp chopped turkey bacon and 56 g Velveeta shreds across all 12 wells."
+            },
+            {
+              "number": 2,
+              "heading": "Blend cottage cheese smooth & whisk eggs",
+              "body": "Blend 226 g cottage cheese with part of the Egg Beaters, whisk into 6 whole eggs + remaining Egg Beaters + spices, and fill wells 3/4 full."
+            },
+            {
+              "number": 3,
+              "heading": "Bake 22–28 min, rest 5 min & top",
+              "body": "Bake at 325°F until set and 160°F inside, rest 5 min, top with chili crisp; reheat chilled muffins in air fryer at 300°F for 4–6 min."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/turkey-bacon-velveeta-egg-muffins/step-3-baked-tray.webp",
+        "/images/turkey-bacon-velveeta-egg-muffins/hero-polished.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/turkey-bacon-velveeta-egg-muffins/hero-polished.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "3 Muffins (Before Chili Crisp): ~300 cal · 35g Protein · 5g Carbs · 15g Fat",
+          "items": [
+            {
+              "text": "1 muffin ≈ 100 cal / 12g P. Batch of 12 ≈ 1,200 cal / 141g P. Compare to Starbucks Bacon & Gruyère Egg Bites (2 bites): 300 cal / 19g P."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "Have you tried Lao Gan Ma chili crisp on breakfast eggs yet?"
+    },
+    "macroHonesty": "Ingredient-based estimate across the 12-muffin batch (~1,200 cal · ~141g protein · ~21g carbs · ~59g fat), including the full 1 tsp avocado oil used to brush the pan and excluding optional Lao Gan Ma chili crisp at serving: 6 large eggs (429 cal / 37.7g P) + 1 cup Egg Beaters Original (133 cal / 26.7g P) + 226 g Mulu 2% cottage cheese (200 cal / 36g P) + 6 slices uncured turkey bacon using USDA Walmart Sam's Choice proxy (~270 cal / ~30g P) + 56 g Velveeta Mexican Style Shreds (120 cal / 10g P) + 1 tsp avocado oil (40 cal) + spices (~7 cal). Per 3 muffins: ~300 cal / ~35g P / ~5g C / ~15g F (per 1 muffin: ~100 cal / ~12g P). Note: Tushar's earlier MacroFactor AI photo-import draft showed 100 cal and 10.7g P per muffin; this page uses the full verified label audit.",
+    "mealPrep": {
+      "storage": "Refrigerate within 2 hours and enjoy within 3–4 days, or freeze extras individually wrapped.",
+      "lasts": "3–4 days refrigerated (or up to 2 months frozen).",
+      "reheat": "Air fry refrigerated muffins at 300°F for 4–6 minutes until centers reach 165°F."
+    },
+    "editorialNotes": [
+      "Approved FINAL package: Turkey Bacon & Velveeta Protein Egg Muffins (Dec 16, 2026). Video: Egg-Muffins-4K-HDR.mp4.",
+      "Starbucks U.S. Bacon & Gruyère Egg Bites comparison: 300 cal / 19g P (2 bites) vs. ~300 cal / 35g P (3 homemade muffins)."
+    ]
+  }
 ];
 
 export const batchPrep = [
@@ -23745,6 +23955,202 @@ const DESSERT_CATALOG = [
     "editorialNotes": [
       "Approved final package: Packaged vs. Homemade Hot Cocoa (Dec 15, 2026). Video: Hot-Cocoa-Taste-Test-4K-HDR.mp4.",
       "Blind taste test result: Tushar's daughter liked both mugs and picked Mug B (homemade Dutch cocoa + monk fruit) when asked to choose."
+    ]
+  },
+  {
+    "id": "mocha-brownie-crunch-creami",
+    "imagePosition": "center 50%",
+    "title": "Mocha Brownie Crunch Creami",
+    "tagline": "Coffee in the ice cream and coffee in the warm mocha fudge: Tushar's updated fat-free Fairlife Creami base blended with decaf instant coffee, spun with 1/4 Prime Bites protein brownie, 1 HighKey Original cookie, and melted Lily's dark chocolate + coconut oil, finished with warm Dutch-cocoa mocha fudge — ~270 calories and 24g protein for the entire pint.",
+    "heroImage": "/images/mocha-brownie-crunch-creami/hero-polished.webp",
+    "prepImage": "/images/mocha-brownie-crunch-creami/step-2-brownie-cookie-mixins.webp",
+    "prepImageCaption": "Center well carved in the spun coffee Fairlife base, packed with 1/4 Prime Bites protein brownie, 1 HighKey Original sandwich cookie, and melted Lily's 55% dark chocolate with coconut oil.",
+    "video": "/videos/mocha-brownie-crunch-creami/Mocha-Brownie-Crunch-4K-HDR.mp4",
+    "videoPoster": "/images/mocha-brownie-crunch-creami/hero-polished.webp",
+    "calories": 270,
+    "caloriesPerServing": 270,
+    "protein": 24,
+    "proteinPerServing": 24,
+    "servings": 1,
+    "servingSize": "1 full Ninja CREAMi pint (including all mix-ins and warm mocha fudge)",
+    "time": "10 min active + 24 hr freeze",
+    "flavorProfile": "Double-coffee mocha soft serve studded with fudgy protein brownie chunks, crispy chocolate sandwich cookie, snapping dark chocolate stracciatella flecks, and warm glossy Dutch-cocoa mocha fudge",
+    "bestFor": [
+      "New Fairlife-only default Creami base (no whey needed)",
+      "~270 cal & 24g protein whole pint",
+      "Decaf-friendly evening dessert",
+      "Warm glossy mocha fudge ribbon"
+    ],
+    "useThisWhen": "You want a loaded mocha-brownie-cookie Ninja CREAMi with snapping dark chocolate stracciatella and warm coffee fudge on top for ~270 calories and 24g protein — built on Tushar's streamlined Fairlife-only base with decaf coffee so it won't wreck your sleep.",
+    "flavorTarget": "Smooth latte-coffee ice cream base punctuated by dense brownie bites, crisp HighKey cookie crunch, magic-shell dark chocolate flecks (from melting Lily's chips with coconut oil), and warm rich Dutch-cocoa mocha fudge.",
+    "coreRatio": "Coffee Fairlife Base (117 cal) + Mix-Ins: 1/4 Prime Bites brownie, 1 HighKey cookie, 7 g Lily's 55% chips + 1/2 tsp coconut oil (131 cal) + Warm Mocha Fudge: 1 tbsp SF maple syrup, 1 tbsp Dutch cocoa, 1 tsp decaf (22 cal) = ~270 cal & ~24g protein for the whole finished pint.",
+    "splitNote": {
+      "adult": "Whole finished pint including all mix-ins and warm mocha fudge: ~270 calories and ~24g protein (label estimate; Day 15 MacroFactor entry logged 265 cal / 26g P).",
+      "kid": "Decaf instant coffee still contains trace caffeine; if serving young kids, use a coffee-free cocoa or vanilla base and check HighKey Original cookies for almond flour (tree-nut allergen)."
+    },
+    "ingredients": [
+      "--- NEW DEFAULT FAIRLIFE CREAMI BASE + FLAVOR ---",
+      "1¼ cups fat-free Fairlife ultra-filtered milk",
+      "2½ tbsp zero-calorie monk fruit sweetener",
+      "1/4 tsp guar gum",
+      "Pinch of salt",
+      "1 tbsp decaf instant coffee",
+      "--- MIX-INS ---",
+      "1/4 Prime Bites protein brownie",
+      "1 HighKey Original sandwich cookie",
+      "7 g Lily's 55% dark chocolate baking chips",
+      "1/2 tsp coconut oil (for melting with chocolate chips)",
+      "--- WARM MOCHA FUDGE TOPPING ---",
+      "1 tbsp sugar-free maple syrup",
+      "1 tbsp Dutch-process cocoa powder (Guittard Cocoa Rouge)",
+      "1 tsp decaf instant coffee"
+    ],
+    "steps": [
+      {
+        "text": "BLEND NEW FAIRLIFE COFFEE BASE & FREEZE 24 HOURS: Blend 1¼ cups fat-free Fairlife, 2½ tbsp monk fruit sweetener, 1/4 tsp guar gum, a pinch of salt, and 1 tbsp decaf instant coffee until completely smooth. Pour into a Ninja CREAMi pint, freeze level for 24 hours, then spin until creamy and carve a center well.",
+        "image": "/images/mocha-brownie-crunch-creami/step-1-spun-coffee-base.webp",
+        "imageAlt": "Freshly spun creamy pale-coffee Fairlife Ninja CREAMi base with a round center well carved for mix-ins"
+      },
+      {
+        "text": "PACK BROWNIE, COOKIE & MELTED DARK CHOCOLATE MIX-INS: Melt 7 g Lily's 55% dark chocolate chips with 1/2 tsp coconut oil until glossy. Tuck 1/4 Prime Bites protein brownie and 1 HighKey Original sandwich cookie into the well, drizzle the melted chocolate around them, and run MIX-IN so the chocolate sets into crisp stracciatella crunch.",
+        "image": "/images/mocha-brownie-crunch-creami/step-2-brownie-cookie-mixins.webp",
+        "imageAlt": "Spun coffee Creami pint loaded with a quarter protein brownie, chocolate sandwich cookie, and melted dark chocolate before MIX-IN"
+      },
+      {
+        "text": "STIR & SPOON WARM MOCHA FUDGE OVER TOP: Warm 1 tbsp sugar-free maple syrup, stir in 1 tbsp Guittard Dutch-process cocoa and 1 tsp decaf instant coffee until smooth and glossy, then spoon the warm mocha fudge right over the spun pint.",
+        "image": "/images/mocha-brownie-crunch-creami/step-3-warm-mocha-fudge.webp",
+        "imageAlt": "Warm glossy Dutch-cocoa mocha fudge being spooned over the freshly spun Mocha Brownie Crunch Creami pint"
+      }
+    ],
+    "socialHashtags": [
+      "#TheSplitPlate",
+      "#NinjaCreami",
+      "#ProteinIceCream",
+      "#MochaCreami",
+      "#HighProteinDessert"
+    ],
+    "socialImages": [
+      "/images/mocha-brownie-crunch-creami/step-1-spun-coffee-base.webp",
+      "/images/mocha-brownie-crunch-creami/step-2-brownie-cookie-mixins.webp",
+      "/images/mocha-brownie-crunch-creami/step-3-warm-mocha-fudge.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "New Fairlife Base • Double Coffee",
+      "heroAccent": "amber",
+      "heroTitle": "Mocha Brownie Crunch Creami",
+      "heroPhotoPosition": "center 50%",
+      "heroStats": [
+        {
+          "value": "~270 cal",
+          "label": "whole finished pint"
+        },
+        {
+          "value": "24g P",
+          "label": "incl. mix-ins & fudge"
+        },
+        {
+          "value": "Decaf",
+          "label": "in pint + warm fudge"
+        }
+      ],
+      "heroPhoto": "/images/mocha-brownie-crunch-creami/hero-polished.webp",
+      "hook": "Coffee in the ice cream and coffee in the warm fudge — built on Tushar's updated Fairlife-only Creami base with brownie, sandwich cookie, and snapping melted dark chocolate for ~270 calories and 24g protein.",
+      "captionTitle": "Mocha Brownie Crunch Creami • ~270 cal / 24g P Whole Pint",
+      "captionBody": "Coffee in the ice cream and coffee in the fudge. This is my Mocha Brownie Crunch Creami.\n\nWhole finished pint ≈ 270 calories and 24g protein (including 1/4 Prime Bites brownie, 1 HighKey cookie, 7 g melted Lily's dark chocolate + coconut oil, and warm Dutch-cocoa mocha fudge).\n\n#TheSplitPlate #NinjaCreami #ProteinIceCream",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "New Default Fairlife Base + Coffee (117 cal)",
+          "items": [
+            {
+              "quantity": "1¼ cups",
+              "text": "Fat-free Fairlife ultra-filtered milk"
+            },
+            {
+              "quantity": "2½ tbsp",
+              "text": "Monk fruit sweetener + 1/4 tsp guar gum + pinch salt"
+            },
+            {
+              "quantity": "1 tbsp",
+              "text": "Decaf instant coffee"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Mix-Ins (131 cal) & Warm Mocha Fudge (22 cal)",
+          "items": [
+            {
+              "quantity": "1/4 + 1",
+              "text": "1/4 Prime Bites protein brownie + 1 HighKey Original cookie"
+            },
+            {
+              "quantity": "7 g + 1/2 tsp",
+              "text": "Lily's 55% dark chocolate chips melted with coconut oil"
+            },
+            {
+              "quantity": "Warm fudge",
+              "text": "1 tbsp SF maple syrup + 1 tbsp Dutch cocoa + 1 tsp decaf instant coffee"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/mocha-brownie-crunch-creami/step-1-spun-coffee-base.webp",
+        "/images/mocha-brownie-crunch-creami/step-2-brownie-cookie-mixins.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Freeze, Mix-In & Fudge Finish",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Blend Fairlife coffee base & freeze 24 hr",
+              "body": "Blend Fairlife, monk fruit, guar gum, salt, and 1 tbsp decaf instant coffee smooth; freeze level 24 hr and spin creamy."
+            },
+            {
+              "number": 2,
+              "heading": "Add brownie, cookie & melted chocolate + MIX-IN",
+              "body": "Melt 7 g Lily's chips with 1/2 tsp coconut oil, add to center well with 1/4 brownie and 1 HighKey cookie, and run MIX-IN."
+            },
+            {
+              "number": 3,
+              "heading": "Spoon warm mocha fudge on top",
+              "body": "Warm 1 tbsp SF maple syrup, stir in 1 tbsp Dutch cocoa + 1 tsp decaf coffee smooth, and spoon right over the pint."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/mocha-brownie-crunch-creami/step-3-warm-mocha-fudge.webp",
+        "/images/mocha-brownie-crunch-creami/hero-polished.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/mocha-brownie-crunch-creami/hero-polished.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Whole Finished Pint: ~270 cal · ~24g Protein",
+          "items": [
+            {
+              "text": "Coffee base (117 cal) + brownie/cookie/dark-choc mix-ins (131 cal) + warm mocha fudge (22 cal) ≈ 269–270 cal & 24g P."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "Do you prefer your Ninja Creami with warm fudge drizzled on top or strictly cold mix-ins?"
+    },
+    "macroHonesty": "Label-based estimate for the whole finished pint including all mix-ins and warm mocha fudge: ~269–270 calories and ~24g protein (may vary by ±10–15 cal based on Prime Bites flavor, syrup brand, and coffee powder weight). Breakdown: 1¼ cups Fairlife fat-free milk (100 cal / 16.25g P) + zero-cal monk fruit/guar/salt (~3 cal) + 4 tsp total instant decaf coffee (~18 cal / ~0.6g P) + 1/4 Prime Bites brownie (~58 cal / 4.75g P, Chocolate Cookie Monster 230 cal / 19g P reference) + 1 HighKey Original cookie (~23 cal / ~0.7g P) + 7 g Lily's 55% chips (~30 cal / ~0.5g P) + 1/2 tsp coconut oil (~20 cal) + 1 tbsp SF maple syrup (~5 cal) + 1 tbsp Dutch cocoa (~12 cal / ~1g P). Note: Tushar's earlier Day 15 MacroFactor entry logged 265 cal and 26g P; this page reflects the exact updated Fairlife-only base and listed mix-ins.",
+    "editorialNotes": [
+      "Approved FINAL package: Mocha Brownie Crunch Creami (Dec 16, 2026). Video: Mocha-Brownie-Crunch-4K-HDR.mp4.",
+      "Debuts Tushar's updated Dec 16 default Fairlife-only Ninja Creami base (1¼ cups fat-free Fairlife, 2½ tbsp monk fruit, 1/4 tsp guar gum, pinch salt).",
+      "Photos: hero and Step 1 AI-polished; Steps 2–3 are clean 4K-graded frames (HTTP 429 image quota cooldown)."
     ]
   }
 ];

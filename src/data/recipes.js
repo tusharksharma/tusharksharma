@@ -29252,6 +29252,20 @@ const recipes = [
     "prepImage": "/images/red-chicken-enchiladas/step-3-roll-and-sauce.webp",
     "prepImageCaption": "Sixteen rolled yellow corn tortillas lined seam-side down in a 9x13 dish and ribboned with homemade mild red enchilada sauce before adding cheese and baking.",
     "video": "/videos/red-chicken-enchiladas/Red-Chicken-Enchiladas-4K-HDR.mp4",
+    "videoVariants": [
+      {
+        "label": "Promo 1: One Sauce, Three Places",
+        "src": "/videos/red-chicken-enchiladas/Red-Chicken-Enchiladas-Promo-01-Sauce-Three-Ways.mp4"
+      },
+      {
+        "label": "Promo 2: Roll Without the Cracks",
+        "src": "/videos/red-chicken-enchiladas/Red-Chicken-Enchiladas-Promo-02-Roll-Without-Cracks.mp4"
+      },
+      {
+        "label": "Promo 3: One Tray, Two Plates",
+        "src": "/videos/red-chicken-enchiladas/Red-Chicken-Enchiladas-Promo-03-One-Tray-Two-Plates.mp4"
+      }
+    ],
     "videoPoster": "/images/red-chicken-enchiladas/hero-polished.webp",
     "role": "One bake, two nights of family dinner (16 enchiladas / 8 adult servings): shredded chicken breast folded with blended cottage cheese, milk, cheese, and homemade mild red sauce, baked bubbling at 375°F and paired with fire-roasted corn stirred with plain 0% skyr, cotija, lime, and chili",
     "makeThisWhen": "You want one 9x13 bake that covers two full family dinner nights (16 enchiladas + 8 creamy fire-roasted corn sides) at ~530 calories and 43g protein per adult plate without cooking separate mild kid meals.",
@@ -29551,6 +29565,267 @@ const recipes = [
     "editorialNotes": [
       "Approved FINAL package: Red Chicken Enchiladas (Dec 15, 2026). Video: Red-Chicken-Enchiladas-4K-HDR.mp4.",
       "Independent label audit replaces the printed card's provisional 90 cal/85 g corn figure with the verified 140 cal/85 g Birds Eye Fire Roasted Corn label (~530 cal / 43 g P per adult plate)."
+    ]
+  },
+  {
+    "id": 93,
+    "status": "live",
+    "slug": "leftover-rice-pollo-asado",
+    "proteinAnchor": "chicken",
+    "mealType": "dinner",
+    "flavorDirection": "chargrilled-pollo-asado-bowl",
+    "splitFriendly": "full",
+    "title": "Leftover Rice, Pollo Asado & Street Corn",
+    "category": "Family Dinner",
+    "pillar": "Protein Meals",
+    "tags": [
+      "pollo-asado",
+      "leftover-rice",
+      "bone-broth-rice",
+      "costco",
+      "fast",
+      "high-protein",
+      "family-dinner",
+      "split-plate"
+    ],
+    "time": "10 min",
+    "servings": 4,
+    "protein": 40,
+    "calories": 452,
+    "image": "/images/leftover-rice-pollo-asado/hero-polished.webp",
+    "imagePosition": "center 50%",
+    "prepImage": "/images/leftover-rice-pollo-asado/step-1-cilantro-rice.webp",
+    "prepImageCaption": "Stirring a pinch of partially dried cilantro into reheated leftover bone broth white rice brings day-old rice right back to life.",
+    "video": "/videos/leftover-rice-pollo-asado/Pollo-Asado-Rice-4K-HDR.mp4",
+    "videoPoster": "/images/leftover-rice-pollo-asado/hero-polished.webp",
+    "role": "A 10-minute pantry-and-leftovers split-plate dinner: leftover bone broth white rice revived with partially dried cilantro, 5 oz Costco Soules Foods Chargrilled Pollo Asado chicken, and canned Del Monte Mexican Style Street Corn — 452 calories and 40g protein as logged, with the exact same three components served on divided kid plates",
+    "makeThisWhen": "You want a filling 40g-protein family dinner in under 10 minutes using leftover bone broth rice, fully cooked Costco pollo asado chicken, and canned street corn you already have on hand.",
+    "hook": "Look what leftover rice, packaged chicken, and canned corn can do: a little partially dried cilantro brings leftover bone broth rice back to life, 5 oz Costco pollo asado + street corn hits 452 calories and 40g protein as logged, and the kids get the same three components on divided plates.",
+    "description": "Zero new prep, zero wasted leftovers, and 40g of protein on the table in ten minutes. Reheat leftover bone broth white rice and fold in a sprinkle of partially dried cilantro to refresh its flavor, pair with 5 oz heated Costco Soules Foods Chargrilled Pollo Asado seasoned chicken (30g protein) and warm Del Monte Whole Kernel Mexican Style Street Corn, then plate the exact same three components across adult stoneware bowls and divided kid trays. Adults finish with a light drizzle of bright green Peruvian Tari sauce.",
+    "ingredients": [
+      "--- ADULT PLATE (AS LOGGED · 452 CAL / 40G P) ---",
+      "1 serving leftover bone broth white rice (175 cal, 9g protein, 35g carbs, 0g fat)",
+      "Partially dried cilantro, a pinch stirred into warm leftover rice",
+      "5 oz Costco Soules Foods Chargrilled Pollo Asado Seasoned Chicken, fully cooked (200 cal, 30g protein, 7g carbs, 5g fat)",
+      "1.1 label servings Del Monte Whole Kernel Mexican Style Street Corn, warmed & drained (77 cal, 1g protein, 15g carbs, 2g fat)",
+      "Small drizzle of Peruvian Tari sauce (adult finish; negligible / not logged separately)",
+      "--- KID SPLIT PLATES ---",
+      "Same three components (plain or lightly cilantro-flecked white rice, bite-sized pollo asado chicken, and sweet street corn) served cleanly in divided kid trays without Tari sauce"
+    ],
+    "executionRules": [
+      "Reheat leftover bone broth white rice until steaming, then stir in a sprinkle of partially dried cilantro right away so the heat blooms the herb and brings day-old rice back to life.",
+      "Warm 5 oz fully cooked Soules Foods Chargrilled Pollo Asado chicken per package directions (skillet or air fryer for crisp char edges, or microwave for speed) and dice into bite-sized pieces for kids.",
+      "Heat Del Monte Whole Kernel Mexican Style Street Corn and drain excess liquid.",
+      "Portion the same three components onto adult plates (1 serving rice + 5 oz chicken + ~1.1 servings corn) and divided kid trays. Finish the adult plate with a light drizzle of Tari sauce."
+    ],
+    "troubleshooting": [
+      {
+        "problem": "Leftover white rice feels dry or flat",
+        "fix": "Splash 1 teaspoon of water or broth over the rice before microwaving covered, then immediately fluff in partially dried cilantro (plus a tiny pinch of salt or squeeze of lime if desired)."
+      },
+      {
+        "problem": "Packaged chicken dries out when reheating",
+        "fix": "Warm Soules Foods Pollo Asado just until hot through (avoid over-microwaving) — a quick 2–3 minute sear in a hot skillet or air fryer preserves juiciness while waking up the chargrilled crust."
+      }
+    ],
+    "splitCook": {
+      "adult": {
+        "label": "Adult Plate — Cilantro Bone Broth Rice + 5 oz Pollo Asado + Street Corn + Tari Drizzle (452 cal / 40g P as logged)",
+        "extraIngredients": [
+          "Light drizzle of creamy green Peruvian Tari sauce across the finished plate"
+        ],
+        "steps": [
+          {
+            "text": "FINISH WITH A LIGHT TARI DRIZZLE: Plate 1 serving cilantro-revived bone broth rice, 5 oz warmed Costco Soules Foods Chargrilled Pollo Asado, and ~1.1 servings Del Monte Mexican Style Street Corn, then ribbon a light drizzle of Tari across the top.",
+            "images": [
+              "/images/leftover-rice-pollo-asado/hero-polished.webp"
+            ]
+          }
+        ]
+      },
+      "kid": {
+        "label": "Divided Kid Plates — Same Three Components, Sauce-Free",
+        "extraIngredients": [
+          "No extra ingredients — serve the same rice, bite-sized pollo asado chicken, and sweet street corn in separate compartments"
+        ],
+        "steps": [
+          {
+            "text": "PORTION ONTO DIVIDED KID TRAYS: Serve the exact same three components — fluffy rice in the main section, diced chargrilled chicken in one small well, and sweet street corn in the other — skipping the adult Tari drizzle.",
+            "images": [
+              "/images/leftover-rice-pollo-asado/step-3-divided-plates.webp"
+            ]
+          }
+        ]
+      },
+      "sharedIngredients": [
+        "Leftover bone broth white rice + partially dried cilantro",
+        "Costco Soules Foods Chargrilled Pollo Asado Seasoned Chicken (5 oz per adult plate)",
+        "Del Monte Whole Kernel Mexican Style Street Corn (~1.1 servings per adult plate)"
+      ],
+      "sharedSteps": [
+        {
+          "text": "REVIVE LEFTOVER BONE BROTH RICE WITH CILANTRO: Reheat your leftover bone broth white rice until hot and steaming, then stir in a generous pinch of partially dried cilantro so the heat wakes up the rice.",
+          "images": [
+            "/images/leftover-rice-pollo-asado/step-1-cilantro-rice.webp"
+          ]
+        },
+        {
+          "text": "ASSEMBLE RICE, CHARGRILLED POLLO ASADO & STREET CORN: Warm the fully cooked Costco Soules Foods Pollo Asado chicken (5 oz for adults) and Del Monte Mexican Style Street Corn, then portion all three cleanly into adult stoneware bowls and divided kid plates.",
+          "images": [
+            "/images/leftover-rice-pollo-asado/step-2-assemble-plate.webp"
+          ]
+        }
+      ]
+    },
+    "socialImages": [
+      "/images/leftover-rice-pollo-asado/step-1-cilantro-rice.webp",
+      "/images/leftover-rice-pollo-asado/step-2-assemble-plate.webp",
+      "/images/leftover-rice-pollo-asado/step-3-divided-plates.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "10-Min Leftover Save • 40g Protein",
+      "heroAccent": "amber",
+      "heroTitle": "Leftover Rice, Pollo Asado & Street Corn",
+      "heroPhotoPosition": "center 50%",
+      "heroStats": [
+        {
+          "value": "452 cal",
+          "label": "logged adult plate"
+        },
+        {
+          "value": "40g P",
+          "label": "5 oz pollo asado + rice"
+        },
+        {
+          "value": "10 min",
+          "label": "zero-prep dinner"
+        }
+      ],
+      "heroPhoto": "/images/leftover-rice-pollo-asado/hero-polished.webp",
+      "hook": "Look what leftover bone broth rice, packaged Costco pollo asado, and canned street corn can do — 452 calories and 40g protein as logged, with the exact same three components on divided kid plates.",
+      "captionTitle": "Leftover Rice, Pollo Asado & Street Corn • 452 cal / 40g P",
+      "captionBody": "Leftover rice, packaged chicken, and canned corn made a dinner with 40g of protein.\n\nStirring partially dried cilantro into leftover bone broth rice brought it right back to life. Adult plate as logged: 452 calories, 40g protein, 57g carbs, 7g fat (small Tari drizzle not logged separately).\n\n#TheSplitPlate #PolloAsado #HighProteinDinner",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Adult Plate As Logged (452 cal · 40g P)",
+          "items": [
+            {
+              "quantity": "1 serving",
+              "text": "Leftover bone broth white rice (175 cal / 9g P) + partially dried cilantro"
+            },
+            {
+              "quantity": "5 oz",
+              "text": "Costco Soules Foods Chargrilled Pollo Asado (200 cal / 30g P)"
+            },
+            {
+              "quantity": "1.1 servings",
+              "text": "Del Monte Mexican Style Street Corn (77 cal / 1g P)"
+            },
+            {
+              "quantity": "Light drizzle",
+              "text": "Peruvian Tari sauce on adult plate"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Divided Kid Plates",
+          "items": [
+            {
+              "quantity": "Same 3",
+              "text": "Bone broth rice, diced chargrilled pollo asado, and sweet street corn — zero separate cooking"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/leftover-rice-pollo-asado/step-1-cilantro-rice.webp",
+        "/images/leftover-rice-pollo-asado/step-2-assemble-plate.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "10-Minute Assembly",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Wake up leftover bone broth rice",
+              "body": "Reheat leftover bone broth white rice and fold in partially dried cilantro while hot."
+            },
+            {
+              "number": 2,
+              "heading": "Warm pollo asado & street corn",
+              "body": "Heat 5 oz Costco Soules Foods Chargrilled Pollo Asado and warm canned Del Monte Mexican Style Street Corn."
+            },
+            {
+              "number": 3,
+              "heading": "Split across adult & divided plates",
+              "body": "Serve the same three components to the whole table and finish the adult plate with a light drizzle of Tari."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/leftover-rice-pollo-asado/step-3-divided-plates.webp",
+        "/images/leftover-rice-pollo-asado/hero-polished.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/leftover-rice-pollo-asado/hero-polished.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Logged Adult Plate: 452 cal · 40g Protein · 57g Carbs · 7g Fat",
+          "items": [
+            {
+              "text": "Exact MacroFactor log from Dec 12, 2026 (175 cal bone broth rice + 200 cal 5 oz Soules Foods Pollo Asado + 77 cal Del Monte Street Corn; small Tari drizzle negligible / unlogged)."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "What's your fastest 10-minute backup dinner when you've got leftover rice in the fridge?"
+    },
+    "meta": {
+      "macros": {
+        "calories": 452,
+        "protein": 40,
+        "carbs": 57,
+        "fat": 7,
+        "estimated": false
+      },
+      "allergens": [],
+      "dietTags": [],
+      "proteinTags": [
+        "chicken"
+      ],
+      "splitAxes": [
+        "sauce",
+        "portion"
+      ],
+      "effortTags": [
+        "10-min",
+        "leftover-save"
+      ],
+      "macroHonesty": "Exact MacroFactor adult plate totals logged at 6 p.m. on Saturday, December 12, 2026: 1 serving bone broth white rice (175 cal, 9g P, 35g C, 0g F) + 5 oz Costco Soules Foods Chargrilled Pollo Asado Seasoned Chicken (200 cal, 30g P, 7g C, 5g F — scaled from 120 cal / 18g P per 3 oz label) + 1.1 label servings Del Monte Whole Kernel Mexican Style Street Corn (77 cal, 1g P, 15g C, 2g F) = 452 calories, 40g protein, 57g carbs, 7g fat as logged. Partially dried cilantro and the light Tari drizzle on the filmed adult plate were negligible and not logged separately.",
+      "substitutionNotes": [
+        "Use plain cooked jasmine or basmati rice if you don't have bone broth rice left over (adjusts protein down ~5–6g per serving).",
+        "Any pre-cooked grilled chicken breast strips or rotisserie chicken works in place of Costco Soules Foods Pollo Asado.",
+        "Swap Peruvian Tari sauce for cilantro jalapeño ranch, salsa verde, or light sour cream + hot sauce."
+      ]
+    },
+    "mealPrep": {
+      "storage": "Store leftover bone broth rice and opened pollo asado separately in airtight containers in the fridge up to 3–4 days.",
+      "reheat": "Microwave rice covered with a tiny splash of water, stir in partially dried cilantro immediately, and warm chicken and corn alongside.",
+      "lasts": "3–4 days refrigerated."
+    },
+    "editorialNotes": [
+      "Approved FINAL package: Leftover Rice, Pollo Asado & Street Corn (Dec 16, 2026). Video: Pollo-Asado-Rice-4K-HDR.mp4.",
+      "Exact Dec 12 MacroFactor adult plate log: 452 cal / 40g P / 57g C / 7g F."
     ]
   }
 ];

@@ -784,3 +784,33 @@ On Day 16 of his 30-day cut (December 14, 2026), Tushar rated the Barebells Bana
 
 Tushar's red chicken enchilada recipe uses a blended cottage cheese and milk filling, shredded chicken, and homemade mild red sauce. The printed batch makes 16 enchiladas for eight adult servings (two family dinners) and pairs them with fire-roasted corn stirred with nonfat plain skyr, cotija, lime, and chili.
 
+
+## Confirmed formats, tasting verdicts, and staple recipes — December 12–16, 2026
+
+Source: Confirmed `Updates to About Me.md` handoffs from `Every-Day-Once-a-Week-Once-a-Month-Package`, `30-Day-Cut-Day-17-Package`, `Turkey-Bacon-Velveeta-Egg-Muffins-Package`, `Leftover-Rice-Pollo-Asado-Package`, `Mocha-Brownie-Crunch-Creami-Package`, and `Microwave-Protein-Pancake-Bowl-POV-Package` (December 16, 2026 Pacific). Checked against existing biography entries for overlap before merging; extends BIO-094, BIO-095, BIO-134, and BIO-137 without replacing earlier dated accounts.
+
+### BIO-139: "Every day, once a week, once a month" Reel format
+
+Tushar's "Every day, once a week, once a month" Reel uses his own recorded voice and a repeated pointing gesture with animated choices following his finger from left to right across six topics: dinner, evenings, drinks, workouts, movement, and ice cream. The dessert round explicitly distinguishes homemade Ninja Creami protein ice cream from store-bought protein ice cream.
+
+### BIO-140: Day 17 tasting verdict — Barebells Chocolate Dough
+
+On Day 17 of his 30-day cut (December 15, 2026), Tushar scored Barebells Chocolate Dough 9.6/10, liking its classic, chocolatey flavor. It entered his cut-series Barebells leaderboard in fourth place, between Brownie Batter (9.7) and the two flavors tied at 9.5.
+
+### BIO-141: Turkey bacon and Velveeta egg muffins with chili crisp
+
+Extending BIO-134, Tushar bakes his batch turkey bacon and Velveeta egg muffins in a 12-cup Caraway muffin pan using a blended cottage cheese and Egg Beaters base, whole eggs, and chopped turkey bacon. He serves them with chili crisp (Day 14 and Day 15 cut recaps document three muffins with Lao Gan Ma).
+
+### BIO-142: Leftover bone broth rice revived with cilantro and Costco pollo asado
+
+On December 12, 2026, Tushar turned leftover bone broth rice, Costco's fully cooked Soules Foods Chargrilled Pollo Asado, and Del Monte Mexican Style Street Corn into a fast family dinner — noting that stirring in a little partially dried cilantro completely brought the leftover rice back to life. He plated the same three components on divided plates and finished his own plate with a small Tari drizzle.
+
+### BIO-143: Updated default Ninja Creami base and Mocha Brownie Crunch Creami
+
+As of December 16, 2026, Tushar changed his default Ninja Creami base to 1¼ cups fat-free Fairlife ultra-filtered milk, 2½ tbsp monk fruit sweetener, ¼ tsp guar gum, and a pinch of salt. His standalone Mocha Brownie Crunch Creami uses decaf instant coffee in both the pint and a warm mocha fudge topping (sugar-free maple syrup, Dutch cocoa, decaf coffee), with a quarter Prime Bites brownie, one HighKey Original sandwich cookie, and Lily's 55% dark chocolate melted with coconut oil as mix-ins.
+
+### BIO-144: Microwave Protein Pancake Bowl batch-prep POV method
+
+Tushar calls the Microwave Protein Pancake Bowl his "famous high-protein pancake bowl." In his December 16 POV footage, he sets up several glass bowls side by side, mixes the batter directly in each dish, and microwaves and finishes one with a syrup drizzle when ready to eat.
+
+

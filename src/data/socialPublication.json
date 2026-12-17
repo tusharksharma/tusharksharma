@@ -1318,5 +1318,20 @@
     "initialMainPostDate": null,
     "initialMainCreatedAt": "2026-12-15",
     "firstAddedAt": "2026-12-15"
+  },
+  "leftover-rice-pollo-asado": {
+    "initialMainPostDate": null,
+    "initialMainCreatedAt": "2026-12-16",
+    "firstAddedAt": "2026-12-16"
+  },
+  "turkey-bacon-velveeta-egg-muffins": {
+    "initialMainPostDate": null,
+    "initialMainCreatedAt": "2026-12-16",
+    "firstAddedAt": "2026-12-16"
+  },
+  "mocha-brownie-crunch-creami": {
+    "initialMainPostDate": null,
+    "initialMainCreatedAt": "2026-12-16",
+    "firstAddedAt": "2026-12-16"
   }
 }
