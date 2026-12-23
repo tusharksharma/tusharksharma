@@ -1333,5 +1333,10 @@
     "initialMainPostDate": null,
     "initialMainCreatedAt": "2026-12-16",
     "firstAddedAt": "2026-12-16"
+  },
+  "seven-ways-to-keep-the-week-enjoyable": {
+    "initialMainPostDate": "2026-12-25",
+    "initialMainCreatedAt": "2026-12-25",
+    "firstAddedAt": "2026-12-25"
   }
 }
