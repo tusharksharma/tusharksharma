@@ -10,7 +10,7 @@ Short-form content format suggester for The Split Plate (thesplitplate.com). Hoo
 - Tone: funny + educational + relatable.
 - Audience: busy parents wanting quick high-protein family meals, easy meal prep, honest snack reviews.
 - Outcome: hit protein goals, save time, meals the whole family enjoys.
-- Filming: solo, hands-only, no talking on camera, voiceover added later.
+- Filming: solo, no talking on camera, voiceover added later. Faces are welcome. Never crop or hide them, and do not label a script "hands-only".
 
 ## Standing rules
 - Use named formats from the Hook Scout library: Challenge, Educational, Skits, Storytelling, Wait For It.
@@ -44,7 +44,7 @@ Persistent Google Sheet. Saved November 7, 2026. As of December 13, 2026, the sc
 ### Weekly Split Plate format ideas
 - Schedule: Mondays ~8:00 AM America/Los_Angeles (flexible ±15 min), cron `0 8 * * 1`.
 - Prompt: Research what's going viral this past week in the niche across TikTok, Reels, Shorts and X (public X tools + web search). Identify formats blowing up and scroll-stopping hooks with real example links. Map each to a named Hook Scout library format. Read the script library first and follow the format rotation. Deliver 3 full idea cards (format, hook, overview, Hook/middle beats/Payoff as separate Script / Visuals / Alt / Text overlay lines, notes, caption with comment CTA), opening with a 2-3 sentence trend summary. Send the cards and the sheet link in this chat, and save the full details in the script library.
-- **Format rotation:** Same Monday run, about 8:00 AM PT, still 3 ideas. The mix is 1 PROVEN format (one used before, preferring whichever has the best view data) plus 2 NEW formats (never used before). Picks are spread across the 5 categories — Skits, Challenge, Educational, Storytelling, and Wait For It — and lean toward formats that work for hands-only filming and match this week's trends.
+- **Format rotation:** Same Monday run, about 8:00 AM PT, still 3 ideas. The mix is 1 PROVEN format (one used before, preferring whichever has the best view data) plus 2 NEW formats (never used before). Picks are spread across the 5 categories — Skits, Challenge, Educational, Storytelling, and Wait For It — and lean toward formats that work for solo filming with voiceover and match this week's trends.
 - The Format Finder library has 63 formats: 14 Skits, 13 Challenge, 17 Educational, 9 Storytelling, and 10 Wait For It. They're documented in the format research Google Doc. Each card states its format name, its category, and whether it's NEW or PROVEN. The doc's sample hooks are templates. Never present invented anecdotes as real.
 - The Hook Ideas tab gets Format Status (NEW/PROVEN) and Views. Tushar fills in Views by hand so formats can be compared against performance over time.
 - Formats used so far: The Classic Wait For It, Challenging a Claim, Personalifying Relatable Things, 3 Hacks For (X), and Come With Me Vlog (earlier labeled "What We Ate This Week").
