@@ -91,7 +91,7 @@ Each companion should deliver one practical takeaway: an ingredient's role, a me
 - Reuse approved Marcus excerpts where possible, at normal speed. New speech follows exact-script and spending rules.
 - End with: “Watch the full video on YouTube for detailed steps and some fun family stories.” Mention family stories only when the full film actually contains them; otherwise approve wording that names its real additional value.
 - Keep captions synchronized through the complete spoken CTA. Measure the audio file rather than relying on stale metadata.
-- Include a 0.2-second opening cover. Do not add an ending cover flash. Carry the final invitation over relevant moving visuals.
+- Do not add cover frames at the start or end of the video. Deliver the thumbnail as a separate file. Carry the final invitation over relevant moving visuals.
 - Preview all new companion edits. Once the owner says “lgtm,” record the approved version and proceed with the authorized export and QA without asking again for the same edit.
 
 The Caesar pilot's useful angles were “One dressing, three jobs,” “One cook, two plates” and “Change where Caesar goes.” These are examples, not mandatory scripts for future recipes.

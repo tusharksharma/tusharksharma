@@ -10,7 +10,7 @@ Read this **before generating or revising any short-form video cover**. This is 
 - Every new or revised cover must pass through ImageGen for a visibly polished photographic hero **before** deterministic typography is applied. A raw source frame plus a text overlay is a draft, not a finished cover. Preserve the real person's identity and the actual food/product; reject AI changes to facial structure, hands, ingredients, portion size, or scene facts. Save the generated photo, prompt, and original reference in the project. If a generated face does not look like Tushar, regenerate or choose a different real frame; never ship the lookalike.
 - Export each final as a high-quality **sRGB JPG, exactly 1080 x 1920 (9:16)**. Keep the lossless/editable source, source-frame references, and prompt in the video project. Put posting copies in Downloads when surfacing or delivering a video.
 - Name files predictably: `<video-slug>-cover.jpg` and `<video-slug>-cover-gimmicky.jpg` (add `-v2`, `-v3`, etc. only for revisions). Record final cover paths in that video's `VIDEO_INVENTORY` production note; a JPG does not get its own video row.
-- Select the heightened creator-style **bold** cover by default. Keep the clean/editorial alternative. Place the selected thumbnail at **frame 0** of every short, including dinners. Hold it for **0.2 seconds**, rounded to whole frames (6 at 30 fps, 12 at 60 fps). Cut immediately to the moving hook and finish on the closing shot. Keep the standalone cover JPG.
+- Select the heightened creator-style **bold** cover by default. Keep the clean/editorial alternative. Deliver the selected thumbnail as a separate JPG. Never put it inside the video: no opening cover frames and no end cover. Open on the real hook footage and finish on the closing shot. Keep the standalone cover JPG.
 
 ## Visual system
 
@@ -47,7 +47,7 @@ Read this **before generating or revising any short-form video cover**. This is 
 2. Decide the cover's *job* and face/no-face using the rules above. Write a one-line cover brief: `Subject | promise | verified badge (if any) | face decision`.
 3. Use ImageGen on the chosen real frame to produce a visibly polished editorial hero for both clean and creator-style options. Improve lighting, depth, contrast, clarity, and composition as appropriate without changing the actual dish, ingredients, people, products, portions, or setting facts. Do not fake a cheese pull, texture, result, or branded item. Add exact typography after ImageGen so spelling and numbers are deterministic.
 4. Add exact typography, export both JPGs, and inspect each at full size **and** small mobile size. Check safe area, profile crop, person identity, food truth, spelling, numbers, anatomy, color, and 1080 x 1920 dimensions. Compare against the video so the cover does not promise a shot or result the post cannot deliver.
-5. Keep both options available for review and select bold by default. Verify the selected thumbnail in the first decoded frame, count the opening hold at the export frame rate, and confirm the moving-hook handoff and closing shot. Record both cover paths and the encoded opening frame count in `VIDEO_INVENTORY`.
+5. Keep both options available for review and select bold by default. Verify that the first decoded frame is the hook footage, not the thumbnail, and confirm the closing shot. Record both cover paths in `VIDEO_INVENTORY`.
 
 ## Reference covers
 

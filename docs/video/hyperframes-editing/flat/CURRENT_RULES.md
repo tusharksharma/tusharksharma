@@ -16,18 +16,19 @@
 
 - Open every Split Plate HyperFrames edit for review in HyperFrames Studio with `hyperframes preview --background`. Verify the project URL opens the correct timeline and check playback at the changed section, including captions and audio. Lead the review message with the package folder and include the live Studio timeline link before requesting approval. Keep the preview running during review. Include the encoded MP4 as a companion for checking the exact export.
 
-## First-frame thumbnail and package handoff — November 18, 2026
+## Separate thumbnail and package handoff — December 24, 2026
 
-- Place the selected thumbnail at **frame 0** of every short, including dinners. Hold it for **0.2 seconds**, rounded to whole frames (6 at 30 fps, 12 at 60 fps). Cut immediately to the moving hook and finish on the closing shot. Keep the standalone cover JPG.
-- Verify the selected thumbnail in the first decoded frame, count the opening hold at the export frame rate, and confirm the moving-hook handoff and closing shot. Record the frame count in QA.
+On December 24, 2026 Tushar removed the opening thumbnail from every video. Thumbnails are separate files. This replaces the October 24 opening-cover rule and the November 18 first-frame rule, and it wins over any older line that still asks for cover frames in the video. Apply it to new videos and requested revisions; do not rebuild already approved or posted exports.
+
+- Deliver the selected thumbnail as a separate JPG. Never put it inside the video: no opening cover frames and no end cover. Open on the real hook footage and finish on the closing shot. Keep the standalone cover JPG.
+- Verify that the first decoded frame is the hook footage, not the thumbnail, and confirm the closing shot. Record the check in QA.
 - Lead the handoff with the package folder link. Keep user-facing deliverables inside that folder and link to files within it when useful.
 
-## Opening cover and quiet natural sound — October 24, 2026
+## Quiet natural sound — October 24, 2026
 
-Tushar set these two standing overrides on October 24, 2026. Apply them to new shorts and to revisions he requests. Do not rebuild an already approved or posted export to apply them. Cover truthfulness, likeness, palette, copy, safe area, both JPG options, and the rest of `SPLITPLATE_THUMBNAIL_PLAYBOOK.md` still apply. This section wins when the Covers and Sound sections below disagree, and when an older playbook, production rule, reviewer note, series note, or QA line still describes an end tail or a louder bed.
+Tushar set this standing override on October 24, 2026. Apply it to new shorts and to revisions he requests. Do not rebuild an already approved or posted export to apply it. Cover truthfulness, likeness, palette, copy, safe area, both JPG options, and the rest of `SPLITPLATE_THUMBNAIL_PLAYBOOK.md` still apply. This section wins when the Covers and Sound sections below disagree, and when an older playbook, production rule, reviewer note, series note, or QA line still describes an end tail or a louder bed.
 
-- **Opening cover.** Every short starts with the gimmicky/bold thumbnail cover for **0.2 seconds** (six frames at 30fps) at the very beginning. Keep the start and end on whole frames. At another output frame rate, use the whole-frame count nearest 0.2 seconds. Keep the standalone JPG. The moving food hook follows immediately and is underway within the first second; the still precedes that hook and does not replace it. Verify the encoded opening duration and frame count. Do not also append a cover at the end.
-- The October 10 end-tail examples are historical. Count the opening thumbnail within any compact-cut runtime limit.
+- The October 10 end-tail and October 24 opening-cover examples are historical. Follow the separate-thumbnail rule above.
 - **Natural sound and music.** Keep the clips' original/natural sound very low, about **-22 dB** and well under Marcus, because the footage often includes kids' noise. Keep music beds very light under Marcus so the voiceover dominates. Briefly lift a genuine sensory sound only when it is not kids' noise, and only at its action time. Do not fabricate a texture or a reaction with sound effects. Judge the decoded mix, not the fader label. Earlier guidance to elevate kitchen sounds, and the roughly 10% linear-gain music starting point, do not authorize raising kids' noise or a bed that competes with Marcus.
 
 ## Minimal text backgrounds — October 18, 2026
@@ -59,8 +60,8 @@ Updated October 14, 2026. Apply these explicit user preferences when older refer
 - Footage-led pacing, explicit October 12 direction: map the approved story to what is actually visible, then let the natural Marcus take and readable action beats determine runtime. Do not stretch a short read to fill a guessed 35–40 seconds, add silence or invent biography to pad a cut. Add only useful, truthful frame-relevant explanation; shorten the picture when the story is already complete. Format caps remain limits, not lengths to fill.
 - For relevant emotional connection, consult `PERSONAL_LIFE_STORY_RULES.md` and Tushar’s linked biography. Use one supported personal thread that explains a visible choice. Do not automatically insert life history, draft quotes, old schedules or unconfirmed child reactions.
 
-- For upcoming short Creami and comparable compact recipe/review cuts, target a maximum of about 20 seconds including the cover. This is not a blanket limit for informational videos or long-form YouTube.
-- After the October 24 0.2-second opening cover, lead with a real moving food payoff: cheese scoop/pull, spoon drag, pour, or another visible sensory event. Voice or a title alone is not the hero.
+- For upcoming short Creami and comparable compact recipe/review cuts, target a maximum of about 20 seconds. This is not a blanket limit for informational videos or long-form YouTube.
+- From the first frame, lead with a real moving food payoff: cheese scoop/pull, spoon drag, pour, or another visible sensory event. Voice or a title alone is not the hero.
 - When using three assembly stages, show concrete Base, Mix-in and Topping ingredients for about 1.5 seconds each. Keep the method readable and Marcus aligned to the action; do not introduce unexplained silence just to extend text reading time.
 - Use expressive Marcus ElevenLabs `eleven_v4` with an appropriate emotional arc, speech-synced readable captions and one useful primary closing action. Choose a question, save or share invitation to fit the story rather than requiring a question every time. Keep exact amounts and complete instructions in the posting recipe.
 - Remove week/episode numbering from current short-form audience-facing copy. Use natural wording such as “this week” when appropriate. Older numbered examples are references, not permission to restore numbering.
@@ -75,8 +76,8 @@ Updated October 14, 2026. Apply these explicit user preferences when older refer
 
 - Select bold by default. Use a visibly polished, truthful ImageGen photographic hero. Already approved ImageGen-polished assets can be reused; a raw still plus text does not meet the polish requirement.
 - A creator-style cover should be heightened and studio-like. Use a genuine same-person reference and an appropriate expressive face when it earns the cover; do not synthesize a lookalike. Obtain likeness approval when an expression is changed.
-- Keep a standalone cover JPG. Follow the first-frame thumbnail rule above for every new short and requested revision.
-- Verify the selected thumbnail in the first decoded frame, count the opening hold at the export frame rate, and confirm the moving-hook handoff and closing shot. Apply the rule to new edits and requested revisions.
+- Keep a standalone cover JPG. Follow the separate-thumbnail rule above for every new short and requested revision.
+- Verify that the first decoded frame is the hook footage, not the thumbnail, and confirm the closing shot. Apply the rule to new edits and requested revisions.
 
 ## Sound
 

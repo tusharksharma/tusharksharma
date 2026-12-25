@@ -35,7 +35,7 @@ Use [the prompt template](references/imagegen-prompts.md). Keep dish, portions, 
 - YouTube main: separate **16:9** composition, normally 1920×1080 working export; follow the uploader's current accepted file constraints. Do not stretch a portrait into landscape.
 - Warm-black `#15120F`, cream `#FFFAF0`, lime `#D8F36A`, optional coral `#EF593F` for type/accent. Preserve natural skin and food color. Bold compact sans-serif uppercase headline is appropriate; this does not affect lowercase Marcus narration rules.
 - Prefer one clear hero over collages, floating ingredients, fake packaging or excessive stickers. Correct generated spelling/alignment with deterministic typography when needed.
-- Save versioned images in the active project, preserving approved originals and standalone JPGs. Baking cover frames into MP4 belongs to the editor and approved package, not this skill.
+- Save versioned images in the active project, preserving approved originals and standalone JPGs. Never bake a cover into the MP4; thumbnails are separate files.
 
 ## Review and handoff
 
