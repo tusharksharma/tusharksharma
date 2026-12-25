@@ -8,7 +8,7 @@ Formerly Social Media Content Editor. This backup path stays `grokbot/social-med
 
 ## Standing rules
 
-- **Opening cover:** every short opens on the gimmicky/bold cover for 0.2s (six frames at 30fps). There is no end tail. Don't retrofit exports that are already approved.
+- **Thumbnail:** it is a separate file, never part of the video. No cover frames at the start or end. Open on the real hook footage. Don't retrofit exports that are already approved.
 - **Audio levels:**
   - Original clip sound sits at about -22 dB, because of kids' noise.
   - Music is a very light ElevenLabs bed under the voiceover.

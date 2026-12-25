@@ -22,7 +22,7 @@ Performance sheet: `Split Plate — Video Performance` at `https://docs.google.c
 - **Split Cook Method™ logo cue:** When narration says “Split Cook Method” (or an unnarrated edit introduces that exact method), show the approved transparent logo from `/Users/tusharsharma/Documents/New project/video-edits/hyperframes-components/split-cook-method-logo.svg` timed to the phrase. Animate one controlled bounce, then clear it; do not use it as a bumper, permanent watermark, or substitute for showing the two plates. Keep the mark in the established warm-black/lime/coral palette and within the mobile safe area.
 - For dinner recipes, show the adult plate and kid plate early when footage exists.
 - A single adult plate can be the payoff, but the split adult/kid composition is the stronger brand hook.
-- Create both clean and bold 1080×1920 cover options for the main dinner video. If Tushar requests another publishable cut, give it its own cover options. Follow the first-frame and standalone JPG requirements in CURRENT_RULES.
+- Create both clean and bold 1080×1920 cover options for the main dinner video. If Tushar requests another publishable cut, give it its own cover options. Follow the separate-thumbnail requirement in CURRENT_RULES.
 - Use practical parent language: weeknight hack, busy parents, one pan, one cook, kid-friendly version.
 - Core origin story: the user cooked separately for kids for about 6 years. Kids ate around 5:30 pm, adults ate around 8 pm after bedtime, and dinner meant up to 3 hours in the kitchen. When the kids reached roughly 3 and 6, the family bought a new dining table and intentionally moved toward eating together with one cook and two plate styles.
 - Split-plate philosophy: kids are not given keto/fat-free macro substitutes by default. Kids should generally get normal growing-years food; their adjustments are usually deconstructed plates, less spice, smaller portions, normal tortillas/bagels/cheese, or simpler sauce.
@@ -146,7 +146,7 @@ Before preview approval, check all seven against the actual timeline. In no-Marc
 ## TikTok Cover And Thumbnail Deliverable
 
 - Follow `SPLITPLATE_THUMBNAIL_PLAYBOOK.md` for both clean and creator-style 1080x1920 JPG options, factual image finishing, exact typography, face/no-face choice, delivery, and inventory recording.
-- Place the selected thumbnail at **frame 0** of every short, including dinners. Hold it for **0.2 seconds**, rounded to whole frames (6 at 30 fps, 12 at 60 fps). Cut immediately to the moving hook and finish on the closing shot. Keep the standalone JPG in the delivery folder for manual cover uploads.
+- Deliver the selected thumbnail as a separate JPG. Never put it inside the video: no opening cover frames and no end cover. Open on the real hook footage and finish on the closing shot. Keep the standalone JPG in the delivery folder for manual cover uploads.
 
 ## Text Overlays
 

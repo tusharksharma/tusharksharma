@@ -8,7 +8,7 @@ For landscape long-form YouTube videos, also read `SPLITPLATE_YOUTUBE_VIDEO_RULE
 
 For every short-form video package, read `SPLITPLATE_THUMBNAIL_PLAYBOOK.md` before creating covers. It is authoritative for palette, face/no-face decisions, truthful ImageGen use, clean and creator-style options, and cover QA.
 
-**Thumbnail placement.** Place the selected thumbnail at **frame 0** of every short, including dinners. Hold it for **0.2 seconds**, rounded to whole frames (6 at 30 fps, 12 at 60 fps). Cut immediately to the moving hook and finish on the closing shot. Keep the standalone cover JPG. Verify the selected thumbnail in the first decoded frame, count the opening hold at the export frame rate, and confirm the moving-hook handoff and closing shot.
+**Thumbnail placement.** Deliver the selected thumbnail as a separate JPG. Never put it inside the video: no opening cover frames and no end cover. Open on the real hook footage and finish on the closing shot. Keep the standalone cover JPG. Verify that the first decoded frame is the hook footage, not the thumbnail, and confirm the closing shot.
 
 ## Audience Target And Organic Discovery
 

@@ -21,7 +21,7 @@ Performance sheet: `Split Plate — Video Performance` at `https://docs.google.c
 - Dinner videos should sell the "One Cook, Two Plates" system, not just the food.
 - For dinner recipes, show the adult plate and kid plate early when footage exists.
 - A single adult plate can be the payoff, but the split adult/kid composition is the stronger brand hook.
-- Create both clean and bold 1080×1920 cover options for the main dinner video. If Tushar requests another publishable cut, give it its own cover options. Follow the first-frame and standalone JPG requirements in CURRENT_RULES.
+- Create both clean and bold 1080×1920 cover options for the main dinner video. If Tushar requests another publishable cut, give it its own cover options. Follow the separate-thumbnail requirement in CURRENT_RULES.
 - Use practical parent language: weeknight hack, busy parents, one pan, one cook, kid-friendly version.
 - Core origin story: the user cooked separately for kids for about 6 years. Kids ate around 5:30 pm, adults ate around 8 pm after bedtime, and dinner meant up to 3 hours in the kitchen. When the kids reached roughly 3 and 6, the family bought a new dining table and intentionally moved toward eating together with one cook and two plate styles.
 - Split-plate philosophy: kids are not given keto/fat-free macro substitutes by default. Kids should generally get normal growing-years food; their adjustments are usually deconstructed plates, less spice, smaller portions, normal tortillas/bagels/cheese, or simpler sauce.
@@ -132,7 +132,7 @@ Performance sheet: `Split Plate — Video Performance` at `https://docs.google.c
 ## TikTok Cover And Thumbnail Deliverable
 
 - Follow `SPLITPLATE_THUMBNAIL_PLAYBOOK.md` for both clean and creator-style 1080x1920 JPG options, factual image finishing, exact typography, face/no-face choice, delivery, and inventory recording.
-- Bake the approved cover into frame 0 only when the approved package calls for it; do not hold the still over the moving hook. Standalone manual-upload dinner covers are not baked by default.
+- Never bake a cover into the video. Deliver covers as separate files for manual upload.
 
 ## Text Overlays
 
