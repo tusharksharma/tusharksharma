@@ -19,6 +19,17 @@ On the pilot's 8 GB Windows machine, constrained filter threading reduced resour
 
 Use full decode plus meaningful picture/audio sampling. Compare the selected review and assembled master durations, caption endpoints and chapter transitions; concatenation/container rounding can introduce small timing differences. Reuse the approved audio when the script is unchanged and record provider credits independently from local export work.
 
+## Time the cut to the recorded voice
+
+Use an estimate for the rough cut, then build the final timeline from the recorded voice at normal speed. A script's word count is a planning estimate. The first 1,206-word Sheet Pan Chicken Fajitas read ran about six minutes at 1×. Six approved inserts covered useful details already supported by the recipe and footage. The existing takes and reference excerpts were reused.
+
+1. Inspect the footage in motion and build the recipe action map in filmed order. After recording, align the actual words or phrases with their source clips. Keep a simple checkable record of timeline time, spoken phrase, visible action, and source file plus in/out. Use the named action as the cut point when it changes. Hold the natural shot through sentence pauses when the action continues.
+2. If a line conflicts with the footage, adjust the shot or move the read when the recipe order and meaning still work. Record a targeted pickup under the current episode's authorization when the wording must change. Reuse usable approved takes. Illustrate an unfilmed step clearly and briefly using the verified recipe, then return to the next filmed action.
+3. Watch the encoded opening with sound through the first two minutes, including the hook and the first sustained cooking sequence. Check the rest of the film against the same action map, with moving playback at the major actions, joins, handoffs, payoff, and ending. A transcript, contact sheet or matching stream duration supplements that playback check. Recheck the edited area and adjacent joins after every timing change.
+4. Rebuild captions, chapters, graphics and affected promos from the locked timing. Inspect the rendered promo captions on screen, including the spoken YouTube invitation. Measure final runtime and narrated gaps, and verify the encoded main and companions before updating review links and posting copy.
+
+The Red Chicken Enchiladas correction followed the actual paste, broth and seasoning sequence. The editor replaced the sauce read, reused seven usable takes, and labeled the unfilmed sauce steps with recipe illustrations. Tushar approved the corrected first two minutes and subsequently approved the completed package. The reusable lesson is to verify the actual phrase-to-picture match before review.
+
 ## Complete YouTube package
 
 Prepare a short viewer-led title, matching landscape thumbnail, ready-to-paste description, camera/POV context, version-specific chapters starting at 00:00, English captions, a single primary comment question, tags and an end-screen plan. Add real external timestamp URLs after the platform assigns a video ID. Do not invent recipe-page URLs, affiliate relationships, quantities or nutrition claims.

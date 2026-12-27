@@ -23,13 +23,13 @@ Read [Intro, music and subscriber treatment](../../../docs/video/intro-music-and
 
 Locate the current `tusharksharma/tusharksharma` checkout. Read its `AGENTS.md`, `docs/content-growth-plan.md`, `docs/splitplate-ideologies.md`, and `docs/video/hyperframes-editing/README.md`. Paths here are repository-relative. Use the source snapshot's `SPLITPLATE_YOUTUBE_VIDEO_RULES.md` for long-form structure, reuse, provenance and delivery, and `CURRENT_RULES.md` for current picture, audio and factual corrections. Explicit task direction overrides historical resolution and grade defaults.
 
-Long form has its own viewing context. Do not inherit a short-form duration ceiling, fixed assembly-card holds, zero-overlap policy across formats, compulsory short companion packages or a cover flash at the end. Preserve applicable recipe truth and narrative approvals. Read the complete cover playbook before making a thumbnail; author a separate landscape YouTube thumbnail that matches the film.
+Long form has its own viewing context. Do not inherit a short-form duration ceiling, fixed assembly-card holds, zero-overlap policy across formats or a cover flash at the end. Preserve applicable recipe truth and narrative approvals. Read the complete cover playbook before making a thumbnail; author a separate landscape YouTube thumbnail that matches the film.
 
 For an actual HyperFrames project, read `FRAMEWORK__hyperframes__SKILL.md`, resume its recorded state, and load the selected workflow/domains. Flat instruction documents do not include executable scripts or installed media tools. Verify the actual available runtime before choosing a build path. The broader `splitplate-video-production` skill supplies factual source and analysis guidance.
 
 ## Picture first, narration against it
 
-For future long-form edits, follow [Reference cutaways and source audio](references/reference-cutaways-and-source-audio.md). Plan at least four distinct, relevant references throughout the edit and use suitable source sounds at several of those beats.
+For future long-form edits, follow [Reference cutaways and source audio](references/reference-cutaways-and-source-audio.md). Plan at least four distinct, relevant references per film. Research fresh sources for each episode, use suitable source sound at several beats, and give each insert room for its setup and payoff.
 
 Confirmed October 31, 2026: recipe narration is the main thread. Explain the visible ingredient/action, source-backed quantity or method, and useful checkpoint as the cook happens. Personal stories fill genuine process/waiting gaps only after the important recipe action is explained; do not run a life-story read over un-narrated measuring, blending, spins, mix-ins or finishing. Build the chronological recipe/action map first, then fit short relevant stories into its remaining space. Never announce a completed mix-in or texture result before that step has happened on screen. Audit every main recipe action against its actual narration before offering a preview. The minimum runtime does not justify making the film story-led or padding active cooking with unrelated anecdotes.
 
@@ -43,6 +43,8 @@ Confirmed October 25, 2026, second Creami correction: let the actual cook lead. 
 6. Present the exact script, emotional arc and closing action before paid voice generation. Carry forward explicit approval for unchanged text. Keep unconfirmed claims out of the approved read; do not substitute a fictional story merely to fill the voice track.
 
 Confirmed October 25, 2026, after the continuous Creami review: tighten only after the picture and narration match. Ripple out unwanted unvoiced gaps while preserving each approved voice excerpt against its correct source action; do not close gaps by sliding speech onto a different step. Keep intentional kitchen-sound moments when they serve the brief. Recheck action matches after every timing change.
+
+Lock picture and captions to the recorded read using the [recorded-voice workflow](references/export-and-publishing.md#time-the-cut-to-the-recorded-voice). Use actual word or phrase timestamps to match the named action, ingredient or result to visible footage. Keep continuous shots when the action continues. Use a brief, labeled recipe illustration when a required step is absent from the source. Review the encoded opening with sound through the first two minutes, then check the remaining cooking and story beats through the ending. Retime and recheck any companion promos that use changed footage or narration.
 
 ## Viewer engagement
 
@@ -60,7 +62,7 @@ For future films, read [Long-form engagement](references/long-form-engagement.md
 
 Before future paid Marcus narration, read the checkout’s `docs/video/marcus-pronunciation.md`. Check food-name pronunciation against Tushar’s speech, including basmati; do not silently default to Americanized Indian food names. Keep verified model-specific pronunciation controls in the private generation record. This future-recording rule does not regenerate approved takes.
 
-For Tushar's personal films, Marcus is the delivery voice and Tushar is the storyteller. Write in Tushar's first person, tied to what he is doing and the confirmed life context behind the decision. Do not turn Marcus into a separate host describing Tushar from outside the scene.
+For Tushar's personal films, use the episode's approved delivery voice. Tushar remains the storyteller, including when Marcus reads the script. Write in Tushar's first person, tied to what he is doing and the confirmed life context behind the decision. Do not turn Marcus into a separate host describing Tushar from outside the scene.
 
 Use a supplied personal reference selectively: one main thread and a few details that explain a choice, connect an action or establish relevant stakes. Respect its CONFIRMED, HISTORICAL, INTERPRETATION and DRAFT labels when present. Historical schedules are not today's itinerary; proposed reflections are not recorded memories. Avoid a biography at the opening, invented family dialogue or a generic busy-parent monologue. Keep the private source reference outside the public repo; save a short source/evidence audit with the project and obtain review for newly written personal statements.
 
@@ -71,6 +73,8 @@ If the user requests a comparison, test a short representative section before pa
 Establish the spending cap for the current stage. Approval of a sample cap does not authorize spending that amount again or generating the whole film. Save approved text, audio, alignment, model/settings, request ID and safe billing evidence. Record retries and discarded takes. Compare pre/post account usage once settled and reconcile any returned request cost; a lagging counter is not proof that generation was free. Separate actual provider usage from character estimates and disclose concurrent account activity when relevant.
 
 ## Color and export
+
+Confirmed December 12, 2026. Match the original camera colors across food, skin and kitchen neutrals in the edit and finished master. Keep native 4K quality when the source supports it. Compare matching source and export frames in the same color-managed viewer and check the actual HDR master in HDR where available. Label any SDR viewing copy so its appearance is understood in context.
 
 Preserve natural food and skin color. Inspect source transfer/primaries/bit depth before deciding output. Never turn SDR into HDR by retagging or claim that conversion restores uncaptured highlights. When the user requests HDR-compatible delivery from SDR, apply a deliberate technical transform and label provenance as SDR-derived. When native HDR exists, preserve it through a verified pipeline.
 
@@ -104,7 +108,7 @@ Save reviewer feedback against the exact version and timestamps. Classify decisi
 
 Confirmed October 18: use the weekly Monday/Wednesday release and film-relative promo cadence in references/post-publication-promotion.md. Long-form time is 5 p.m. Pacific; ordinary promo time is noon, with Wednesday-film Saturday promo at 5 p.m. Read the reference before calendar work.
 
-Confirmed October 18: build and review the three-promo release package alongside the main film, before publication, using the promotion reference. A scheduled main with unbuilt promos is an incomplete release package. Post-publication follow-up distributes prepared assets and verifies outcomes.
+Confirmed December 13, 2026. Build and verify the complete [release package](references/post-publication-promotion.md#complete-delivery-by-default--december-13-2026) during the same production cycle. Deliver the main master, chapters, captions, standalone thumbnail options, three distinct finished vertical promos with covers and captions, Story link card, and posting copy together in one local folder. Each promo ends with the spoken YouTube invitation. A main-film approval moves the job through any remaining package work. Follow a narrower scope when explicitly requested.
 
 For future verified XTRA Atto POV footage, follow the [Atto POV camera-labeling rule](../../../docs/video/SPLITPLATE_THUMBNAIL_PLAYBOOK.md#atto-pov-camera-labeling--october-22-2026): prominent **POV • XTRA ATTO** thumbnail badge and explicit camera/POV description context. Do not label non-POV films or retrofit approved assets without a request.
 
