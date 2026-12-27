@@ -1378,5 +1378,10 @@
     "initialMainPostDate": null,
     "initialMainCreatedAt": "2026-12-25",
     "firstAddedAt": "2026-12-26"
+  },
+  "seven-notes-for-a-normal-week": {
+    "initialMainPostDate": "2027-01-01",
+    "initialMainCreatedAt": "2027-01-01",
+    "firstAddedAt": "2027-01-01"
   }
 }
