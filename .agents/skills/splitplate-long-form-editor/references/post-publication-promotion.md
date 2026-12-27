@@ -2,6 +2,10 @@
 
 Confirmed by Tushar on October 12, 2026. Build the promotion package alongside each long-form edit, then distribute it after the authorized YouTube publication as part of the same job. Do not wait for a separate request to prepare and distribute the package. This is an event-driven production rule, not a timer or proof of unattended account access. Rules-only work and unpublished edits do not trigger posting.
 
+## Complete delivery by default — December 13, 2026
+
+Every long-form production includes the master, the main YouTube thumbnail options, and three distinct fully rendered vertical promo videos. Bundle the promo covers, caption files, Story link card, platform copy, and film-relative rollout in the same local release folder. Put all three promos and the artwork in review alongside the main film. A main-film approval moves production through any remaining package work. Complete package delivery before any authorized rollout.
+
 ## Destinations
 
 - YouTube: publish or schedule genuine Shorts with the matching full film attached as Related video. Shorts are welcome on the channel.

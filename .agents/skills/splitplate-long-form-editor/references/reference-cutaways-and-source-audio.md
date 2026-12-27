@@ -1,6 +1,6 @@
 # Reference cutaways and source audio
 
-Confirmed by Tushar on December 8, 2026, after approving the Mac Brûlée review. Applies to future Split Plate long-form edits, including themed infographic episodes. For companion shorts, use the same editing technique where the short has room.
+Tushar confirmed the reference and source-audio direction after Mac Brûlée on December 8, 2026. After reviewing Sheet Pan Chicken Fajitas on December 13, he asked for more actual outside clips and approved a cut that gave them more time to play. Apply this to future Split Plate long-form edits, including themed infographic episodes. Use the same technique in companion shorts where there is room.
 
 ## Plan at least four references
 
@@ -8,7 +8,16 @@ Build **at least four distinct references** into each full-length edit. Spread t
 
 A reference can be a relevant movie or meme excerpt, a recognizable audio-only cue, or an original animation that clearly invokes a specific reference. Count a picture and its sound as one beat. Count a repeated callback once. Routine recipe labels, subscriber graphics, countdowns and generic effects can help pacing alongside the four references.
 
-Build each beat around a clear connection. Set up the comparison, joke, or feeling in the cooking footage or narration. Let the insert land, then return to the same action or thought. Search for usable clips and sounds during the edit. If the obvious clip is unavailable or fails in context, find another fitting source or make an original animated reference. Use recipe infographics, cutaways to a more revealing angle, and real kitchen sound between reference beats to keep similar-looking preparation sequences moving.
+Review the rough cut for stretches that look similar in motion, such as slicing several portions, tossing two bowls or loading a pan. Find and edit source clips or audio that connect to a real action or spoken thought in those stretches. A movie scene, recognizable reaction clip or archival recording can give the viewer a change of pace. Use original animation and recipe infographics where they can make a reference or technique clearer.
+
+Research new references for each episode. Check recent films for repeated source clips and recognizable sound cues. Reuse a familiar excerpt when it earns its place as a specific callback. Choose a fresh source when the only reason to use a clip is convenience.
+
+## Let the beat play
+
+- Find the point where viewers recognize the reference, the action or line that makes it funny, and the moment the joke resolves. Trim around those points at normal speed. Use the longer source handles when a quick flash cuts off the delivery.
+- A single reaction or sound cue may land quickly. Give clips with their own setup and payoff room to play, often about five to eight seconds when the action earns it. Use the fajita timings as examples and judge each clip in context.
+- Use a full-frame cutaway between actions or in the repeated part of a prep shot. When the hands are showing something useful, keep the cooking visible and place the source clip beside it or in an inset. Return to the same cooking action or thought as soon as the payoff lands.
+- A brief sound can land inside a longer picture beat. Establish what is about to happen, sync the cue to the action, then let the reaction register before moving on.
 
 ## Use sound from the selected media
 
@@ -16,10 +25,20 @@ Audition the source audio for each candidate. Keep a recognizable line, reaction
 
 Use the excerpt's own audio where the usage basis covers it. Verify picture and sound separately if the clip contains third-party music or dialogue. Record the source link, usage basis, source time range and selected cue. Use a suitable alternative when audio rights are unclear. Keep borrowed dialogue or soundtrack cues tied to the reference.
 
-Give a useful sound cue room between words, or duck it under the narration when both remain clear. Match loudness to the scene and ease back into kitchen ambience. Preserve the actual synchronized sound of chops, sizzles, pours, crust cracks and genuine family reactions. Position reference sound as a comic or editorial aside, where it is clear which sounds came from the cook.
+Give a useful sound cue room between words, or duck it under the narration when both remain clear. Match loudness to the scene and ease back into kitchen ambience. Preserve the actual synchronized sound of chops, sizzles, pours, crust cracks and genuine family reactions. Position reference sound as a comic or editorial aside so viewers can distinguish it from the recorded cooking. Let a genuine cooking payoff, such as a crust crack or rack lift, play with its synchronized sound when that sound carries the reveal.
 
 ## Check the edit
 
-In the beat plan, log each reference's trigger, source and usage basis, source in/out, timeline time, audio choice and return point. Use the normal preview to check all four or more in motion with sound. Verify the encoded transitions and speech clarity. Keep the only clear view of an essential ingredient, temperature, texture check or family verdict visible, using a small inset or a pause between actions when needed.
+In the beat plan, log each reference’s trigger, source and usage basis, picture and audio trims, timeline placement, and return point. Play each insert with its lead-in and return at normal speed and with sound. Check that the setup registers, the cut holds through the payoff, and the narration and important cooking action remain clear. Check the encoded joins and audio mix during export review.
 
-Mac Brûlée showed two approaches. An original *Ocean’s Eleven*–style heist briefing built anticipation for the genuine spoon tap. A brief Buster Keaton spaghetti gag from *The Cook* played beside the plating. The new direction is to spread more of these references through future edits and let suitable source audio play with them. [The Cook source](https://commons.wikimedia.org/wiki/File:The_Cook_(clip,_1918).webm)
+Mac Brûlée showed two approaches. An original *Ocean’s Eleven*–style heist briefing built anticipation for the genuine spoon tap. A brief Buster Keaton spaghetti gag from *The Cook* played beside the plating. [The Cook source](https://commons.wikimedia.org/wiki/File:The_Cook_(clip,_1918).webm)
+
+
+## Sheet Pan Chicken Fajitas examples
+
+| Cooking moment | Approved treatment |
+| --- | --- |
+| Slicing chicken evenly | About 7 seconds from *Big Buck Bunny* for the preparation and war-paint close-up, then a cut back to the knife. |
+| Covering the chicken bowls | About 6 seconds from *Duck and Cover* so Bert has time to see what is coming and tuck into his shell, with the original jingle beside the real bowl. |
+| Prepping peppers and onions | 8 seconds from *Popeye the Sailor Meets Sindbad the Sailor* so the spinach gag plays through, with the peppers and hands visible alongside it. |
+| Portioning the jalapeños | A return to Bunny for a short reaction, with the Wilhelm scream timed to the tongs and the jar still visible. |
