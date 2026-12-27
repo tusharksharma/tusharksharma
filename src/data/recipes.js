@@ -30357,6 +30357,337 @@ const recipes = [
       "Video ready package: Chili Onion Chicken Thighs (Dec 17–18, 2026). Video: Chili-Onion-Chicken-Thighs-4K-HDR.mp4.",
       "Skillet variation of Outlaw BBQ Grilled Thighs + Smashed Potatoes; hero and Step 1 AI-polished, Step 2 4K-graded from Cover-Source.jpg."
     ]
+  },
+  {
+    "id": 96,
+    "status": "live",
+    "slug": "chicken-parm-meatball-donuts",
+    "proteinAnchor": "chicken",
+    "mealType": "dinner",
+    "flavorDirection": "italian-american-wildcard",
+    "splitFriendly": "full",
+    "title": "Chicken Parm Meatball Donuts",
+    "category": "Family Dinner",
+    "pillar": "Protein Meals",
+    "tags": [
+      "chicken",
+      "meatballs",
+      "chicken-parm",
+      "donuts-for-dinner",
+      "marinara",
+      "mole",
+      "hot-honey",
+      "alfredo",
+      "high-protein",
+      "family-dinner",
+      "split-plate"
+    ],
+    "time": "65 min",
+    "servings": 8,
+    "protein": 40,
+    "calories": 400,
+    "image": "/images/chicken-parm-meatball-donuts/hero-polished.webp",
+    "imagePosition": "center 48%",
+    "prepImage": "/images/chicken-parm-meatball-donuts/step-4-four-finishes.webp",
+    "prepImageCaption": "Baked chicken parm rings finished four ways to look like a real donut box: warm Alfredo ('cream cheese'), hot honey ('glazed'), reduced marinara ('jelly'), and Doña María mole ('chocolate').",
+    "video": "/videos/chicken-parm-meatball-donuts/1-The-Meatball-Donut-Box.mp4",
+    "videoVariants": [
+      {
+        "label": "Chicken Parm Donuts Recipe Cut (44s)",
+        "src": "/videos/chicken-parm-meatball-donuts/2-Chicken-Parm-Donuts-Recipe.mp4"
+      }
+    ],
+    "videoPoster": "/images/chicken-parm-meatball-donuts/hero-polished.webp",
+    "role": "A playful high-protein wildcard split-plate dinner: baked 93/7 ground chicken parmesan rings shaped like donuts and finished four ways — Alfredo ('frosted cream cheese'), Mike's Hot Honey ('glazed'), reduced marinara ('jelly'), and Doña María mole ('chocolate') — ~400 calories and ~40g protein for an adult two-donut combo (1 hot honey + 1 mole)",
+    "makeThisWhen": "You want a high-protein chicken parm family dinner that makes the whole table look twice — opening a donut box filled with four savory chicken-meatball finishes split cleanly between adults and kids.",
+    "hook": "They look like a box of frosted donuts. They're chicken parm — baked 93/7 chicken parmesan rings glazed four ways (Alfredo, hot honey, reduced marinara, and mole) hitting ~400 calories and ~40g protein for two adult donuts.",
+    "description": "Baked ground chicken parmesan rings dressed up like a real bakery donut box: Alfredo for the frosted cream cheese look, Mike's Hot Honey for the classic glaze, reduced or thick marinara for jelly, and rich Doña María mole for chocolate. One batch makes 16 rings (about 100 g raw each) — adults plate one hot honey and one mole donut (~400 cal / ~40g P before sides, or ~483 cal / ~42g P with marinara dip and lemon-dressed arugula, or pair with mozzarella sticks as filmed), while kids get mild Alfredo and marinara halves with mozzarella sticks or brioche slider rolls and marinara for dipping.",
+    "ingredients": [
+      "--- CHICKEN PARM DONUT MIX (MAKES 16 RINGS) ---",
+      "1,361 g (3 lb) 93/7 ground chicken",
+      "150 g (3 large) eggs, weighed without shells",
+      "60 g corn flakes, finely crushed",
+      "60 g (3/4 cup) Trader Joe's grated Parmesan",
+      "9 g (1 tbsp) garlic powder + 3 g (1 tbsp) dried Italian seasoning + ~6 g (1 tsp) salt + pinch black pepper (or Dan-O's SPG Tri-O + Spiceology Greek Freak as filmed)",
+      "~12 g avocado oil spray, light mist for wire racks and ring tops",
+      "--- FOUR DONUT FINISHES (4 DONUTS EACH) ---",
+      "Frosted cream cheese look: warm Alfredo sauce, brushed on",
+      "Glazed look: 32 g (~5 tsp) Mike's Hot Honey, warmed 5–10 sec + chili flakes to taste",
+      "Jelly look: 120 g Kirkland Organic Marinara, simmered to ~60 g and blended smooth (or use a thick marinara)",
+      "Chocolate look: 32 g Doña María mole paste (contains peanuts, sesame, and wheat) + 32 g hot Kirkland bone broth + 4 g toasted sesame seeds",
+      "--- ADULT & KID PLATE SIDES ---",
+      "Adult sides: 60 g (1/4 cup) marinara for dipping + 35 g arugula dressed with 1 tsp olive oil & 1 tsp lemon juice (or mozzarella sticks as filmed)",
+      "Kid sides: 1 Marketside Brioche Slider Roll (or mozzarella sticks as filmed) + 2 tbsp marinara for dipping"
+    ],
+    "executionRules": [
+      "Heat the oven to 425°F, set two wire racks over foil-lined sheet pans, spray the racks generously, and cut 16 parchment squares.",
+      "Whisk the eggs, finely crushed corn flakes, grated Parmesan, and seasonings into a paste first, then fold in the 93/7 ground chicken just until combined (soft and tacky is normal).",
+      "Portion 100 g per ring (16 total), shape into 3¼-inch rings leveled to 3/4 inch thick, and punch a generous 1¼-inch center hole (the chicken puffs inward as it bakes — use a ring cutter or press by hand with a small clear cup).",
+      "Freeze the shaped rings 15 minutes until firm so they hold clean donut edges, transfer onto the oiled wire racks, mist the tops lightly with avocado oil, and bake 13–17 minutes at 425°F (rotating pans halfway; start checking at 12 min) until centers probe 165°F. Rest 2 minutes.",
+      "Brush or dip hot rings into the four finishes (Alfredo, warmed hot honey, reduced/thick marinara, and mole + bone broth). Keep hot honey, chili flakes, and mole (contains peanuts & sesame) strictly on adult plates."
+    ],
+    "troubleshooting": [
+      {
+        "problem": "Donut holes close up in the oven",
+        "fix": "Punch a generous 1¼-inch center hole and chill/freeze the formed rings 15 minutes before baking — the rings keep wide open holes through baking."
+      },
+      {
+        "problem": "Chicken rings stick to the wire rack",
+        "fix": "Spray the wire racks generously before flipping the chilled rings on, rest 2 minutes out of the oven, and ease underneath with a thin offset spatula."
+      }
+    ],
+    "splitCook": {
+      "adult": {
+        "label": "Adult Plate — 1 Hot Honey + 1 Mole Donut (~400 cal / ~40g P est., + optional mozzarella stick or arugula & marinara dip)",
+        "extraIngredients": [
+          "1 Mike's Hot Honey glazed donut (187 cal / 19.3g P) + 1 Doña María mole chocolate-look donut (213 cal / 20.6g P)",
+          "Optional sides: marinara dip + lemon arugula salad (~84 cal) or mozzarella stick (as filmed)"
+        ],
+        "steps": [
+          {
+            "text": "PLATE ADULT DONUTS: Pair 1 hot honey glazed chicken donut and 1 rich mole 'chocolate' chicken donut alongside a crisp mozzarella stick (as filmed) or marinara dip and lemon-dressed arugula.",
+            "images": [
+              "/images/chicken-parm-meatball-donuts/step-5-adult-plate.webp"
+            ]
+          }
+        ]
+      },
+      "kid": {
+        "label": "Kid Plate — Mild Alfredo & Marinara Donut Halves + Mozzarella Sticks & Marinara Dip",
+        "extraIngredients": [
+          "Half Alfredo ('frosted cream cheese') donut + half reduced-marinara ('jelly') donut — no hot honey, chili, or mole (peanuts/sesame)",
+          "Mozzarella sticks or 1 brioche slider roll + 2 tbsp warm marinara for dipping"
+        ],
+        "steps": [
+          {
+            "text": "PLATE MILD KID DONUTS: Serve half an Alfredo donut and half a marinara donut with warm marinara dipping cups and crisp mozzarella sticks (or a brioche slider roll) — zero spice and zero mole allergens on kid plates.",
+            "images": [
+              "/images/chicken-parm-meatball-donuts/step-6-kid-plates.webp"
+            ]
+          }
+        ]
+      },
+      "sharedIngredients": [
+        "3 lb 93/7 ground chicken + 3 eggs + 60 g crushed corn flakes + 60 g grated Parmesan + seasonings",
+        "Four finishes: warm Alfredo, Mike's Hot Honey, reduced/thick marinara, and Doña María mole + hot bone broth"
+      ],
+      "sharedSteps": [
+        {
+          "text": "MIX THE CHICKEN PARM DONUT BASE: Stir 3 eggs, 60 g finely crushed corn flakes, 60 g grated Parmesan, garlic powder, Italian seasoning, salt, and pepper (or SPG + Mediterranean blend) into a paste, then gently fold in 3 lb 93/7 ground chicken just until combined.",
+          "images": [
+            "/images/chicken-parm-meatball-donuts/step-1-mix-chicken.webp"
+          ]
+        },
+        {
+          "text": "SHAPE RINGS, CHILL & RACK: Portion ~100 g per ring, flatten to 3/4 inch thick, punch a generous 1¼-inch center hole, freeze 15 minutes until firm, transfer to oiled wire racks with 1 inch spacing, and mist tops lightly with avocado oil.",
+          "images": [
+            "/images/chicken-parm-meatball-donuts/step-2-rings-on-rack.webp"
+          ]
+        },
+        {
+          "text": "BAKE AT 425°F UNTIL 165°F: Bake 13–17 minutes at 425°F (checking from 12 min, rotating halfway) until lightly golden and centers probe 165°F; rest 2 minutes.",
+          "images": [
+            "/images/chicken-parm-meatball-donuts/step-3-baked-rings.webp"
+          ]
+        },
+        {
+          "text": "GLAZE FOUR WAYS LIKE A DONUT BOX: While hot, brush or dip 4 rings each in warm Alfredo ('cream cheese'), warmed Mike's Hot Honey ('glazed'), reduced or thick marinara ('jelly'), and mole paste thinned 1:1 with hot bone broth ('chocolate').",
+          "images": [
+            "/images/chicken-parm-meatball-donuts/step-4-four-finishes.webp"
+          ]
+        }
+      ]
+    },
+    "socialImages": [
+      "/images/chicken-parm-meatball-donuts/step-1-mix-chicken.webp",
+      "/images/chicken-parm-meatball-donuts/step-2-rings-on-rack.webp",
+      "/images/chicken-parm-meatball-donuts/step-3-baked-rings.webp",
+      "/images/chicken-parm-meatball-donuts/step-4-four-finishes.webp",
+      "/images/chicken-parm-meatball-donuts/step-5-adult-plate.webp",
+      "/images/chicken-parm-meatball-donuts/step-6-kid-plates.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "Wildcard Dinner • 40g Protein",
+      "heroAccent": "amber",
+      "heroTitle": "Chicken Parm Meatball Donuts",
+      "heroPhotoPosition": "center 48%",
+      "heroStats": [
+        {
+          "value": "~400 cal",
+          "label": "hot honey + mole"
+        },
+        {
+          "value": "~40g P",
+          "label": "per 2-donut plate"
+        },
+        {
+          "value": "4 glazes",
+          "label": "16 baked rings"
+        }
+      ],
+      "heroPhoto": "/images/chicken-parm-meatball-donuts/hero-polished.webp",
+      "hook": "They look like a box of frosted donuts — they're baked 93/7 chicken parm rings finished four ways (Alfredo, hot honey, reduced marinara, and mole) for ~400 calories and ~40g protein per adult two-donut plate.",
+      "captionTitle": "Chicken Parm Meatball Donuts • ~400 cal / ~40g P (2 Donuts)",
+      "captionBody": "They look like a box of frosted donuts. They're chicken parm.\n\nBaked 93/7 ground chicken parmesan rings finished four ways: Alfredo ('cream cheese'), Mike's Hot Honey ('glazed'), reduced marinara ('jelly'), and Doña María mole ('chocolate'). One hot honey + one mole donut ≈ 400 cal & 40g protein.\n\n#chickenparm #donutsfordinner #highproteindinner #thesplitplate",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Baked Chicken Parm Rings (Makes 16)",
+          "items": [
+            {
+              "quantity": "3 lb (1,361 g)",
+              "text": "93/7 ground chicken"
+            },
+            {
+              "quantity": "3 large + 60 g",
+              "text": "Eggs + finely crushed corn flakes"
+            },
+            {
+              "quantity": "60 g (3/4 cup)",
+              "text": "Grated Parmesan + garlic powder, Italian seasoning, salt & pepper"
+            },
+            {
+              "quantity": "Light mist",
+              "text": "Avocado oil spray for wire racks"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Four Donut-Box Finishes (4 Each)",
+          "items": [
+            {
+              "quantity": "Cream cheese",
+              "text": "Warm Alfredo sauce, brushed on"
+            },
+            {
+              "quantity": "Glazed",
+              "text": "32 g Mike's Hot Honey + chili flakes (187 cal / 19g P)"
+            },
+            {
+              "quantity": "Jelly",
+              "text": "120 g Kirkland marinara reduced to ~60 g (177 cal / 20g P)"
+            },
+            {
+              "quantity": "Chocolate",
+              "text": "32 g Doña María mole + 32 g hot bone broth + sesame (213 cal / 21g P)"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/chicken-parm-meatball-donuts/step-1-mix-chicken.webp",
+        "/images/chicken-parm-meatball-donuts/step-2-rings-on-rack.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Mix, Shape Rings & Bake at 425°F",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Mix paste & fold in ground chicken",
+              "body": "Stir eggs, crushed corn flakes, Parmesan, and spices into a paste; fold in 93/7 ground chicken gently."
+            },
+            {
+              "number": 2,
+              "heading": "Form 100 g rings with 1¼-in holes & chill 15 min",
+              "body": "Shape on parchment, freeze 15 min until firm, transfer to oiled wire racks, mist with oil, and bake at 425°F 13–17 min to 165°F."
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Brush Four Finishes & Split Plates",
+          "items": [
+            {
+              "number": 3,
+              "heading": "Glaze hot rings four ways",
+              "body": "Brush/dip 4 rings each in Alfredo, hot honey, reduced marinara, and mole + bone broth."
+            },
+            {
+              "number": 4,
+              "heading": "Split adult & kid plates",
+              "body": "Adults get hot honey + mole (~400 cal / ~40g P); kids get mild Alfredo + marinara halves with mozzarella sticks & marinara dip."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/chicken-parm-meatball-donuts/step-3-baked-rings.webp",
+        "/images/chicken-parm-meatball-donuts/step-4-four-finishes.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/chicken-parm-meatball-donuts/step-5-adult-plate.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Adult Two-Donut Combo: ~400 cal · ~40g Protein · 17g Carbs · 19g Fat",
+          "items": [
+            {
+              "text": "1 hot honey (187 cal / 19.3g P) + 1 mole (213 cal / 20.6g P). Marinara donut ≈ 177 cal / 19.8g P. Adding marinara dip & lemon arugula brings adult plate to ~483 cal / ~42g P (mozzarella sticks & Alfredo brand/amount vary)."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "Which chicken parm 'donut' are you grabbing first out of the box: Alfredo, hot honey, marinara, or mole?"
+    },
+    "meta": {
+      "macros": {
+        "calories": 400,
+        "protein": 40,
+        "carbs": 17,
+        "fat": 19,
+        "estimated": true
+      },
+      "allergens": [
+        "dairy",
+        "eggs",
+        "wheat",
+        "gluten",
+        "peanuts",
+        "sesame"
+      ],
+      "warnings": [
+        "mole-contains-peanuts-sesame-wheat"
+      ],
+      "dietTags": [
+        "high-protein",
+        "family-dinner"
+      ],
+      "proteinTags": [
+        "chicken"
+      ],
+      "splitAxes": [
+        "sauce",
+        "portion"
+      ],
+      "effortTags": [
+        "batch-cook",
+        "oven-bake"
+      ],
+      "macroHonesty": "Estimated from raw ingredient weights in the written recipe (swapping equal weight of crushed corn flakes for panko shifts each donut by <1 cal): hot honey donut ≈ 187 cal / 19.3g P / 10.1g C / 7.7g F; marinara donut ≈ 177 cal / 19.8g P / 6.0g C / 8.4g F; mole donut ≈ 213 cal / 20.6g P / 6.6g C / 11.7g F; adult two-donut combo (1 hot honey + 1 mole, no sides) ≈ 400 cal / 39.8g P / 16.7g C / 19.4g F (~483 cal / ~42g P with marinara dip and dressed arugula). Alfredo donut macros and filmed mozzarella sticks vary by brand and amount used. Note: Doña María mole paste contains peanuts, sesame, and wheat — keep strictly off kid plates if allergies apply.",
+      "substitutionNotes": [
+        "Swap finely crushed corn flakes for equal weight (60 g) panko breadcrumbs with virtually identical macros (<1 cal difference per donut).",
+        "Season with Dan-O's SPG Tri-O + Spiceology Greek Freak (as filmed) or classic garlic powder, Italian seasoning, salt, and pepper.",
+        "Skip mole if serving a peanut- or sesame-free household — double up on hot honey or marinara rings instead."
+      ]
+    },
+    "mealPrep": {
+      "storage": "Bake the chicken parm rings plain and refrigerate up to 4 days (or freeze shaped raw rings before baking).",
+      "reheat": "Reheat plain baked rings at 350°F until centers reach 165°F, then brush with warm Alfredo, hot honey, marinara, or mole fresh.",
+      "lasts": "4 days refrigerated."
+    },
+    "editorialNotes": [
+      "Published from Meatball-Donut-Box-Package (Dec 25–26, 2026). Videos: 1-The-Meatball-Donut-Box.mp4 (primary) & 2-Chicken-Parm-Donuts-Recipe.mp4 (variant).",
+      "Photos converted directly from high-res 1440x2560 clean package camera stills in Recipe/photos/ (7 WebPs)."
+    ]
   }
 ];
 

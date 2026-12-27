@@ -1373,5 +1373,10 @@
     "initialMainPostDate": null,
     "initialMainCreatedAt": "2026-12-18",
     "firstAddedAt": "2026-12-26"
+  },
+  "chicken-parm-meatball-donuts": {
+    "initialMainPostDate": null,
+    "initialMainCreatedAt": "2026-12-25",
+    "firstAddedAt": "2026-12-26"
   }
 }
