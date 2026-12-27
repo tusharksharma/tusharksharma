@@ -29827,6 +29827,536 @@ const recipes = [
       "Approved FINAL package: Leftover Rice, Pollo Asado & Street Corn (Dec 16, 2026). Video: Pollo-Asado-Rice-4K-HDR.mp4.",
       "Exact Dec 12 MacroFactor adult plate log: 452 cal / 40g P / 57g C / 7g F."
     ]
+  },
+  {
+    "id": 94,
+    "status": "live",
+    "slug": "creamy-chicken-corn-soup-keto-grilled-cheese",
+    "proteinAnchor": "chicken",
+    "mealType": "soup",
+    "flavorDirection": "creamy-comfort-soup-and-grilled-cheese",
+    "splitFriendly": "full",
+    "title": "Creamy Chicken & Corn Soup with Oven-Baked Keto Grilled Cheese",
+    "category": "Family Dinner",
+    "pillar": "Protein Meals",
+    "tags": [
+      "chicken-corn-soup",
+      "grilled-cheese",
+      "keto-sourdough",
+      "frozen-corn",
+      "bone-broth",
+      "fast",
+      "high-protein",
+      "family-dinner",
+      "split-plate"
+    ],
+    "time": "20 min",
+    "servings": 4,
+    "protein": 45,
+    "calories": 455,
+    "image": "/images/creamy-chicken-corn-soup-keto-grilled-cheese/hero-polished.webp",
+    "imagePosition": "center 52%",
+    "prepImage": "/images/creamy-chicken-corn-soup-keto-grilled-cheese/step-1-simmer-soup.webp",
+    "prepImageCaption": "Simmering whole frozen sweet corn kernels in chicken bone broth and condensed cream of chicken soup before folding in drained chicken breast last.",
+    "video": "/videos/creamy-chicken-corn-soup-keto-grilled-cheese/Chicken-Corn-Soup-and-Oven-Baked-Keto-Grilled-Cheese-4K-HDR.mp4",
+    "videoPoster": "/images/creamy-chicken-corn-soup-keto-grilled-cheese/hero-polished.webp",
+    "role": "A 20-minute pantry-and-freezer comfort dinner: creamy whole-kernel chicken & corn soup (~275 cal / 31g P per bowl) paired with oven-baked Inked Keto sourdough and Velveeta grilled cheese (~180 cal / 14g P) for ~455 calories and 45g protein per complete meal",
+    "makeThisWhen": "You want a cozy soup-and-grilled-cheese dinner on the table in 20 minutes straight from pantry and freezer staples — keeping the corn kernels whole and folding in canned chicken at the end so it stays tender.",
+    "hook": "Creamy chicken and corn soup with oven-baked keto grilled cheese — about 455 calories and 45g protein for one full bowl and one golden melty sandwich, ready in 20 minutes from pantry and freezer staples.",
+    "description": "Whisk one can of condensed cream of chicken soup into chicken bone broth, simmer whole frozen sweet corn kernels with garlic powder, onion powder, black pepper, and optional thyme for 7–10 minutes, then fold in 12 oz drained canned chicken breast for the final 3–4 minutes so the chicken stays tender. Serve piping hot alongside sheet-pan oven-baked Inked Keto sourdough grilled cheese stuffed with two slices of Velveeta for dipping — about 275 calories and 31g protein for a bowl alone, or ~455 calories and 45g protein with a full sandwich.",
+    "ingredients": [
+      "--- CREAMY CHICKEN & CORN SOUP (4 BOWLS) ---",
+      "340 g (12 oz) drained canned chicken breast, gently shredded",
+      "3 cups chicken bone broth, divided (2½ cups base + ½ cup reserved to adjust consistency)",
+      "1 can (10.5 oz / 298 g) Campbell's condensed cream of chicken soup",
+      "2 cups frozen sweet corn kernels (~340 g by Kinder's Cowboy Butter sweet corn label; omit separate butter pouch)",
+      "1/2 tsp garlic powder",
+      "1/2 tsp onion powder",
+      "1/4 tsp black pepper (plus fresh cracked pepper to finish)",
+      "1/4 tsp dried thyme (optional)",
+      "Kosher salt, to taste after tasting",
+      "--- OVEN-BAKED KETO GRILLED CHEESE (PER SANDWICH) ---",
+      "2 slices Inked Keto Sourdough bread",
+      "2 slices Velveeta Original cheese",
+      "1/2 tbsp butter, spread on the outside of the bread"
+    ],
+    "executionRules": [
+      "Whisk the condensed cream of chicken soup with 1 cup chicken bone broth in a saucepan until completely smooth, then whisk in 1½ cups more broth (reserving the last 1/2 cup to thin at the end if needed).",
+      "Keep the frozen corn kernels whole — add 2 cups frozen corn, garlic powder, onion powder, black pepper, and optional thyme, and simmer gently 7–10 minutes until the corn is tender.",
+      "Fold in 340 g drained canned chicken breast at the very end and heat gently 3–4 minutes until hot through; adjust thickness with reserved broth and season with salt only after tasting.",
+      "Butter the outsides of Inked Keto Sourdough slices with 1/2 tbsp butter per sandwich, layer 2 slices of Velveeta inside, and bake on a parchment-lined sheet pan until golden-crisp and melted."
+    ],
+    "troubleshooting": [
+      {
+        "problem": "Canned chicken breaks down into mush",
+        "fix": "Always fold the drained canned chicken in during the final 3–4 minutes over gentle heat rather than boiling it with the corn."
+      },
+      {
+        "problem": "Soup thickens too much as it stands",
+        "fix": "Whisk in splashes of the reserved 1/2 cup chicken bone broth right before ladling into mugs or bowls."
+      }
+    ],
+    "splitCook": {
+      "adult": {
+        "label": "Adult Meal — 1 Bowl Soup (~275 cal / 31g P) + 1 Oven-Baked Keto Grilled Cheese (~180 cal / 14g P) = ~455 cal / 45g P",
+        "extraIngredients": [
+          "Freshly cracked black pepper over the steaming bowl"
+        ],
+        "steps": [
+          {
+            "text": "LADLE & DIP: Ladle 1/4 of the creamy chicken & corn soup into a mug or bowl, finish with freshly cracked black pepper, and serve with 1 halved golden oven-baked keto sourdough grilled cheese for dipping.",
+            "images": [
+              "/images/creamy-chicken-corn-soup-keto-grilled-cheese/hero-polished.webp"
+            ]
+          }
+        ]
+      },
+      "kid": {
+        "label": "Kid Plate — Smaller Mild Soup Cup + Grilled Cheese Dippers",
+        "extraIngredients": [
+          "Slice the oven-baked grilled cheese into easy dipping strips (use regular sourdough or keto sourdough per preference)"
+        ],
+        "steps": [
+          {
+            "text": "COOL & CUT INTO DIPPERS: Ladle a mild portion of the creamy corn soup (let cool to a safe sipping temp) and slice the golden grilled cheese into strips for dunking.",
+            "images": [
+              "/images/creamy-chicken-corn-soup-keto-grilled-cheese/step-2-bake-grilled-cheese.webp"
+            ]
+          }
+        ]
+      },
+      "sharedIngredients": [
+        "340 g drained canned chicken breast + 3 cups chicken bone broth + 10.5 oz condensed cream of chicken soup + 2 cups whole frozen corn + garlic/onion powder, pepper, thyme",
+        "Inked Keto Sourdough + Velveeta slices + 1/2 tbsp butter per sandwich"
+      ],
+      "sharedSteps": [
+        {
+          "text": "WHISK BROTH BASE & SIMMER WHOLE FROZEN CORN: Whisk 1 can condensed cream of chicken soup smoothly into 1 cup chicken bone broth, add 1½ cups more broth, 2 cups whole frozen corn, 1/2 tsp garlic powder, 1/2 tsp onion powder, 1/4 tsp black pepper, and optional 1/4 tsp thyme. Simmer gently 7–10 minutes until corn is tender, then fold in 340 g drained canned chicken for the final 3–4 minutes.",
+          "images": [
+            "/images/creamy-chicken-corn-soup-keto-grilled-cheese/step-1-simmer-soup.webp"
+          ]
+        },
+        {
+          "text": "SHEET-PAN BAKE THE KETO GRILLED CHEESE: Spread 1/2 tbsp butter on the outside of two Inked Keto Sourdough slices per sandwich, sandwich 2 slices of Velveeta inside, and bake on a parchment-lined sheet pan until deeply golden and melted.",
+          "images": [
+            "/images/creamy-chicken-corn-soup-keto-grilled-cheese/step-2-bake-grilled-cheese.webp"
+          ]
+        }
+      ]
+    },
+    "socialImages": [
+      "/images/creamy-chicken-corn-soup-keto-grilled-cheese/step-1-simmer-soup.webp",
+      "/images/creamy-chicken-corn-soup-keto-grilled-cheese/step-2-bake-grilled-cheese.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "20-Min Pantry Comfort • 45g Protein",
+      "heroAccent": "amber",
+      "heroTitle": "Creamy Chicken & Corn Soup + Grilled Cheese",
+      "heroPhotoPosition": "center 52%",
+      "heroStats": [
+        {
+          "value": "~455 cal",
+          "label": "bowl + grilled cheese"
+        },
+        {
+          "value": "45g P",
+          "label": "31g soup + 14g toast"
+        },
+        {
+          "value": "20 min",
+          "label": "pantry & freezer"
+        }
+      ],
+      "heroPhoto": "/images/creamy-chicken-corn-soup-keto-grilled-cheese/hero-polished.webp",
+      "hook": "Creamy whole-kernel chicken and corn soup (~275 cal / 31g P) paired with oven-baked keto sourdough grilled cheese (~180 cal / 14g P) — about 455 calories and 45g protein for the full comfort meal.",
+      "captionTitle": "Creamy Chicken & Corn Soup + Keto Grilled Cheese • ~455 cal / 45g P",
+      "captionBody": "Creamy chicken and corn soup with oven-baked keto grilled cheese. About 455 calories and 45g protein for one bowl and one sandwich (~275 cal / 31g P for the soup alone).\n\nKeep the corn kernels whole and fold in the drained chicken at the end.\n\n#ChickenCornSoup #GrilledCheese #KetoSourdough #TheSplitPlate",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Creamy Chicken & Corn Soup (4 Bowls)",
+          "items": [
+            {
+              "quantity": "340 g (12 oz)",
+              "text": "Drained canned chicken breast, gently shredded"
+            },
+            {
+              "quantity": "3 cups",
+              "text": "Chicken bone broth, divided"
+            },
+            {
+              "quantity": "10.5 oz can",
+              "text": "Condensed cream of chicken soup"
+            },
+            {
+              "quantity": "2 cups",
+              "text": "Whole frozen sweet corn + garlic/onion powder, pepper, thyme"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Oven-Baked Keto Grilled Cheese (Per Sandwich)",
+          "items": [
+            {
+              "quantity": "2 slices",
+              "text": "Inked Keto Sourdough bread"
+            },
+            {
+              "quantity": "2 slices",
+              "text": "Velveeta Original"
+            },
+            {
+              "quantity": "1/2 tbsp",
+              "text": "Butter for the outside of the bread"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/creamy-chicken-corn-soup-keto-grilled-cheese/step-1-simmer-soup.webp",
+        "/images/creamy-chicken-corn-soup-keto-grilled-cheese/step-2-bake-grilled-cheese.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Simmer Soup & Sheet-Pan Bake Sandwiches",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Whisk soup base & simmer whole corn 7–10 min",
+              "body": "Whisk condensed cream of chicken smoothly into 2½ cups bone broth, add 2 cups frozen corn and spices, and simmer gently."
+            },
+            {
+              "number": 2,
+              "heading": "Fold in drained chicken last (3–4 min)",
+              "body": "Stir in 12 oz drained canned chicken gently until hot; thin with reserved 1/2 cup broth if needed."
+            },
+            {
+              "number": 3,
+              "heading": "Bake buttered keto grilled cheese until golden",
+              "body": "Layer 2 Velveeta slices between buttered Inked Keto Sourdough slices on a sheet pan and bake until crisp and melted."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/creamy-chicken-corn-soup-keto-grilled-cheese/step-2-bake-grilled-cheese.webp",
+        "/images/creamy-chicken-corn-soup-keto-grilled-cheese/hero-polished.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/creamy-chicken-corn-soup-keto-grilled-cheese/hero-polished.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "1 Bowl + 1 Sandwich: ~455 cal · ~45g Protein",
+          "items": [
+            {
+              "text": "1 bowl soup (~276 cal / 31g P) + 1 Inked Keto Sourdough & Velveeta grilled cheese (~180 cal / 14g P). Day 20 MacroFactor dinner logged 449 cal / 45g P."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "Are you dipping your grilled cheese straight into the soup or keeping them separate?"
+    },
+    "meta": {
+      "macros": {
+        "calories": 455,
+        "protein": 45,
+        "carbs": 31,
+        "fat": 18,
+        "estimated": true
+      },
+      "allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "dietTags": [],
+      "proteinTags": [
+        "chicken"
+      ],
+      "splitAxes": [
+        "portion",
+        "bread"
+      ],
+      "effortTags": [
+        "20-min",
+        "pantry-staple"
+      ],
+      "macroHonesty": "Label-based estimate for 1/4 of the soup pot (~276 cal / ~31g P) + 1 oven-baked grilled cheese (~180 cal / ~14g P) = ~456 cal (rounded to ~455 cal / ~45g P; Tushar's Day 20 MacroFactor log recorded 449 cal / 45g P). Soup batch (4 bowls): 340 g drained canned chicken breast (~364 cal / 79g P) + 3 cups Kirkland chicken bone broth (120 cal / 27g P) + 10.5 oz Campbell's condensed cream of chicken (~300 cal / 5g P) + 2 cups Kinder's Cowboy Butter sweet corn kernels omitting the separate butter pouch (~320 cal / 12g P; adding the full butter pouch adds ~60 cal/bowl). Sandwich: 2 slices Inked Keto Sourdough (60 cal / 8g P) + 2 slices Velveeta Original (70 cal / 6g P) + 1/2 tbsp butter (~50 cal).",
+      "substitutionNotes": [
+        "Any plain frozen sweet corn kernels work cleanly (if using a seasoned bag with a separate butter pouch, omit the butter pouch to match these macros).",
+        "Cooked shredded rotisserie chicken or leftover chicken breast works interchangeably with drained canned chicken."
+      ]
+    },
+    "mealPrep": {
+      "storage": "Refrigerate leftover chicken and corn soup in an airtight container up to 3–4 days. Bake grilled cheese fresh for maximum crunch.",
+      "reheat": "Warm soup gently on the stovetop or microwave with a splash of bone broth to loosen.",
+      "lasts": "3–4 days refrigerated."
+    },
+    "editorialNotes": [
+      "Approved FINAL package: Frozen Produce and Creamy Chicken & Corn Soup (#970, Dec 18, 2026). Video: Chicken-Corn-Soup-and-Oven-Baked-Keto-Grilled-Cheese-4K-HDR.mp4.",
+      "Exact oven temp/time for the sheet-pan grilled cheese was unconfirmed in the footage; method states baking until golden and melted."
+    ]
+  },
+  {
+    "id": 95,
+    "status": "live",
+    "slug": "chili-onion-chicken-thighs",
+    "proteinAnchor": "chicken",
+    "mealType": "dinner",
+    "flavorDirection": "sweet-caribbean-chili-onion-skillet",
+    "splitFriendly": "full",
+    "title": "Chili Onion Chicken Thighs & Garlic Parmesan Smashed Potatoes",
+    "category": "Family Dinner",
+    "pillar": "Protein Meals",
+    "tags": [
+      "chicken-thighs",
+      "chili-onion",
+      "smashed-potatoes",
+      "skillet",
+      "dan-os",
+      "high-protein",
+      "family-dinner",
+      "split-plate"
+    ],
+    "time": "30 min",
+    "servings": 4,
+    "protein": 69,
+    "calories": 664,
+    "image": "/images/chili-onion-chicken-thighs/hero-polished.webp",
+    "imagePosition": "center 50%",
+    "prepImage": "/images/chili-onion-chicken-thighs/step-1-sear-thighs.webp",
+    "prepImageCaption": "Boneless skinless chicken thighs seasoned with Dan-O's Outlaw Sweet Caribbean searing to a deeply caramelized crust in a stainless steel skillet.",
+    "video": "/videos/chili-onion-chicken-thighs/Chili-Onion-Chicken-Thighs-4K-HDR.mp4",
+    "videoPoster": "/images/chili-onion-chicken-thighs/hero-polished.webp",
+    "role": "The pan-seared skillet variation of Outlaw Chicken Thighs: boneless skinless thighs seasoned with Dan-O's Outlaw Sweet Caribbean seared in avocado oil to 165°F, sliced and crowned with Trader Joe's Crunchy Chili Onion alongside crispy garlic Parmesan smashed potatoes — 664 calories and 69g protein for Tushar's logged Day 19 plate, with diced mild chicken, smashed potatoes, dip, and a buttered roll for kids",
+    "makeThisWhen": "You want deeply seared, juicy skillet chicken thighs with a crunchy savory Chili Onion kick and crispy garlic Parmesan smashed potatoes — while plating mild diced chicken, the same smashed potatoes, dip, and a buttered roll for kids.",
+    "hook": "Chili onion chicken thighs and garlic Parmesan smashed potatoes — pan-seared with Dan-O's Outlaw Sweet Caribbean and topped with Trader Joe's Crunchy Chili Onion at the table for 664 calories and 69g protein as logged.",
+    "description": "This skillet variation of Outlaw BBQ Grilled Thighs swaps the outdoor grill for a fast stovetop sear: coat boneless skinless chicken thighs in Dan-O's Outlaw Sweet Caribbean, sear in avocado oil until deeply caramelized and cooked through to 165°F, rest, and slice. Adults finish their sliced thighs with a generous spoonful of Trader Joe's Crunchy Chili Onion next to crispy garlic Parmesan smashed potatoes (664 cal / 69g P logged on Day 19); kids get mild diced chicken from the exact same pan with smashed potatoes, a dip cup, and a buttered dinner roll.",
+    "ingredients": [
+      "--- LOGGED ADULT PLATE (DAY 19 · 664 CAL / 69G P) ---",
+      "12 oz boneless skinless chicken thighs (391 cal, 66g protein)",
+      "Dan-O's Outlaw Sweet Caribbean seasoning, to coat",
+      "1/2 tbsp avocado oil for pan-searing (60 cal)",
+      "3/4 portion garlic Parmesan smashed potatoes (83 cal, 2g protein)",
+      "3/4 tbsp Kerrygold salted butter (75 cal)",
+      "1/2 serving Trader Joe's Crunchy Chili Onion, spooned over sliced adult chicken (55 cal, 1g protein)",
+      "--- KID SPLIT PLATE ---",
+      "Diced pan-seared Sweet Caribbean chicken thighs (no chili onion)",
+      "Same crispy garlic Parmesan smashed potatoes",
+      "Favorite dipping sauce + halved buttered dinner roll"
+    ],
+    "executionRules": [
+      "Coat boneless skinless chicken thighs evenly in Dan-O's Outlaw Sweet Caribbean seasoning right before searing.",
+      "Sear the thighs in a hot skillet with avocado oil until deeply browned and caramelized on both sides and the thickest part reaches 165°F, then transfer to a board to rest before cutting.",
+      "Keep the split effortless at plating: dice the kids' chicken mild and serve with crispy garlic Parmesan smashed potatoes, a small dip cup, and a buttered roll.",
+      "Slice the adult thighs and spoon Trader Joe's Crunchy Chili Onion directly over the hot sliced chicken right at the table."
+    ],
+    "troubleshooting": [
+      {
+        "problem": "Thighs steam instead of getting a dark crust",
+        "fix": "Pat chicken thighs dry before seasoning and avoid crowding the skillet so moisture evaporates immediately into a crisp sear."
+      },
+      {
+        "problem": "Too spicy for kids",
+        "fix": "Never cook the Trader Joe's Crunchy Chili Onion into the pan — spoon it strictly onto sliced adult portions after plating."
+      }
+    ],
+    "splitCook": {
+      "adult": {
+        "label": "Adult Plate — 12 oz Sliced Chili Onion Thighs + Garlic Parmesan Smashed Potatoes (664 cal / 69g P as logged)",
+        "extraIngredients": [
+          "1/2 serving Trader Joe's Crunchy Chili Onion spooned directly over the sliced chicken thighs"
+        ],
+        "steps": [
+          {
+            "text": "SLICE & CROWN WITH CRUNCHY CHILI ONION: Slice the rested skillet chicken thighs, plate alongside crispy garlic Parmesan smashed potatoes finished with Kerrygold butter, and spoon Trader Joe's Crunchy Chili Onion right over the top.",
+            "images": [
+              "/images/chili-onion-chicken-thighs/step-2-chili-onion-bowl.webp"
+            ]
+          }
+        ]
+      },
+      "kid": {
+        "label": "Kid Plate — Mild Diced Chicken Thighs + Smashed Potatoes + Dip + Buttered Roll",
+        "extraIngredients": [
+          "Small cup of favorite dip + 1 halved buttered dinner roll"
+        ],
+        "steps": [
+          {
+            "text": "PLATE MILD SPLIT DINNER: Dice the rested Sweet Caribbean chicken thighs into bite-sized pieces (completely free of chili onion) and serve with the same crispy smashed potatoes, a dip cup, and a buttered dinner roll.",
+            "images": [
+              "/images/chili-onion-chicken-thighs/hero-polished.webp"
+            ]
+          }
+        ]
+      },
+      "sharedIngredients": [
+        "Boneless skinless chicken thighs + Dan-O's Outlaw Sweet Caribbean + avocado oil",
+        "Crisped garlic Parmesan smashed potatoes + Kerrygold salted butter",
+        "Trader Joe's Crunchy Chili Onion (adult finish); dip + buttered roll (kid plate)"
+      ],
+      "sharedSteps": [
+        {
+          "text": "SEASON & PAN-SEAR THIGHS TO 165°F: Toss boneless skinless chicken thighs in Dan-O's Outlaw Sweet Caribbean seasoning and sear in avocado oil in a hot skillet until deeply golden-brown and caramelized and internal temp reaches 165°F. Transfer to a cutting board to rest 5 minutes before slicing for adults and dicing for kids.",
+          "images": [
+            "/images/chili-onion-chicken-thighs/step-1-sear-thighs.webp"
+          ]
+        }
+      ]
+    },
+    "socialImages": [
+      "/images/chili-onion-chicken-thighs/step-1-sear-thighs.webp",
+      "/images/chili-onion-chicken-thighs/step-2-chili-onion-bowl.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "Skillet Split Plate • 69g Protein",
+      "heroAccent": "amber",
+      "heroTitle": "Chili Onion Chicken Thighs",
+      "heroPhotoPosition": "center 50%",
+      "heroStats": [
+        {
+          "value": "664 cal",
+          "label": "logged adult plate"
+        },
+        {
+          "value": "69g P",
+          "label": "12 oz chicken thighs"
+        },
+        {
+          "value": "1 skillet",
+          "label": "tabletop chili split"
+        }
+      ],
+      "heroPhoto": "/images/chili-onion-chicken-thighs/hero-polished.webp",
+      "hook": "Pan-seared Sweet Caribbean chicken thighs crowned at the table with Trader Joe's Crunchy Chili Onion and crispy garlic Parmesan smashed potatoes — 664 calories and 69g protein on my Day 19 plate, with mild diced chicken and a buttered roll for the kids.",
+      "captionTitle": "Chili Onion Chicken Thighs & Smashed Potatoes • 664 cal / 69g P",
+      "captionBody": "Chili onion chicken thighs and garlic Parmesan smashed potatoes. My plate came to 664 calories and 69g protein as logged.\n\nPan-seared with Dan-O's Outlaw Sweet Caribbean, sliced and topped with Trader Joe's Crunchy Chili Onion for adults; diced mild chicken, smashed potatoes, dip, and a buttered roll for the kids.\n\n#TheSplitPlate #ChickenThighs #SmashedPotatoes",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Adult Plate As Logged (664 cal · 69g P)",
+          "items": [
+            {
+              "quantity": "12 oz",
+              "text": "Boneless skinless chicken thighs + Dan-O's Outlaw Sweet Caribbean"
+            },
+            {
+              "quantity": "1/2 tbsp",
+              "text": "Avocado oil for pan-searing"
+            },
+            {
+              "quantity": "3/4 portion",
+              "text": "Crispy garlic Parmesan smashed potatoes + 3/4 tbsp Kerrygold butter"
+            },
+            {
+              "quantity": "1/2 serving",
+              "text": "Trader Joe's Crunchy Chili Onion on top"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Kid Plate From the Same Cook",
+          "items": [
+            {
+              "quantity": "Mild diced",
+              "text": "Diced pan-seared chicken thighs + same smashed potatoes + dip + buttered roll"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/chili-onion-chicken-thighs/step-1-sear-thighs.webp",
+        "/images/chili-onion-chicken-thighs/step-2-chili-onion-bowl.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Skillet Sear & Tabletop Split",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Season with Sweet Caribbean & sear to 165°F",
+              "body": "Coat chicken thighs in Dan-O's Outlaw Sweet Caribbean and sear in avocado oil until blistered and 165°F inside, then rest."
+            },
+            {
+              "number": 2,
+              "heading": "Split at the cutting board",
+              "body": "Dice mild chicken for kids (with smashed potatoes, dip, and a buttered roll); slice adult thighs and top with Trader Joe's Crunchy Chili Onion."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/chili-onion-chicken-thighs/step-2-chili-onion-bowl.webp",
+        "/images/chili-onion-chicken-thighs/hero-polished.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/chili-onion-chicken-thighs/hero-polished.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Logged Adult Plate: 664 cal · 69g Protein · 19g Carbs · 34g Fat",
+          "items": [
+            {
+              "text": "Exact Day 19 MacroFactor log (Dec 17, 2026): 12 oz chicken thighs (391 cal / 66g P) + 1/2 tbsp avocado oil (60 cal) + 3/4 portion garlic Parmesan smashed potatoes (83 cal / 2g P) + 3/4 tbsp Kerrygold butter (75 cal) + 1/2 serving Trader Joe's Crunchy Chili Onion (55 cal / 1g P)."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "Trader Joe's Crunchy Chili Onion or Lao Gan Ma — which jar lives on your table?"
+    },
+    "meta": {
+      "macros": {
+        "calories": 664,
+        "protein": 69,
+        "carbs": 19,
+        "fat": 34,
+        "estimated": false
+      },
+      "allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "dietTags": [],
+      "proteinTags": [
+        "chicken"
+      ],
+      "splitAxes": [
+        "spice",
+        "portion"
+      ],
+      "effortTags": [
+        "skillet",
+        "high-protein"
+      ],
+      "macroHonesty": "Exact Day 19 MacroFactor adult plate totals logged December 17, 2026: 12 oz boneless skinless chicken thighs (391 cal / 66g P) + 1/2 tbsp avocado oil (60 cal) + 3/4 portion garlic Parmesan smashed potatoes (83 cal / 2g P) + 3/4 tbsp Kerrygold salted butter (75 cal) + 1/2 serving Trader Joe's Crunchy Chili Onion (55 cal / 1g P) = 664 calories, 69g protein, 19g carbs, 34g fat. Skillet variation of Outlaw BBQ Grilled Thighs + Smashed Potatoes (/recipes/outlaw-grilled-thighs-smashed-potatoes); potato prep quantities and oven settings for this variation were not separately timed in the shoot.",
+      "substitutionNotes": [
+        "Swap boneless skinless thighs for chicken breast tenders for a leaner ~500-calorie plate.",
+        "Lao Gan Ma chili crisp works interchangeably with Trader Joe's Crunchy Chili Onion."
+      ]
+    },
+    "mealPrep": {
+      "storage": "Store sliced chicken thighs and smashed potatoes separately in airtight containers up to 3–4 days refrigerated.",
+      "reheat": "Crisp potatoes in an air fryer at 375°F for 4–5 minutes and warm thighs gently before topping with fresh Crunchy Chili Onion.",
+      "lasts": "3–4 days refrigerated."
+    },
+    "editorialNotes": [
+      "Video ready package: Chili Onion Chicken Thighs (Dec 17–18, 2026). Video: Chili-Onion-Chicken-Thighs-4K-HDR.mp4.",
+      "Skillet variation of Outlaw BBQ Grilled Thighs + Smashed Potatoes; hero and Step 1 AI-polished, Step 2 4K-graded from Cover-Source.jpg."
+    ]
   }
 ];
 

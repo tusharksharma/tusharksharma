@@ -814,3 +814,57 @@ As of December 16, 2026, Tushar changed his default Ninja Creami base to 1¼ cup
 Tushar calls the Microwave Protein Pancake Bowl his "famous high-protein pancake bowl." In his December 16 POV footage, he sets up several glass bowls side by side, mixes the batter directly in each dish, and microwaves and finishes one with a syrup drizzle when ready to eat.
 
 
+## Confirmed cut logs, Crumbl Creami builds, philosophy, and production rules — December 16–26, 2026
+
+Source: Confirmed `Updates to About Me.md` handoffs from `30-Day-Cut-Day-18-Package`, `30-Day-Cut-Day-19-Package`, `30-Day-Cut-Day-20-Package`, `One-Real-Dinner-Job-Package`, `Steak-and-Egg-Protein-Bowl-Package`, `Chili-Onion-Chicken-Thighs-Package`, `Frozen-Produce-and-Chicken-Corn-Soup-Package`, `Powdered-Donettes-Cookie-Creami-Package`, `Midnight-Espresso-Cookie-Creami-Package`, `Crumbl-Biscoff-Skillet-Cookie-Creami-Package`, `Creami-That-Stole-Christmas-Package`, `2027-Food-Predictions-Package`, `2027-Food-Predictions-Part-2-Original-Edit-Package`, `Meatball-Donut-Box-Package`, `Skip-the-I-Was-So-Bad-Speech-Package`, `The-Reset-Fine-Print-Package`, and `7000-Steps-Beats-the-10000-Step-Myth-Package` (December 17–26, 2026 Pacific). Checked against existing biography entries for overlap before merging; extends BIO-094, BIO-120, BIO-131, BIO-140, and BIO-143–144 without replacing earlier dated accounts.
+
+### BIO-145: 30-Day Cut Days 18–21 progress and Barebells leaderboard updates
+
+- **Day 18 (Dec 16, 2026):** Weighed 156.4 lb (-8.0 lb from 164.4 lb start); logged 2,023 cal and 161 g protein in MacroFactor. Rated **Barebells Corn Crunch 9.6/10** (sticky, salty, crunchy, chocolatey, and very unique — tied Chocolate Dough for 4th on his leaderboard). Had packaged Wagh Bakri ginger tea earlier and homemade protein ginger chai later.
+- **Day 19 (Dec 17, 2026):** Weighed 156.3 lb (-8.1 lb); logged 2,179 cal and 223 g protein. Rated **Barebells Cookies & Cream 9.2/10** (a great OG flavor, landing 8th behind newer flavors). Added 7 g Lily's milk chocolate baking chips to his Microwave Protein Pancake Bowl (434 cal / 47 g P logged) and made homemade protein ginger chai with 1¼ cups fat-free Fairlife.
+- **Day 20 (Dec 18, 2026):** Weighed 156.9 lb (-7.5 lb); logged 1,862 cal and 187 g protein. Rated **Barebells Minty Chocolate Soft 9.8/10**, ranking 3rd overall behind Caramel Choco (10) and Espresso Swirl (9.9).
+- **Day 21 (Dec 20, 2026):** Had beer, pizza, and wings at a get-together; was 2.4 lb heavier the next morning (attributed to salt and water) and simply ate a normal breakfast.
+- **Food-log recap rule:** When Tushar logs a pictured flavor under a different flavor entry of the same product with generally similar calories, recaps should name the pictured flavor while keeping the logged numbers and noting the reused entry in the package check.
+
+### BIO-146: One real dinner job for kids and cooking outside the 6 p.m. rush
+
+Tushar's first dinner job for his daughters (aged four and seven at filming in December 2026) is simply getting to the table: he gives a five-minute heads-up, calls them with the same words each night, and assigns a small job once they arrive (such as napkin boss, water pourer, fork inspector, or carrying a plate). Both girls enjoy cooking with him, and he prefers cooking with them outside the 6 p.m. weeknight dinner rush.
+
+### BIO-147: Steak & Egg Protein Bowl and micronutrient storytelling
+
+Tushar's quick Steak & Egg Protein Bowl combines one 91 g packet of Fresh Additions fully cooked steak bites, chopped chilis, two whole eggs, 6 tbsp Egg Beaters, and one slice of Velveeta (~335 cal / 45 g protein as logged). He wants recipes to highlight what ingredients contribute beyond macros — noting that two whole eggs provide roughly half the Daily Value for choline (~294 mg) and the steak packet lists 1.75 mg iron.
+
+### BIO-148: Skillet Chili Onion Chicken Thighs and Creamy Chicken & Corn Soup dinners
+
+- On Day 19 (Dec 17, 2026), Tushar cooked a skillet variation of his Outlaw chicken thighs seasoned with Dan-O's Outlaw Sweet Caribbean, sliced and topped with Trader Joe's Crunchy Chili Onion alongside garlic Parmesan smashed potatoes (664 cal / 69 g P logged adult plate; kids got diced chicken, smashed potatoes, dip, and a roll).
+- On Day 20 (Dec 18, 2026), he made creamy chicken and corn soup using whole frozen corn kernels, chicken bone broth, condensed cream of chicken soup, and drained canned chicken folded in last, paired with oven-baked grilled cheese on Inked Keto sourdough with Velveeta (449 cal / 45 g P logged; ~455 cal / 45 g P recipe estimate).
+
+### BIO-149: December 2026 Crumbl & standalone Creami builds and ratings
+
+Extending BIO-143 on his 1¼-cup fat-free Fairlife base:
+- **Powdered Donettes Cookie Creami (7.6/10):** Vanilla Fairlife base with 1 Hostess Powdered Donette mixed in and a second crumbled on top (~275 cal / 18 g P). He wanted the donut flavor to carry through the ice cream and felt the pieces got in the way of the basic vanilla flavor.
+- **Midnight Espresso Cookie Creami (standalone):** 1 tbsp black cocoa + 1 tbsp Dutch-process cocoa in the Fairlife base, mixed with ~120 calories of Sunfeast espresso-filled cookies (~245 cal whole pint).
+- **Crumbl Biscoff Skillet Cookie Creami (10/10):** Called it the best cookie butter ice cream recipe on the internet — swaps monk fruit for 5 pumps sugar-free cookie-butter syrup + ¼ tsp cookie-butter emulsion + 1 tsp Biscoff spread in the Fairlife base, mixed with 1 Biscoff biscuit and 1 tbsp marshmallow creme, topped with another crushed Biscoff and a warm drizzle of ½ tbsp sugar-free maple syrup + 1 tsp Biscoff spread (~260 cal / 18 g P).
+- **The Creami That Stole Christmas (10/10):** Final Crumbl remake of the week and one of his favorites — green-tinted Fairlife base with red-tinted Lily's white chocolate chips + coconut oil (14 g + ½ tsp mix-in; 7 g + ½ tsp heart topping, ~235 cal / 16 g P).
+
+### BIO-150: 2027 food predictions, taste philosophy, and AI in the kitchen
+
+- **Predictions 1–5:** Expects protein to stay popular while the price premium for labeling everything "high-protein" fades; expects carb-maxing to cool, fiber to rise, backlash against processed convenience foods to ease, and high-protein marketing to target kids more (Tushar tracks his own macros and keeps macro tracking off his daughters' plates).
+- **Predictions 6–10:** Expects healthy swaps to win by keeping real pasta and upgrading the sauce, high-protein sauces to go mainstream, taste to make a comeback (he doesn't think frozen cottage cheese tastes like ice cream and would rather eat a delicious 200-calorie brownie than a 100-calorie disappointment), AI to stay, and more parents to stop cooking separate dinners for fitness goals (the core reason he started The Split Plate).
+- **AI transparency:** Uses AI extensively in his kitchen and expects strong recipes to emerge once creators find, test, taste, tweak, and put their own stamp on them. In his December 23 Part 2 video, he explicitly disclosed using an AI-generated presenter version of himself while emphasizing that the food itself is real.
+
+### BIO-151: Food guilt, holiday moderation, and realistic movement philosophy
+
+From Tushar's late-December Idea Log script packages (`Skip-the-I-Was-So-Bad-Speech`, `The-Reset-Fine-Print`, `7000-Steps-Beats-the-10000-Step-Myth`):
+- Talks to his kids about nutrition, variety, and moderation without guilt — avoiding phrases like "cheat day," "I'm being bad," "salads Monday," or "gotta burn this off" because kids absorb how adults talk about their own plates.
+- Defines moderation as enjoying the holiday table and returning to a balanced plate the next day — rejecting detoxes, juice cleanses, skipped meals, or punishment cardio to "earn back" December ("the real reset is your next normal meal").
+- Treats 10,000 steps as a marketing number rather than a medical rule (taking the win at 7,000 on a packed day instead of pacing the living room at 10 p.m.), and wants health claims in videos to cite research on screen (journal, year, number of studies, and comparison baseline). Walked a small dog on December 24–25, 2026.
+
+### BIO-152: Multi-video shoot allocation, recipe openers, and playful voiceover direction
+
+- **Zero-overlap two-video shoots:** When one shoot has plenty of footage, Tushar likes making two videos with zero shared footage — giving the scripted or evidence-led story first pick of critical clips and turning the remaining footage into a standalone plain recipe video.
+- **Recipe openers & replay loops:** Open recipe videos by naming the dish and stating calories and protein for the serving shown; build a picture and narration replay loop for cuts without a supplied script; use an on-screen calorie estimate when a supplied script should keep its existing narration.
+- **Voice & playful editing:** Extends BIO-131 — chooses his own Tushar voice even when older scripts name Marcus (e.g., Meatball Donut Box), and welcomes energetic, playful editing (sound effects, rewind gags, ducked seasonal instrumentals under bookend voice lines) when he asks for extra fun.
+
+
+

@@ -1338,5 +1338,40 @@
     "initialMainPostDate": "2026-12-25",
     "initialMainCreatedAt": "2026-12-25",
     "firstAddedAt": "2026-12-25"
+  },
+  "creamy-chicken-corn-soup-keto-grilled-cheese": {
+    "initialMainPostDate": null,
+    "initialMainCreatedAt": "2026-12-18",
+    "firstAddedAt": "2026-12-26"
+  },
+  "chili-onion-chicken-thighs": {
+    "initialMainPostDate": null,
+    "initialMainCreatedAt": "2026-12-18",
+    "firstAddedAt": "2026-12-26"
+  },
+  "steak-and-egg-protein-bowl": {
+    "initialMainPostDate": null,
+    "initialMainCreatedAt": "2026-12-18",
+    "firstAddedAt": "2026-12-26"
+  },
+  "powdered-donettes-cookie-creami": {
+    "initialMainPostDate": null,
+    "initialMainCreatedAt": "2026-12-18",
+    "firstAddedAt": "2026-12-26"
+  },
+  "midnight-espresso-cookie-creami": {
+    "initialMainPostDate": null,
+    "initialMainCreatedAt": "2026-12-18",
+    "firstAddedAt": "2026-12-26"
+  },
+  "creami-that-stole-christmas": {
+    "initialMainPostDate": null,
+    "initialMainCreatedAt": "2026-12-18",
+    "firstAddedAt": "2026-12-26"
+  },
+  "crumbl-biscoff-skillet-cookie-creami": {
+    "initialMainPostDate": null,
+    "initialMainCreatedAt": "2026-12-18",
+    "firstAddedAt": "2026-12-26"
   }
 }

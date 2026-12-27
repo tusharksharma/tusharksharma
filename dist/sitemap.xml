@@ -90,6 +90,8 @@
   <url><loc>https://thesplitplate.com/recipes/churn-four-herb-butter-flank-steak</loc><priority>0.8</priority></url>
   <url><loc>https://thesplitplate.com/recipes/red-chicken-enchiladas</loc><priority>0.8</priority></url>
   <url><loc>https://thesplitplate.com/recipes/leftover-rice-pollo-asado</loc><priority>0.8</priority></url>
+  <url><loc>https://thesplitplate.com/recipes/creamy-chicken-corn-soup-keto-grilled-cheese</loc><priority>0.8</priority></url>
+  <url><loc>https://thesplitplate.com/recipes/chili-onion-chicken-thighs</loc><priority>0.8</priority></url>
   <url><loc>https://thesplitplate.com/cookbook/high-protein-chipotle-style-queso</loc><priority>0.7</priority></url>
   <url><loc>https://thesplitplate.com/cookbook/high-protein-caesar-dressing</loc><priority>0.7</priority></url>
   <url><loc>https://thesplitplate.com/cookbook/high-protein-cilantro-jalapeno-ranch</loc><priority>0.7</priority></url>
@@ -130,6 +132,7 @@
   <url><loc>https://thesplitplate.com/cookbook/microwave-protein-pancake-bowl</loc><priority>0.7</priority></url>
   <url><loc>https://thesplitplate.com/cookbook/fluffy-scrambled-eggs-three-hacks</loc><priority>0.7</priority></url>
   <url><loc>https://thesplitplate.com/cookbook/turkey-bacon-velveeta-egg-muffins</loc><priority>0.7</priority></url>
+  <url><loc>https://thesplitplate.com/cookbook/steak-and-egg-protein-bowl</loc><priority>0.7</priority></url>
   <url><loc>https://thesplitplate.com/cookbook/buffy-toast-ranch-chips</loc><priority>0.7</priority></url>
   <url><loc>https://thesplitplate.com/cookbook/greek-yogurt-tuna-sandwich</loc><priority>0.7</priority></url>
   <url><loc>https://thesplitplate.com/cookbook/maggi-noodles-and-steak</loc><priority>0.7</priority></url>
@@ -239,6 +242,10 @@
   <url><loc>https://thesplitplate.com/cookbook/sno-balls-cookie-creami</loc><priority>0.7</priority></url>
   <url><loc>https://thesplitplate.com/cookbook/cookies-and-cream-skillet-cookie-creami</loc><priority>0.7</priority></url>
   <url><loc>https://thesplitplate.com/cookbook/mocha-brownie-crunch-creami</loc><priority>0.7</priority></url>
+  <url><loc>https://thesplitplate.com/cookbook/powdered-donettes-cookie-creami</loc><priority>0.7</priority></url>
+  <url><loc>https://thesplitplate.com/cookbook/midnight-espresso-cookie-creami</loc><priority>0.7</priority></url>
+  <url><loc>https://thesplitplate.com/cookbook/creami-that-stole-christmas</loc><priority>0.7</priority></url>
+  <url><loc>https://thesplitplate.com/cookbook/crumbl-biscoff-skillet-cookie-creami</loc><priority>0.7</priority></url>
   <url><loc>https://thesplitplate.com/cookbook/homemade-creami-protein-base</loc><priority>0.7</priority></url>
   <url><loc>https://thesplitplate.com/cookbook/protein-mashed-popcorn</loc><priority>0.7</priority></url>
   <url><loc>https://thesplitplate.com/cookbook/crispy-potato-skins</loc><priority>0.7</priority></url>

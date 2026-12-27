@@ -4537,6 +4537,169 @@ export const breakfasts = [
       "Approved FINAL package: Turkey Bacon & Velveeta Protein Egg Muffins (Dec 16, 2026). Video: Egg-Muffins-4K-HDR.mp4.",
       "Starbucks U.S. Bacon & Gruyère Egg Bites comparison: 300 cal / 19g P (2 bites) vs. ~300 cal / 35g P (3 homemade muffins)."
     ]
+  },
+  {
+    "id": "steak-and-egg-protein-bowl",
+    "imagePosition": "center 50%",
+    "title": "Steak & Egg Protein Bowl",
+    "tagline": "One skillet, 5 minutes, ~335 calories and 45g protein — plus ~294 mg choline (~53% Daily Value) from two whole eggs and 1.75 mg iron from one packet of Fresh Additions steak bites, scrambled with Egg Beaters, fresh chilis, and a melting slice of Velveeta.",
+    "heroImage": "/images/steak-and-egg-protein-bowl/hero-polished.webp",
+    "prepImage": "/images/steak-and-egg-protein-bowl/step-1-finished-bowl.webp",
+    "prepImageCaption": "Steaming finished Steak & Egg Protein Bowl right off the stovetop — fluffy cheesy eggs, charred steak bites, and chopped fresh chilis.",
+    "video": "/videos/steak-and-egg-protein-bowl/Steak-and-Egg-Protein-Bowl-4K-HDR.mp4",
+    "videoPoster": "/images/steak-and-egg-protein-bowl/hero-polished.webp",
+    "calories": 335,
+    "caloriesPerServing": 335,
+    "protein": 45,
+    "proteinPerServing": 45,
+    "servings": 1,
+    "servingSize": "1 full bowl (~335 cal / 45g protein before unlogged cooking spray or oil)",
+    "time": "7 min",
+    "flavorProfile": "Savory, tender seared steak bites folded into fluffy melted-Velveeta scrambled eggs with bright spicy fresh chili heat",
+    "bestFor": [
+      "45g protein for ~335 calories",
+      "~294 mg choline (~53% DV) + 1.75 mg iron",
+      "7-minute one-skillet breakfast",
+      "Zero raw meat prep (pre-cooked steak bites)"
+    ],
+    "useThisWhen": "You want 45g of protein and meaningful micronutrients (~53% DV choline for muscle-nerve signaling plus 1.75 mg iron) in a single 7-minute skillet breakfast without searing a raw steak.",
+    "flavorTarget": "Soft, glossy cheddar-folded scrambled eggs packed with warm bite-sized seared beef and just enough chopped fresh chili brightness.",
+    "coreRatio": "1 packet Fresh Additions steak bites 91 g (110 cal / 20g P / 1.75 mg iron) + 2 large whole eggs (140 cal / 12g P / ~294 mg choline) + 6 tbsp Egg Beaters Original (50 cal / 10g P) + 1 slice Velveeta Original (35 cal / 3g P) = ~335 cal & 45g protein (334 cal / 45g P / 6g C / 14g F in MacroFactor).",
+    "splitNote": {
+      "adult": "Full bowl with chopped fresh chilis: ~335 calories, 45g protein, 6g carbs, 14g fat (~294 mg choline, 1.75 mg iron).",
+      "kid": "Skip the chopped fresh chilis (or set aside a chili-free portion first) — kids love cheesy Velveeta scrambled eggs with bite-sized steak pieces."
+    },
+    "ingredients": [
+      "1 packet (91 g) Fresh Additions fully cooked steak bites, chopped into smaller pieces",
+      "Chopped fresh chilis, to taste",
+      "2 large whole eggs",
+      "6 tbsp Egg Beaters Original",
+      "1 slice Velveeta Original"
+    ],
+    "steps": [
+      {
+        "text": "CHOP & WARM STEAK BITES WITH CHILIS: Dice 1 packet (91 g) Fresh Additions fully cooked steak bites into smaller bite-sized pieces, chop fresh chilis to taste, and warm both together in a nonstick skillet over medium heat.",
+        "image": "/images/steak-and-egg-protein-bowl/step-1-finished-bowl.webp",
+        "imageAlt": "Steak & Egg Protein Bowl freshly scooped off the skillet with chopped steak bites, fluffy eggs, and fresh chilis"
+      },
+      {
+        "text": "WHISK EGGS, SCRAMBLE & FOLD IN VELVEETA: Whisk 2 large whole eggs with 6 tbsp Egg Beaters Original, pour over the warm steak and chilis, and scramble until just set. Lay 1 slice of Velveeta Original over the hot eggs, fold through until creamy and melted, and scoop into a bowl.",
+        "image": "/images/steak-and-egg-protein-bowl/hero-polished.webp",
+        "imageAlt": "Finished Steak & Egg Protein Bowl in a stoneware bowl on warm oak wood with melted cheddar, diced steak bites, and red and green chilis"
+      }
+    ],
+    "socialHashtags": [
+      "#HighProteinBreakfast",
+      "#SteakAndEggs",
+      "#EggBowl",
+      "#HighProteinMeals",
+      "#TheSplitPlate"
+    ],
+    "socialImages": [
+      "/images/steak-and-egg-protein-bowl/step-1-finished-bowl.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "45g Protein • ~53% DV Choline",
+      "heroAccent": "amber",
+      "heroTitle": "Steak & Egg Protein Bowl",
+      "heroPhotoPosition": "center 50%",
+      "heroStats": [
+        {
+          "value": "~335 cal",
+          "label": "whole bowl"
+        },
+        {
+          "value": "45g P",
+          "label": "steak + eggs"
+        },
+        {
+          "value": "294 mg",
+          "label": "choline (~53% DV)"
+        }
+      ],
+      "heroPhoto": "/images/steak-and-egg-protein-bowl/hero-polished.webp",
+      "hook": "One skillet, 45g protein, ~335 calories — plus ~294 mg choline (~53% DV) from two whole eggs and 1.75 mg iron from one packet of Fresh Additions steak bites.",
+      "captionTitle": "Steak & Egg Protein Bowl • ~335 cal / 45g P / ~53% DV Choline",
+      "captionBody": "Steak & egg protein bowl 🥚 About 335 calories and 45g protein, with two whole eggs giving roughly half the Daily Value for choline (~294 mg) and one Fresh Additions steak bites packet adding 1.75 mg iron.\n\n#HighProteinBreakfast #SteakAndEggs #EggBowl #TheSplitPlate",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "One-Bowl Ingredients (~335 cal · 45g P)",
+          "items": [
+            {
+              "quantity": "1 packet (91 g)",
+              "text": "Fresh Additions fully cooked steak bites (110 cal / 20g P / 1.75 mg iron)"
+            },
+            {
+              "quantity": "2 large",
+              "text": "Whole eggs (140 cal / 12g P / ~294 mg choline)"
+            },
+            {
+              "quantity": "6 tbsp",
+              "text": "Egg Beaters Original (50 cal / 10g P)"
+            },
+            {
+              "quantity": "1 slice",
+              "text": "Velveeta Original (35 cal / 3g P) + chopped fresh chilis to taste"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/steak-and-egg-protein-bowl/step-1-finished-bowl.webp",
+        "/images/steak-and-egg-protein-bowl/hero-polished.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "7-Minute One-Skillet Scramble",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Dice & warm steak bites with chilis",
+              "body": "Chop the 91 g steak bites packet and fresh chilis; warm together in a medium skillet."
+            },
+            {
+              "number": 2,
+              "heading": "Pour whisked eggs & Egg Beaters",
+              "body": "Whisk 2 whole eggs + 6 tbsp Egg Beaters, pour over steak, and scramble gently until set."
+            },
+            {
+              "number": 3,
+              "heading": "Melt Velveeta & bowl",
+              "body": "Drop 1 slice Velveeta onto the hot scramble, fold until glossy and melted, and serve."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/steak-and-egg-protein-bowl/hero-polished.webp",
+        "/images/steak-and-egg-protein-bowl/step-1-finished-bowl.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/steak-and-egg-protein-bowl/hero-polished.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Whole Bowl: ~335 cal · 45g Protein · 6g Carbs · 14g Fat",
+          "items": [
+            {
+              "text": "MacroFactor logged 334 cal / 45g P; includes ~294 mg choline (~53% U.S. DV from 2 whole eggs) and 1.75 mg iron (Fresh Additions label). Excludes optional cooking spray/oil and chilis."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "Whole eggs + egg whites combo or all whole eggs on busy mornings?"
+    },
+    "macroHonesty": "Label & MacroFactor verified (~335 cal / 45g P; MacroFactor entry logged 334 cal, 45g P, 6g C, 14g F): 2 large whole eggs (140 cal / 12g P) + 6 tbsp Egg Beaters Original (50 cal / 10g P) + 1 packet 91 g Fresh Additions fully cooked steak bites (110 cal label / 109 cal app entry / 20g P) + 1 slice Velveeta Original (35 cal / 3g P). Excludes chopped chilis and any optional cooking spray/oil. Micronutrients: ~294 mg choline from 2 whole eggs (~53% of 550 mg U.S. DV, NIH ODS) and 1.75 mg iron from the steak packet (Fresh Additions label).",
+    "editorialNotes": [
+      "Approved FINAL package: Steak & Egg Protein Bowl (#968, Dec 18, 2026). Video: Steak-and-Egg-Protein-Bowl-4K-HDR.mp4.",
+      "Hero AI-polished; Step 1 4K-graded from clean Cover-Source.jpg."
+    ]
   }
 ];
 
@@ -24151,6 +24314,694 @@ const DESSERT_CATALOG = [
       "Approved FINAL package: Mocha Brownie Crunch Creami (Dec 16, 2026). Video: Mocha-Brownie-Crunch-4K-HDR.mp4.",
       "Debuts Tushar's updated Dec 16 default Fairlife-only Ninja Creami base (1¼ cups fat-free Fairlife, 2½ tbsp monk fruit, 1/4 tsp guar gum, pinch salt).",
       "Photos: hero and Step 1 AI-polished; Steps 2–3 are clean 4K-graded frames (HTTP 429 image quota cooldown)."
+    ]
+  },
+  {
+    "id": "powdered-donettes-cookie-creami",
+    "imagePosition": "center 50%",
+    "title": "Powdered Donettes® Cookie Creami",
+    "tagline": "Crumbl Creami Cut of the Powdered Donettes® Cookie (rated 7.6/10 — honest review): vanilla fat-free Fairlife Creami base spun with 1 Hostess Powdered Donette inside and a second mini donut crumbled on top — ~275 calories and 18g protein for the entire pint vs. 610 calories for Crumbl's whole cookie.",
+    "heroImage": "/images/powdered-donettes-cookie-creami/hero-polished.webp",
+    "prepImage": "/images/powdered-donettes-cookie-creami/hero-polished.webp",
+    "prepImageCaption": "Vanilla Fairlife protein ice cream crowned with crumbled Hostess Powdered Donette pieces and powdered sugar.",
+    "video": "/videos/powdered-donettes-cookie-creami/Powdered-Donettes-Creami-4K-HDR-FINAL.mp4",
+    "videoPoster": "/images/powdered-donettes-cookie-creami/hero-polished.webp",
+    "calories": 275,
+    "caloriesPerServing": 275,
+    "protein": 18,
+    "proteinPerServing": 18,
+    "servings": 1,
+    "servingSize": "1 full Ninja CREAMi pint (including both Hostess Powdered Donettes)",
+    "time": "10 min active + 24 hr freeze",
+    "flavorProfile": "Sweet vanilla protein ice cream loaded with soft powdered-sugar mini cake donut pieces (honest 7.6/10 — tasted mostly like vanilla ice cream with donut chunks rather than donut flavor infused throughout)",
+    "bestFor": [
+      "Crumbl Creami Cut (7.6/10 honest verdict)",
+      "~275 cal vs 610 cal Crumbl cookie",
+      "18g protein whole pint",
+      "Simple 5-ingredient Fairlife vanilla base"
+    ],
+    "useThisWhen": "You want to remake Crumbl's 610-calorie Powdered Donettes® Cookie as a ~275-calorie, 18g-protein Ninja CREAMi pint using real Hostess Powdered Donettes — with Tushar's candid 7.6/10 tasting note upfront.",
+    "flavorTarget": "Creamy vanilla soft serve studded with powdered cake donut bites (tip if you want stronger donut flavor in the base itself: add a drop of cake-batter or butter-vanilla extract).",
+    "coreRatio": "Vanilla Fairlife Base (112–115 cal / 16.25g P) + 2 Hostess Powdered Donettes (~160 cal / 1.3g P) = ~272–275 cal · ~18g P · ~29g C · ~8g F for the whole pint vs. 610 cal for Crumbl's Powdered Donettes® Cookie.",
+    "splitNote": {
+      "adult": "Whole finished pint including both mini donuts: ~275 calories, ~18g protein, ~29g carbs, ~8g fat (Day 18 MacroFactor logged 267 cal / 18g P before vanilla extract). Rated 7.6/10.",
+      "kid": "Kid-friendly caffeine-free vanilla pint topped with mini powdered donut crumbles (check Hostess package for wheat, soy, egg, and dairy allergens)."
+    },
+    "ingredients": [
+      "--- VANILLA FAIRLIFE BASE ---",
+      "1¼ cups fat-free Fairlife ultra-filtered milk",
+      "1/4 tsp guar gum",
+      "1 tsp pure vanilla extract",
+      "2–3 tbsp zero-calorie monk fruit sweetener",
+      "Pinch of salt",
+      "--- MIX-IN & TOPPING ---",
+      "1 Hostess Powdered Donette (for MIX-IN)",
+      "1 Hostess Powdered Donette, crumbled on top"
+    ],
+    "steps": [
+      {
+        "text": "BLEND VANILLA FAIRLIFE BASE & FREEZE 24 HOURS: Blend 1¼ cups fat-free Fairlife, 1/4 tsp guar gum, 1 tsp pure vanilla extract, 2–3 tbsp zero-calorie monk fruit sweetener, and a pinch of salt until smooth. Freeze level for 24 hours, then spin on Lite Ice Cream.",
+        "image": "/images/powdered-donettes-cookie-creami/hero-polished.webp",
+        "imageAlt": "Finished Powdered Donettes Cookie Creami pint with creamy vanilla soft serve and crumbled powdered mini donut pieces"
+      },
+      {
+        "text": "MIX IN ONE DONETTE & CRUMBLE THE SECOND ON TOP: Carve a center well in the spun vanilla pint, tuck in 1 Hostess Powdered Donette, and run MIX-IN. Crumble the second Hostess Powdered Donette directly over the top before serving.",
+        "image": "/images/powdered-donettes-cookie-creami/hero-polished.webp",
+        "imageAlt": "Powdered Donettes Cookie Creami pint topped with snowy crumbled Hostess Powdered Donettes on warm oak wood"
+      }
+    ],
+    "socialHashtags": [
+      "#CrumblCreamiCut",
+      "#NinjaCreami",
+      "#PowderedDonettes",
+      "#ProteinIceCream",
+      "#TheSplitPlate"
+    ],
+    "socialImages": [
+      "/images/powdered-donettes-cookie-creami/hero-polished.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "CrumblCreamiCut • 7.6/10",
+      "heroAccent": "amber",
+      "heroTitle": "Powdered Donettes® Cookie Creami",
+      "heroPhotoPosition": "center 50%",
+      "heroStats": [
+        {
+          "value": "~275 cal",
+          "label": "vs 610 Crumbl cookie"
+        },
+        {
+          "value": "18g P",
+          "label": "whole pint"
+        },
+        {
+          "value": "7.6/10",
+          "label": "honest verdict"
+        }
+      ],
+      "heroPhoto": "/images/powdered-donettes-cookie-creami/hero-polished.webp",
+      "hook": "My take on Crumbl's 610-calorie Powdered Donettes® Cookie: ~275 calories and 18g protein for the whole pint — and an honest 7.6/10 because the donut pieces got in the way of the vanilla base instead of infusing donut flavor throughout.",
+      "captionTitle": "Powdered Donettes® Cookie Creami • ~275 cal / 18g P (7.6/10)",
+      "captionBody": "My Powdered Donettes Creami gets a 7.6/10. Crumbl lists its whole cookie at 610 calories; my whole pint comes to ~275 calories and 18g protein including two Hostess Powdered Donettes.\n\n#CrumblCreamiCut #NinjaCreami #PowderedDonettes",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Vanilla Fairlife Base + Donettes (~275 cal · 18g P)",
+          "items": [
+            {
+              "quantity": "1¼ cups",
+              "text": "Fat-free Fairlife ultra-filtered milk"
+            },
+            {
+              "quantity": "Base",
+              "text": "1/4 tsp guar gum, 1 tsp pure vanilla extract, 2–3 tbsp monk fruit, pinch salt"
+            },
+            {
+              "quantity": "2 mini donuts",
+              "text": "Hostess Powdered Donettes (1 mixed in, 1 crumbled on top)"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/powdered-donettes-cookie-creami/hero-polished.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Freeze, Spin & Double-Donette Finish",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Blend vanilla base & freeze 24 hr",
+              "body": "Blend Fairlife, guar gum, vanilla, monk fruit, and salt; freeze level 24 hr and spin on Lite Ice Cream."
+            },
+            {
+              "number": 2,
+              "heading": "Run MIX-IN with 1 Donette & top with 2nd",
+              "body": "Add 1 Hostess Powdered Donette to the center well, run MIX-IN, and crumble the second mini donut on top."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/powdered-donettes-cookie-creami/hero-polished.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/powdered-donettes-cookie-creami/hero-polished.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Whole Pint: ~275 cal · 18g P · 29g C · 8g F (7.6/10)",
+          "items": [
+            {
+              "text": "vs. 610 calories for Crumbl's Dec 14–20 Powdered Donettes® Cookie. Day 18 MacroFactor log recorded 267 cal / 18g P excluding vanilla extract."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "Which Crumbl cookie flavor should Tushar remake as a Creami next?"
+    },
+    "macroHonesty": "Label-based whole-pint estimate: ~272–275 calories, ~17.6–18g protein, ~29g carbs, ~8g fat (Fairlife fat-free 1¼ cups = 100 cal / 16.25g P / 7.5g C + 2 Hostess Powdered Donettes ~35 g = 160 cal / 1.33g P / 20g C / 8g F from current 240 cal / 3-donut label + 1 tsp pure vanilla extract ~12 cal + guar gum/monk fruit/salt ~0–3 cal). Day 18 MacroFactor entry logged Fairlife + 2 donuts at 267 cal / 18g P. Crumbl's Dec 14–20 menu lists Powdered Donettes® Cookie at 610 cal.",
+    "editorialNotes": [
+      "Approved FINAL package: Powdered Donettes Cookie Creami (Dec 18, 2026). Video: Powdered-Donettes-Creami-4K-HDR-FINAL.mp4.",
+      "Hero AI-polished; step image shares hero cleanly during HTTP 429 image quota cooldown."
+    ]
+  },
+  {
+    "id": "midnight-espresso-cookie-creami",
+    "imagePosition": "center 50%",
+    "title": "Midnight Espresso Cookie Creami",
+    "tagline": "Standalone dark-cocoa Ninja CREAMi that gets all of its espresso kick straight from the cookie mix-in: 1 tbsp black cocoa + 1 tbsp Dutch-process cocoa in Tushar's fat-free Fairlife base, spun with ~120 calories of Sunfeast espresso-filled cookies — ~245 calories for the whole pint.",
+    "heroImage": "/images/midnight-espresso-cookie-creami/hero-polished.webp",
+    "prepImage": "/images/midnight-espresso-cookie-creami/step-1-espresso-scoop.webp",
+    "prepImageCaption": "Deep black-and-Dutch cocoa Creami studded with crunchy Sunfeast espresso-filled cookie pieces.",
+    "video": "/videos/midnight-espresso-cookie-creami/Midnight-Espresso-Cookie-Creami-4K-HDR.mp4",
+    "videoPoster": "/images/midnight-espresso-cookie-creami/hero-polished.webp",
+    "calories": 245,
+    "caloriesPerServing": 245,
+    "protein": 16,
+    "proteinPerServing": 16,
+    "servings": 1,
+    "servingSize": "1 full Ninja CREAMi pint (~245 cal including espresso-filled cookies; 16g+ P from Fairlife base)",
+    "time": "10 min active + 24 hr freeze",
+    "flavorProfile": "Ultra-dark Oreo-like double-cocoa ice cream (black cocoa + Dutch cocoa) punctuated by crisp, rich espresso-creme cookie bites",
+    "bestFor": [
+      "~245 calories for the entire pint",
+      "Double-cocoa base (black + Dutch cocoa)",
+      "Coffee flavor straight from espresso cookies",
+      "Standalone Fairlife-base Creami"
+    ],
+    "useThisWhen": "You want an ultra-dark chocolate Ninja CREAMi with an espresso kick without adding instant coffee to the milk base — letting black cocoa, Dutch cocoa, and Sunfeast espresso-filled cookies do all the work for ~245 calories.",
+    "flavorTarget": "Velvety, intensely dark double-cocoa soft serve with crunchy espresso-filled chocolate cookie ribbons.",
+    "coreRatio": "Double-Cocoa Fairlife Base (1¼ cups Fairlife 100 cal + 1 tbsp black cocoa ~10 cal + 1 tbsp Dutch cocoa ~12 cal + monk fruit/guar/salt ~3 cal = ~125 cal) + ~120 cal Sunfeast espresso-filled cookies = ~245 calories for the whole pint.",
+    "splitNote": {
+      "adult": "Whole finished pint: ~245 calories (~16g+ protein from the Fairlife milk alone; exact cookie protein omitted since cookie label wasn't available).",
+      "kid": "Contains coffee-flavored cookies (check caffeine/allergen sensitivity for young kids; swap in plain chocolate sandwich cookies for a caffeine-free dark-cocoa kids' pint)."
+    },
+    "ingredients": [
+      "--- DOUBLE-COCOA FAIRLIFE BASE ---",
+      "1¼ cups fat-free Fairlife ultra-filtered milk",
+      "2½ tbsp zero-calorie monk fruit sweetener",
+      "1/4 tsp guar gum",
+      "Pinch of salt",
+      "1 tbsp black cocoa powder",
+      "1 tbsp Dutch-process cocoa powder",
+      "--- MIX-IN ---",
+      "Sunfeast espresso-filled cookies (~120 calories' worth)"
+    ],
+    "steps": [
+      {
+        "text": "BLEND BLACK + DUTCH COCOA FAIRLIFE BASE & FREEZE 24 HOURS: Blend 1¼ cups fat-free Fairlife, 2½ tbsp monk fruit sweetener, 1/4 tsp guar gum, a pinch of salt, 1 tbsp black cocoa powder, and 1 tbsp Dutch-process cocoa powder until smooth. Freeze level 24 hours, then spin on Lite Ice Cream.",
+        "image": "/images/midnight-espresso-cookie-creami/hero-polished.webp",
+        "imageAlt": "Midnight Espresso Cookie Creami pint of rich dark black-cocoa and Dutch-cocoa ice cream on warm oak wood"
+      },
+      {
+        "text": "MIX IN SUNFEAST ESPRESSO-FILLED COOKIES: Carve a well in the center of the spun dark-cocoa pint, add ~120 calories' worth of Sunfeast espresso-filled cookies, and run MIX-IN until ribbons of espresso cookie crunch run throughout the pint.",
+        "image": "/images/midnight-espresso-cookie-creami/step-1-espresso-scoop.webp",
+        "imageAlt": "Creamy scoop of Midnight Espresso Cookie Creami lifted on a spoon showing dark cocoa texture and espresso cookie pieces"
+      }
+    ],
+    "socialHashtags": [
+      "#NinjaCreami",
+      "#CreamiRecipe",
+      "#EspressoCookie",
+      "#ProteinIceCream",
+      "#TheSplitPlate"
+    ],
+    "socialImages": [
+      "/images/midnight-espresso-cookie-creami/step-1-espresso-scoop.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "Double Cocoa • ~245 Cal Whole Pint",
+      "heroAccent": "amber",
+      "heroTitle": "Midnight Espresso Cookie Creami",
+      "heroPhotoPosition": "center 50%",
+      "heroStats": [
+        {
+          "value": "~245 cal",
+          "label": "whole pint"
+        },
+        {
+          "value": "16g+ P",
+          "label": "from Fairlife base"
+        },
+        {
+          "value": "2 cocoas",
+          "label": "black + Dutch"
+        }
+      ],
+      "heroPhoto": "/images/midnight-espresso-cookie-creami/hero-polished.webp",
+      "hook": "My Midnight Espresso Creami gets its coffee flavor straight from the cookies — 1 tbsp black cocoa + 1 tbsp Dutch cocoa in fat-free Fairlife, mixed with Sunfeast espresso-filled cookies for ~245 calories total.",
+      "captionTitle": "Midnight Espresso Cookie Creami • ~245 cal Whole Pint",
+      "captionBody": "Midnight Espresso Cookie Creami 🌙🍪 1 tbsp black cocoa + 1 tbsp Dutch cocoa in fat-free Fairlife, mixed with ~120 calories of Sunfeast espresso-filled cookies (~245 cal whole pint).\n\n#NinjaCreami #CreamiRecipe #EspressoCookie #TheSplitPlate",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Base & Mix-In (~245 cal Whole Pint)",
+          "items": [
+            {
+              "quantity": "1¼ cups",
+              "text": "Fat-free Fairlife ultra-filtered milk"
+            },
+            {
+              "quantity": "2½ tbsp + 1/4 tsp",
+              "text": "Monk fruit sweetener + guar gum + pinch salt"
+            },
+            {
+              "quantity": "1 tbsp each",
+              "text": "Black cocoa powder + Dutch-process cocoa powder"
+            },
+            {
+              "quantity": "~120 cal",
+              "text": "Sunfeast espresso-filled cookies (MIX-IN)"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/midnight-espresso-cookie-creami/hero-polished.webp",
+        "/images/midnight-espresso-cookie-creami/step-1-espresso-scoop.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Freeze, Spin & Espresso Cookie Mix-In",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Blend double-cocoa Fairlife base & freeze 24 hr",
+              "body": "Blend Fairlife, monk fruit, guar gum, salt, black cocoa, and Dutch cocoa smooth; freeze level 24 hr and spin on Lite Ice Cream."
+            },
+            {
+              "number": 2,
+              "heading": "Add Sunfeast espresso cookies & run MIX-IN",
+              "body": "Tuck ~120 cal of Sunfeast espresso-filled cookies into a center well and run MIX-IN."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/midnight-espresso-cookie-creami/step-1-espresso-scoop.webp",
+        "/images/midnight-espresso-cookie-creami/hero-polished.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/midnight-espresso-cookie-creami/hero-polished.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Whole Finished Pint: ~245 cal (16g+ Protein from Fairlife)",
+          "items": [
+            {
+              "text": "Fairlife (100 cal / 16.25g P) + black & Dutch cocoa (~22 cal) + monk fruit/guar (~3 cal) + ~120 cal Sunfeast espresso-filled cookies. Exact cookie protein omitted per package audit."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "Black cocoa or Dutch cocoa — or both together like this pint?"
+    },
+    "macroHonesty": "Calorie estimate for the whole finished pint: ~245 calories (1¼ cups fat-free Fairlife = 100 cal / 16.25g P + 1 tbsp black cocoa ~10 cal + 1 tbsp Dutch cocoa ~12 cal + monk fruit/guar/salt ~3 cal + ~120 cal Sunfeast espresso-filled cookies per Tushar's estimate). Because the exact Sunfeast cookie nutrition panel and mix-in gram weight were unavailable, the displayed 16g protein reflects only the verified Fairlife milk base (actual pint protein is slightly higher once cocoa and cookies are included).",
+    "editorialNotes": [
+      "Approved FINAL package: Midnight Espresso Cookie Creami (#967, Dec 18, 2026). Video: Midnight-Espresso-Cookie-Creami-4K-HDR.mp4.",
+      "Hero AI-polished; Step 2 4K-graded from clean Cover-Source.jpg."
+    ]
+  },
+  {
+    "id": "creami-that-stole-christmas",
+    "imagePosition": "center 50%",
+    "title": "The Creami That Stole Christmas",
+    "tagline": "Crumbl Creami Cut rated 10/10 — one of Tushar's all-time favorites: festive Grinch-green fat-free Fairlife base spun with snapping red-tinted Lily's white-chocolate stracciatella and crowned with a glossy red white-chocolate heart — ~235 calories and 16g protein for the entire pint vs. 590 calories and 8g protein for Crumbl's cookie.",
+    "heroImage": "/images/creami-that-stole-christmas/hero-polished.webp",
+    "prepImage": "/images/creami-that-stole-christmas/hero-polished.webp",
+    "prepImageCaption": "Grinch-green Fairlife protein ice cream flecked with crisp red white-chocolate pieces and topped with a glossy crimson white-chocolate heart.",
+    "video": "/videos/creami-that-stole-christmas/Creami-That-Stole-Christmas-4K-HDR.mp4",
+    "videoPoster": "/images/creami-that-stole-christmas/hero-polished.webp",
+    "calories": 235,
+    "caloriesPerServing": 235,
+    "protein": 16,
+    "proteinPerServing": 16,
+    "servings": 1,
+    "servingSize": "1 full Ninja CREAMi pint (including red white-chocolate mix-in & heart topping)",
+    "time": "10 min active + 24 hr freeze",
+    "flavorProfile": "Sweet, clean velvety green vanilla-cream soft serve snapping with crisp red white-chocolate stracciatella shards and a glossy melted red white-chocolate heart",
+    "bestFor": [
+      "10/10 rated Crumbl Creami Cut favorite",
+      "~235 cal vs 590 cal Crumbl cookie",
+      "16g protein (2x Crumbl's 8g)",
+      "Festive red-heart Grinch presentation"
+    ],
+    "useThisWhen": "You want a show-stopping 10/10 holiday Ninja CREAMi that nails the exact green-and-red-heart look of Crumbl's 590-calorie The Cookie That Stole Christmas for ~235 calories and 16g protein across the whole pint.",
+    "flavorTarget": "Silky pastel-green milk-cream soft serve laced with crisp, snappy magic-shell red white-chocolate flecks (thanks to melting Lily's white chips with coconut oil) and a centerpiece red chocolate heart.",
+    "coreRatio": "Green Fairlife Base (103 cal / 16.25g P) + Red Mix-In: 14 g Lily's white chips + 1/2 tsp coconut oil (~80 cal) + Red Heart Topping: 7 g Lily's white chips + 1/2 tsp coconut oil (~50 cal) = ~233–235 cal & ~16g protein whole pint vs. 590 cal / 8g P Crumbl cookie.",
+    "splitNote": {
+      "adult": "Whole finished pint including both white-chocolate batches: ~235 calories and ~16g protein (Day 20 MacroFactor logged 215 cal / 18g P). Rated 10/10.",
+      "kid": "Kids go crazy for the bright Grinch-green ice cream and red chocolate heart! Completely caffeine-free; food coloring is optional if you avoid dyes for kids."
+    },
+    "ingredients": [
+      "--- GREEN FAIRLIFE BASE ---",
+      "1¼ cups fat-free Fairlife ultra-filtered milk",
+      "2½ tbsp zero-calorie monk fruit sweetener",
+      "1/4 tsp guar gum",
+      "Pinch of salt",
+      "Green food coloring, as needed",
+      "--- RED STRACCIATELLA MIX-IN ---",
+      "14 g Lily's White Chocolate Style Baking Chips",
+      "1/2 tsp coconut oil",
+      "Red food coloring, as needed",
+      "--- RED HEART TOPPING ---",
+      "7 g Lily's White Chocolate Style Baking Chips",
+      "1/2 tsp coconut oil",
+      "Red food coloring, as needed"
+    ],
+    "steps": [
+      {
+        "text": "BLEND GREEN FAIRLIFE BASE & FREEZE 24 HOURS: Blend 1¼ cups fat-free Fairlife, 2½ tbsp monk fruit sweetener, 1/4 tsp guar gum, a pinch of salt, and green food coloring until bright, smooth, and even. Freeze level 24 hours, then spin on Lite Ice Cream.",
+        "image": "/images/creami-that-stole-christmas/hero-polished.webp",
+        "imageAlt": "The Creami That Stole Christmas pint with Grinch-green Fairlife ice cream, red white-chocolate flecks, and red chocolate heart"
+      },
+      {
+        "text": "MELT & TINT RED WHITE-CHOCOLATE MIX-IN: Melt 14 g Lily's White Chocolate Style Baking Chips with 1/2 tsp coconut oil until glossy, tint red with food coloring, pour into a center well in the spun green pint, and run MIX-IN so it shatters into crisp red flecks.",
+        "image": "/images/creami-that-stole-christmas/hero-polished.webp",
+        "imageAlt": "Green Fairlife Creami studded with red white-chocolate stracciatella pieces"
+      },
+      {
+        "text": "SHAPE THE RED WHITE-CHOCOLATE HEART TOPPING: Melt the remaining 7 g Lily's white chips with 1/2 tsp coconut oil, tint crimson red, spoon onto the center of the finished green pint, and gently shape into a little heart before it sets crisp.",
+        "image": "/images/creami-that-stole-christmas/hero-polished.webp",
+        "imageAlt": "Finished 10/10 Creami That Stole Christmas pint crowned with a glossy red white-chocolate heart on warm oak wood"
+      }
+    ],
+    "socialHashtags": [
+      "#CrumblCreamiCut",
+      "#NinjaCreami",
+      "#CrumblCookies",
+      "#ChristmasDessert",
+      "#TheSplitPlate"
+    ],
+    "socialImages": [
+      "/images/creami-that-stole-christmas/hero-polished.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "CrumblCreamiCut • 10/10 Favorite",
+      "heroAccent": "amber",
+      "heroTitle": "The Creami That Stole Christmas",
+      "heroPhotoPosition": "center 50%",
+      "heroStats": [
+        {
+          "value": "~235 cal",
+          "label": "vs 590 Crumbl cookie"
+        },
+        {
+          "value": "16g P",
+          "label": "2x Crumbl protein"
+        },
+        {
+          "value": "10/10",
+          "label": "all-time favorite"
+        }
+      ],
+      "heroPhoto": "/images/creami-that-stole-christmas/hero-polished.webp",
+      "hook": "10/10 — one of my all-time favorites. Crumbl's whole cookie is 590 calories and 8g protein; my green Fairlife pint with snapping red white-chocolate flecks and a red chocolate heart is ~235 calories and 16g protein.",
+      "captionTitle": "The Creami That Stole Christmas • 10/10 (~235 cal / 16g P)",
+      "captionBody": "The Creami That Stole Christmas. 10/10. 🎄❤️\n\nCrumbl's whole cookie: 590 cal · 8g protein.\nMy whole Creami pint: ~235 cal · 16g protein (green Fairlife base + red-tinted Lily's white chocolate stracciatella + red chocolate heart).\n\n#CrumblCreamiCut #NinjaCreami #ChristmasDessert #TheSplitPlate",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Green Fairlife Base (103 cal · 16g P)",
+          "items": [
+            {
+              "quantity": "1¼ cups",
+              "text": "Fat-free Fairlife ultra-filtered milk"
+            },
+            {
+              "quantity": "Base",
+              "text": "2½ tbsp monk fruit, 1/4 tsp guar gum, pinch salt + green food color"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Red Mix-In & Red Heart (130 cal)",
+          "items": [
+            {
+              "quantity": "Mix-in",
+              "text": "14 g Lily's white chips + 1/2 tsp coconut oil + red food color"
+            },
+            {
+              "quantity": "Heart top",
+              "text": "7 g Lily's white chips + 1/2 tsp coconut oil + red food color"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/creami-that-stole-christmas/hero-polished.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Tint, Spin, Shatter & Crown",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Blend green base & freeze 24 hr",
+              "body": "Blend Fairlife, monk fruit, guar gum, salt, and green coloring; freeze level 24 hr and spin on Lite Ice Cream."
+            },
+            {
+              "number": 2,
+              "heading": "Run MIX-IN with melted red white chocolate",
+              "body": "Melt 14 g Lily's white chips + 1/2 tsp coconut oil, tint red, pour into center well, and run MIX-IN."
+            },
+            {
+              "number": 3,
+              "heading": "Spoon red white-chocolate heart on top",
+              "body": "Melt 7 g Lily's white chips + 1/2 tsp coconut oil, tint red, and shape into a heart right in the center."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/creami-that-stole-christmas/hero-polished.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/creami-that-stole-christmas/hero-polished.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Whole Pint: ~235 cal · ~16g Protein (10/10)",
+          "items": [
+            {
+              "text": "vs. 590 calories and 8g protein for Crumbl's The Cookie That Stole Christmas. Day 20 MacroFactor entry logged 215 cal / 18g P."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "Would you make this 10/10 Grinch Creami for Christmas week?"
+    },
+    "macroHonesty": "Label-based estimate for the whole finished pint: ~233 calories (rounded to ~235 cal) and ~16g protein — 1¼ cups fat-free Fairlife (100 cal / 16.25g P) + 21 g total Lily's White Chocolate Style Baking Chips (14 g mix-in + 7 g heart = 1.5 servings at 60 cal / 14 g = 90 cal) + 1 tsp total coconut oil (~40 cal) + monk fruit/guar/salt/color (~3 cal). Day 20 MacroFactor entry logged 215 cal / 18g P. Crumbl lists The Cookie That Stole Christmas at 590 cal / 8g P.",
+    "editorialNotes": [
+      "Approved FINAL package: The Creami That Stole Christmas (#971, Dec 18, 2026). Video: Creami-That-Stole-Christmas-4K-HDR.mp4.",
+      "Hero AI-polished; step photos share hero cleanly during HTTP 429 image quota cooldown."
+    ]
+  },
+  {
+    "id": "crumbl-biscoff-skillet-cookie-creami",
+    "imagePosition": "center 50%",
+    "title": "Crumbl Biscoff® Skillet Cookie Creami (10/10 Fairlife Edition)",
+    "tagline": "Rated 10/10 — 'the best cookie butter ice cream recipe on the internet.' Tushar's streamlined fat-free Fairlife base flavored with 5 pumps sugar-free cookie-butter syrup, cookie-butter emulsion, and Biscoff spread, spun with a Biscoff biscuit + 1 tbsp marshmallow creme and finished with warm maple-Biscoff drizzle + crushed Biscoff — ~260 calories and 18g protein vs. 640 calories for Crumbl's cookie.",
+    "heroImage": "/images/crumbl-biscoff-skillet-cookie-creami/hero-polished.webp",
+    "prepImage": "/images/crumbl-biscoff-skillet-cookie-creami/hero-polished.webp",
+    "prepImageCaption": "Thick caramel-spiced Biscoff Fairlife Creami swirled with gooey marshmallow creme, glossy warm Biscoff-maple drizzle, and crushed Lotus Biscoff biscuit crumbles.",
+    "calories": 260,
+    "caloriesPerServing": 260,
+    "protein": 18,
+    "proteinPerServing": 18,
+    "servings": 1,
+    "servingSize": "1 full Ninja CREAMi pint (including both Biscoff biscuits, marshmallow creme, and warm Biscoff drizzle)",
+    "time": "10 min active + 24 hr freeze",
+    "flavorProfile": "Intensely spiced caramelized Lotus Biscoff cookie-butter soft serve turned extra thick and gooey by marshmallow creme, finished with warm melted Biscoff drizzle and crisp cookie crunch",
+    "bestFor": [
+      "10/10 — best cookie butter ice cream on the internet",
+      "~260 cal vs 640 cal Crumbl Biscoff Skillet Cookie",
+      "Streamlined Fairlife-only base (no whey needed)",
+      "Gooey marshmallow creme + warm Biscoff drizzle"
+    ],
+    "useThisWhen": "You want a 10/10 Biscoff cookie-butter Ninja CREAMi with zero protein-powder chalkiness — swapping whey for Tushar's new Fairlife-only base plus marshmallow creme for an ultra-creamy ~260-calorie whole pint.",
+    "flavorTarget": "Pure caramelized speculoos cookie butter in every spoonful (layering cookie-butter syrup, emulsion, and real Biscoff spread in the base, marshmallow creme + Biscoff inside, and warm Biscoff-maple glaze + crushed biscuit on top).",
+    "coreRatio": "Fairlife Biscoff Base + Mix-In (1 Lotus Biscoff + 1 tbsp marshmallow creme) + Topping (1/2 tbsp SF maple syrup + 1 tsp Biscoff + 1 crushed Biscoff) = 259 cal / 18g P logged on Day 19 (~260 cal / 18g P) vs. 640 cal / 7g P for Crumbl's whole Biscoff® Skillet Cookie.",
+    "splitNote": {
+      "adult": "Whole finished pint: ~260 calories and 18g protein (Day 19 MacroFactor logged 259 cal / 18g P) vs. 640 calories / 7g protein for Crumbl's Biscoff® Skillet Cookie. Rated 10/10.",
+      "kid": "Completely caffeine-free and whey-free; kids love the warm cookie-butter drizzle and crushed Biscoff cookie crumbles (note: Lotus Biscoff contains wheat and soy)."
+    },
+    "ingredients": [
+      "--- FAIRLIFE COOKIE-BUTTER BASE ---",
+      "1¼ cups fat-free Fairlife ultra-filtered milk",
+      "5 pumps sugar-free cookie-butter syrup (in place of monk fruit sweetener)",
+      "1/4 tsp cookie-butter emulsion",
+      "1 tsp Lotus Biscoff cookie butter spread",
+      "1/4 tsp guar gum",
+      "Pinch of salt",
+      "--- MIX-IN ---",
+      "1 Lotus Biscoff biscuit",
+      "1 tbsp marshmallow creme",
+      "--- WARM DRIZZLE & CRUNCH TOPPING ---",
+      "1/2 tbsp sugar-free maple syrup",
+      "1 tsp Lotus Biscoff cookie butter spread",
+      "1 Lotus Biscoff biscuit, crushed"
+    ],
+    "steps": [
+      {
+        "text": "BLEND FAIRLIFE COOKIE-BUTTER BASE & FREEZE 24 HOURS: Blend 1¼ cups fat-free Fairlife, 5 pumps sugar-free cookie-butter syrup, 1/4 tsp cookie-butter emulsion, 1 tsp Biscoff cookie butter, 1/4 tsp guar gum, and a pinch of salt until smooth. Freeze level 24 hours, then spin on Lite Ice Cream.",
+        "image": "/images/crumbl-biscoff-skillet-cookie-creami/hero-polished.webp",
+        "imageAlt": "Crumbl Biscoff Skillet Cookie Creami pint with creamy cookie-butter ice cream, marshmallow swirl, warm Biscoff drizzle, and crushed biscuits"
+      },
+      {
+        "text": "MIX IN BISCOFF BISCUIT & MARSHMALLOW CREME: Make a well in the center of the spun pint, add 1 Lotus Biscoff biscuit and 1 tbsp marshmallow creme, and run MIX-IN for an ultra-thick, gooey cookie-butter texture.",
+        "image": "/images/crumbl-biscoff-skillet-cookie-creami/hero-polished.webp",
+        "imageAlt": "Thick marshmallow-swirled Biscoff Skillet Cookie Creami pint"
+      },
+      {
+        "text": "WARM BISCOFF-MAPLE DRIZZLE & CRUSH SECOND BISCUIT: Warm 1/2 tbsp sugar-free maple syrup with 1 tsp Biscoff cookie butter and stir smooth. Drizzle right over the pint and crush the second Lotus Biscoff biscuit on top.",
+        "image": "/images/crumbl-biscoff-skillet-cookie-creami/hero-polished.webp",
+        "imageAlt": "Finished 10/10 Crumbl Biscoff Skillet Cookie Creami crowned with warm golden cookie-butter drizzle and crushed Biscoff crumbles"
+      }
+    ],
+    "socialHashtags": [
+      "#CrumblCreamiCut",
+      "#NinjaCreami",
+      "#BiscoffCreami",
+      "#ProteinIceCream",
+      "#TheSplitPlate"
+    ],
+    "socialImages": [
+      "/images/crumbl-biscoff-skillet-cookie-creami/hero-polished.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "CrumblCreamiCut • 10/10 Fairlife Base",
+      "heroAccent": "amber",
+      "heroTitle": "Crumbl Biscoff® Skillet Cookie Creami",
+      "heroPhotoPosition": "center 50%",
+      "heroStats": [
+        {
+          "value": "~260 cal",
+          "label": "vs 640 Crumbl cookie"
+        },
+        {
+          "value": "18g P",
+          "label": "whole pint"
+        },
+        {
+          "value": "10/10",
+          "label": "best cookie butter"
+        }
+      ],
+      "heroPhoto": "/images/crumbl-biscoff-skillet-cookie-creami/hero-polished.webp",
+      "hook": "This is the best cookie butter ice cream recipe on the internet — 10/10. Crumbl's Biscoff Skillet Cookie is 640 calories; my Fairlife + marshmallow creme Creami pint is ~260 calories and 18g protein.",
+      "captionTitle": "Crumbl Biscoff® Skillet Cookie Creami • 10/10 (~260 cal / 18g P)",
+      "captionBody": "This is the best cookie butter ice cream recipe on the internet. I gave it a 10/10.\n\nCrumbl Biscoff Skillet Cookie: 640 cal · 7g protein.\nMy Fairlife-base Creami: ~260 cal · 18g protein for the whole pint.\n\n#CrumblCreamiCut #NinjaCreami #BiscoffCreami #TheSplitPlate",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Fairlife Base (No Whey Needed)",
+          "items": [
+            {
+              "quantity": "1¼ cups",
+              "text": "Fat-free Fairlife ultra-filtered milk"
+            },
+            {
+              "quantity": "5 pumps + 1/4 tsp",
+              "text": "SF cookie-butter syrup + cookie-butter emulsion"
+            },
+            {
+              "quantity": "1 tsp",
+              "text": "Biscoff cookie butter + 1/4 tsp guar gum + pinch salt"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "accent": "coral",
+          "heading": "Mix-In & Warm Skillet Topping",
+          "items": [
+            {
+              "quantity": "Mix-in",
+              "text": "1 Lotus Biscoff biscuit + 1 tbsp marshmallow creme"
+            },
+            {
+              "quantity": "Warm drizzle",
+              "text": "1/2 tbsp SF maple syrup + 1 tsp Biscoff cookie butter"
+            },
+            {
+              "quantity": "Crunch",
+              "text": "1 Lotus Biscoff biscuit, crushed on top"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/crumbl-biscoff-skillet-cookie-creami/hero-polished.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Blend, Marshmallow Mix-In & Warm Drizzle",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Blend Fairlife cookie-butter base & freeze 24 hr",
+              "body": "Blend Fairlife, SF cookie-butter syrup, emulsion, 1 tsp Biscoff, guar gum, and salt; freeze level 24 hr and spin Lite Ice Cream."
+            },
+            {
+              "number": 2,
+              "heading": "Mix in 1 Biscoff + 1 tbsp marshmallow creme",
+              "body": "Pack both into the center well and run MIX-IN for thick, gooey texture."
+            },
+            {
+              "number": 3,
+              "heading": "Warm maple-Biscoff drizzle & crushed Biscoff",
+              "body": "Warm 1/2 tbsp SF maple syrup with 1 tsp Biscoff, drizzle over the pint, and crush the second biscuit on top."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/crumbl-biscoff-skillet-cookie-creami/hero-polished.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/crumbl-biscoff-skillet-cookie-creami/hero-polished.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "Whole Pint: ~260 cal · 18g Protein (10/10)",
+          "items": [
+            {
+              "text": "Day 19 MacroFactor logged 259 cal / 18g P vs. 640 cal / 7g P for Crumbl's whole Biscoff® Skillet Cookie. Updated Fairlife-only edition (distinct from the earlier 340 cal whey-base Biscoff Skillet Creami)."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "Team Biscoff cookie butter or team peanut butter for your ultimate Creami?"
+    },
+    "macroHonesty": "Day 19 MacroFactor whole-pint log: 259 calories and 18g protein (rounded to ~260 cal / 18g P) — 1¼ cups fat-free Fairlife (100 cal / 16g P) + 2 tsp Biscoff cookie butter split between base & topping (56 cal / 1g P) + 2 Lotus Biscoff biscuits split between mix-in & topping (75 cal / 1g P) + 1/2 tbsp SF maple syrup (5 cal) + 1 tbsp marshmallow creme (23 cal). Five pumps SF cookie-butter syrup and 1/4 tsp cookie-butter emulsion were confirmed after the log (exact brand labels unavailable). Distinct from the older 340 cal / 42g P whey-base Biscoff Skillet Creami (/cookbook/biscoff-skillet-creami).",
+    "editorialNotes": [
+      "Approved FINAL package: Crumbl Biscoff Skillet Cookie Creami (#966, Dec 18, 2026). Note: output/Biscoff-Skillet-Creami-4K-HDR.mp4 was empty on Drive during Dec 26 scan; video will be linked once uploaded.",
+      "Hero AI-polished; step photos share hero cleanly during HTTP 429 image quota cooldown."
     ]
   }
 ];
