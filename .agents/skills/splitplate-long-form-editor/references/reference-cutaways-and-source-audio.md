@@ -4,6 +4,8 @@ Tushar confirmed the reference and source-audio direction after Mac Brûlée on 
 
 ## Plan at least four references
 
+Confirmed December 27, 2026 — Rule 3: mix the reference clips. Do not use only old films. New films, memes and any viral references also work. Mix them within each film. Keep at least four distinct, fresh references. Routine labels and animations do not count toward the four. Working default: log each source, and tell Tushar before the final render if a clip could lead to a copyright claim.
+
 Build **at least four distinct references** into each full-length edit. Spread them across the film, such as the opening or early prep, middle of the cook, buildup, and payoff. Let the spoken line or visible action choose the placement. This replaces the earlier one-or-two-insert pilot guidance.
 
 A reference can be a relevant movie or meme excerpt, a recognizable audio-only cue, or an original animation that clearly invokes a specific reference. Count a picture and its sound as one beat. Count a repeated callback once. Routine recipe labels, subscriber graphics, countdowns and generic effects can help pacing alongside the four references.

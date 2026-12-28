@@ -5,9 +5,22 @@ description: Edit or review The Split Plate long-form YouTube videos from real f
 
 # Split Plate long-form editor
 
+Confirmed December 27, 2026 — Rule 1: check how every clip was filmed before editing. This is a required first step. In the pot pie film, nine landscape clips had a false portrait tag, the edit trusted it, and the layout came out wrong.
+
+- Do not trust the rotation tag, displayed orientation or ffprobe result alone. A phone pointing straight down can save landscape footage as portrait.
+- View a frame of every clip with auto-rotation off and on. Compare the hands, table and nearby clips from the same camera.
+- If it was filmed landscape, ignore the wrong tag through the whole edit, including promos.
+- STOP before paid voice, layout work or a 4K render. Show Tushar a small picture of each clip and the count, such as "13 landscape, 0 portrait", and wait for his OK.
+- If Tushar says the footage is landscape, check the picture before disagreeing.
+- When two cameras filmed the same action, use the landscape one for the long-form film.
+
+Confirmed December 27, 2026 — Rule 4: protect the budget. Get the layout right in a small, low-cost preview before any 4K render. Do not start an extra version or a redo without asking Tushar first.
+
 For thumbnail artwork, use [splitplate-thumbnail-creator](../splitplate-thumbnail-creator/SKILL.md). It bundles Tushar's real face references, approved reaction examples and current ImageGen likeness rules; create a separate landscape composition for the main film.
 
-For themed compilations that place portrait cooking beside a square explanatory panel, and for their infographic-led companion shorts, read [infographic video instructions](../../../docs/video/infographic-video-agent-instructions.md) and use [splitplate-infographic-video](../splitplate-infographic-video/SKILL.md). This format is not a replacement for every standalone recipe short or native landscape cooking film.
+For themed compilations that place portrait cooking beside a square explanatory panel, and for their infographic-led companion shorts, read [infographic video instructions](../../../docs/video/infographic-video-agent-instructions.md) and use [splitplate-infographic-video](../splitplate-infographic-video/SKILL.md). This format is not a replacement for every standalone recipe short or native landscape cooking film. Use that presentation style only when ALL of the cooking footage was filmed portrait.
+
+Confirmed December 27, 2026 — Rule 2: any landscape footage means full-screen and lively. Do not put video on one side with a text or graphic panel on the other. Make the whole film full-screen 16:9. Add animations throughout to keep it lively, such as moving titles, ingredient pop-ins, timers, arrows and playful sounds. Keep food, hands and faces clear. Use presentation style only when ALL of the cooking footage was filmed portrait. Working default: crop portrait clips to fill the screen, or choose another shot. Do not add a panel.
 
 Confirmed October 27, 2026: Marcus must always play at regular speed (provider speed 1.0 and timeline playback rate 1.0). Never slow his narration with atempo, time-stretching or added silence to reach a duration target. Keep pauses within and between narration excerpts at no more than one second; trim excess quiet and ripple picture/captions while preserving the correct cooking-action match. Measure the rendered narration gaps and review the joins. Intentional branded intro, genuine recorded dialogue, and the requested music-backed nutrition/watch-next sequence are separate scenes, not excuses for narration padding. If the required runtime needs more content, ask Tushar for real stories and obtain approval for exact added paid narration. Do not silently shorten a film below his minimum or retrofit previously approved releases.
 
@@ -29,7 +42,7 @@ For an actual HyperFrames project, read `FRAMEWORK__hyperframes__SKILL.md`, resu
 
 ## Picture first, narration against it
 
-For future long-form edits, follow [Reference cutaways and source audio](references/reference-cutaways-and-source-audio.md). Plan at least four distinct, relevant references per film. Research fresh sources for each episode, use suitable source sound at several beats, and give each insert room for its setup and payoff.
+For future long-form edits, follow [Reference cutaways and source audio](references/reference-cutaways-and-source-audio.md). Plan at least four distinct, relevant references per film. Research fresh sources for each episode, use suitable source sound at several beats, and give each insert room for its setup and payoff. Confirmed December 27, 2026 — Rule 3: mix the reference clips. Do not use only old films. New films, memes and any viral references also work. Mix them within each film. Keep at least four distinct, fresh references. Routine labels and animations do not count toward the four. Working default: log each source, and tell Tushar before the final render if a clip could lead to a copyright claim.
 
 Confirmed October 31, 2026: recipe narration is the main thread. Explain the visible ingredient/action, source-backed quantity or method, and useful checkpoint as the cook happens. Personal stories fill genuine process/waiting gaps only after the important recipe action is explained; do not run a life-story read over un-narrated measuring, blending, spins, mix-ins or finishing. Build the chronological recipe/action map first, then fit short relevant stories into its remaining space. Never announce a completed mix-in or texture result before that step has happened on screen. Audit every main recipe action against its actual narration before offering a preview. The minimum runtime does not justify making the film story-led or padding active cooking with unrelated anecdotes.
 
@@ -52,11 +65,11 @@ Confirmed October 25, 2026, at 1:27 of the Creami review: in-story cards must be
 
 Confirmed October 25, 2026, Creami review: the narration worked, but repeated picture made the nine-minute film feel repetitive. Preserve approved narration when correcting this defect. Before presenting a long-form review, audit source-file in/out overlaps across the entire main film, not only within each chapter. Do not restart the same selected window in each story section. Prefer new, useful actions in a clear process sequence; exclude setup, phone checks and aimless movement. A short intentional hook/payoff callback may reuse a moment, but must be documented and serve a purpose. Report repeated seconds and inspect visually similar actions as well: different timecodes of the same repetitive stirring are not automatically engaging. Never pad to the duration target with loops or stretched waiting.
 
-Use brief HyperFrames house-style text at meaningful chapter **and topic** changes, including a shift from recipe explanation to a family story. Keep it as readable text over the active picture, with restrained entrance/exit motion and shot-aware placement; avoid opaque panels or full-screen story cards. Use the short-form house typography/colors at landscape-safe sizes rather than copying its entire layout.
+Use brief HyperFrames house-style text at meaningful chapter **and topic** changes, including a shift from recipe explanation to a family story. Keep it as readable text over the active picture, with lively, purposeful motion and shot-aware placement; avoid opaque panels or full-screen story cards. Use the short-form house typography/colors at landscape-safe sizes rather than copying its entire layout.
 
 For Crumbl Creami Cut, include a concise opening explaining the cookie-to-high-protein-ice-cream concept, naming the actual filmed-week lineup, and inviting viewers to the build, tasting and relevant family stories. Verify official flavor names for the filmed week; a live homepage may already show next week. Finished-dessert footage may repeat in the opening when explicitly authorized, with that exception recorded; it does not permit body loops or repeated cooking stages.
 
-For future films, read [Long-form engagement](references/long-form-engagement.md) before planning the opening and picture edit. Apply the confirmed direction to improve engagement through a food-first promise, useful reveals, genuine personal moments and a clear payoff. Use the reference's graphics and sound options selectively; its Sam the Cooking Guy review is sampled visual/caption evidence with audio and motion limits, not a fully watched or measured retention study. Preserve The Split Plate's own voice and current picture/export rules.
+For future films, read [Long-form engagement](references/long-form-engagement.md) before planning the opening and picture edit. Apply the confirmed direction to improve engagement through a food-first promise, useful reveals, genuine personal moments and a clear payoff. On landscape films, treat animation as a normal part of the edit, not an optional test; keep food, hands and faces clear. Its Sam the Cooking Guy review is sampled visual/caption evidence with audio and motion limits, not a fully watched or measured retention study. Preserve The Split Plate's own voice and current picture/export rules.
 
 ## Narration and credits
 

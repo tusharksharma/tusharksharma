@@ -42,11 +42,13 @@ During an edit review, flag long stretches with no new action, information or fe
 
 For future shoots, capture a clean finished-food action, key technique close-ups, a brief face-to-camera thought, actual tasting, and both plates when relevant. Treat missing coverage as a pickup suggestion; never manufacture a taste verdict or family response.
 
-### Original graphics and animation options
+### Original graphics and animation
+
+Confirmed December 27, 2026: animation is a normal part of landscape films, not an optional test. When any cooking footage was filmed landscape, keep the whole film full-screen 16:9 and add animations throughout to keep it lively, such as moving titles, ingredient pop-ins, timers, arrows and playful sounds. Keep food, hands and faces clear.
 
 Use the established Split Plate type and assets. Prefer a brief dish title over real food, compact ingredient/checkpoint labels, a simple elapsed-time cue, and a purposeful adult/kid plate comparison. Keep text away from hands and the food being explained.
 
-For the next edit, test a restrained slide/fade for a chapter label, a small pop-in on one key takeaway, or a line/arrow that identifies the exact texture being discussed. Starting proposals: approximately 0.2–0.35-second entrances and 2–3-second text holds, extended when reading needs it. These are our original design settings, not verified Sam measurements. Avoid constant bouncing captions, a full-screen scrim, or a lengthy animated intro.
+Use lively, purposeful motion throughout: a moving chapter title, a small pop-in on a key takeaway, a timer, or a line/arrow that identifies the exact texture being discussed. Starting proposals: approximately 0.2–0.35-second entrances and 2–3-second text holds, extended when reading needs it. These are our original design settings, not verified Sam measurements. Avoid constant bouncing captions, a full-screen scrim, or a lengthy animated intro.
 
 A brief monochrome teaser is an optional deliberate treatment, not a new default grade. Keep the normal film naturally colored. Do not copy Sam's chef figure, logo, subscription animation, branded assets, jokes, scripts or exact sequence.
 
@@ -159,6 +161,8 @@ An editor aside can gently acknowledge a real discrepancy or self-directed joke.
 Use a simple side-by-side comparison when both sides show real, comparable evidence: adult/kid plates, two tested methods, or before/after cooking states. Match scale, label relevant differences and identify another batch when applicable. Do not manufacture a comparison from unrelated dishes.
 
 ### Motion restraint and QA
+
+Landscape films still use lively titles, ingredient pop-ins, timers, arrows and playful sounds throughout. Keep comic punch-ins, shakes and motion-blur accents brief, and omit any flourish that hides food, hands or faces.
 
 A small punch-in at a cut point can emphasize a real expression or texture. The supplied 10–20% crop suggestion and prior 120–150% scale range are candidate treatments, not stacked effects or mandatory settings. Preserve the 4K/approximately 60 fps master, adapt crop per shot and inspect encoded detail.
 
