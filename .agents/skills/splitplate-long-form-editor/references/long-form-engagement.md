@@ -46,6 +46,8 @@ For future shoots, capture a clean finished-food action, key technique close-ups
 
 Confirmed December 27, 2026: animation is a normal part of landscape films, not an optional test. When any cooking footage was filmed landscape, keep the whole film full-screen 16:9 and add animations throughout to keep it lively, such as moving titles, ingredient pop-ins, timers, arrows and playful sounds. Keep food, hands and faces clear.
 
+For full-screen films, read [Animated graphics](animated-graphics.md) before planning graphics. Where this section and that reference differ on timing or how often graphics appear, `animated-graphics.md` wins for full-screen films. Portrait-only presentation films keep their own rules.
+
 Use the established Split Plate type and assets. Prefer a brief dish title over real food, compact ingredient/checkpoint labels, a simple elapsed-time cue, and a purposeful adult/kid plate comparison. Keep text away from hands and the food being explained.
 
 Use lively, purposeful motion throughout: a moving chapter title, a small pop-in on a key takeaway, a timer, or a line/arrow that identifies the exact texture being discussed. Starting proposals: approximately 0.2–0.35-second entrances and 2–3-second text holds, extended when reading needs it. These are our original design settings, not verified Sam measurements. Avoid constant bouncing captions, a full-screen scrim, or a lengthy animated intro.
