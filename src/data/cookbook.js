@@ -181,7 +181,8 @@ export const sauces = [
     heroImage: "/images/high-protein-caesar-dressing/hero-high-protein-caesar.webp",
     video: "/videos/high-protein-caesar-dressing/sauce-series-episode-6-high-protein-caesar-marcus.mp4",
     socialImages: [
-      "/images/high-protein-caesar-dressing/ingredient-kroger-cottage-cheese.webp",
+      "/images/high-protein-caesar-dressing/ingredient-good-culture-cottage-cheese.webp",
+      "/images/high-protein-caesar-dressing/ingredient-dijon-mustard.webp",
       "/images/high-protein-caesar-dressing/ingredient-greek-yogurt.webp",
       "/images/high-protein-caesar-dressing/ingredient-lemon.webp",
       "/images/high-protein-caesar-dressing/ingredient-condiments.webp",
@@ -189,28 +190,28 @@ export const sauces = [
       "/images/high-protein-caesar-dressing/final-texture.webp",
     ],
     flavorProfile: "Creamy, tangy, savory, Parmesan-forward — restaurant Caesar body without the oil bomb",
-    calories: 485,
+    calories: 475,
     caloriesPerServing: 30,
-    protein: 47,
+    protein: 48,
     proteinPerServing: 3,
     servings: 16,
     time: "5 min",
     bestFor: ["Caesar salad", "Chicken Smash Caesar Tacos", "Grilled chicken", "Wraps", "Rice bowls", "Roasted vegetables"],
-    useThisWhen: "You want a low-calorie Caesar that still eats like the real thing. A cottage-cheese-and-Greek-yogurt base does the creamy work, Parmesan and a tablespoon of olive oil carry the richness, and fish sauce plus Worcestershire supply the anchovy-savory backbone. It is not a free sauce — the olive oil and Parmesan materially contribute — but the whole ~2-cup batch is about 485 calories and 47g protein, which is where the macro lever lives. Bolthouse used to be Tushar's go-to; this homemade version is the preferred low-calorie Caesar now.",
+    useThisWhen: "You want a low-calorie Caesar that still eats like the real thing. A cottage-cheese-and-Greek-yogurt base does the creamy work, Parmesan and a tablespoon of olive oil carry the richness, and fish sauce plus Worcestershire supply the anchovy-savory backbone. It is not a free sauce — the olive oil and Parmesan materially contribute — but the whole ~2-cup batch is about 475 calories and 48g protein, which is where the macro lever lives. Bolthouse used to be Tushar's go-to; this homemade version is the preferred low-calorie Caesar now.",
     flavorTarget: "First taste: creamy, tangy Caesar. Mid: Parmesan and umami depth from the fish sauce and Worcestershire. Finish: a clean acidic lift from lemon that keeps it from reading heavy. NOT oily, NOT mayonnaise-forward.",
     splitNote: {
       adult: "Full recipe as written. 2 tbsp dresses about 1 cup of romaine.",
       kid: "Same dressing works for kids — it is not spicy. Start with 1 tbsp tossed through their lettuce, or serve on the side for dipping.",
     },
-    allergens: ["dairy", "fish"],
+    allergens: ["dairy", "fish", "mustard"],
     ingredients: [
-      "1 cup Kroger 2% cottage cheese",
+      "1 cup Good Culture 2% cottage cheese",
       "75g fat-free Greek yogurt",
       "2 tbsp Fairlife fat-free ultra-filtered milk",
       "2 tbsp lemon juice",
       "1/2 tbsp fish sauce",
       "1/2 tbsp Worcestershire sauce",
-      "1/2 tbsp yellow mustard",
+      "1/2 tbsp Dijon mustard",
       "1/2 tbsp SPG seasoning",
       "1 oz Parmesan",
       "1 tbsp olive oil",
@@ -227,11 +228,11 @@ export const sauces = [
       { problem: "Too sharp / acidic", fix: "Blend in a spoon more cottage cheese or yogurt to round it out." },
     ],
     brands: [
-      { name: "Kroger", item: "2% Small-Curd Cottage Cheese", why: "The protein base — 90 cal and 13g protein per half cup on the filmed label. Blends into a creamy Caesar body with no gums.", url: "https://www.kroger.com/p/kroger-2-lowfat-small-curd-cottage-cheese/0001111045043" },
+      { name: "Good Culture", item: "2% Low-Fat Classic Cottage Cheese", why: "The protein base: 80 cal and 14g protein per half cup. Blends into a creamy Caesar body.", url: "https://www.heb.com/product-detail/good-culture-2-low-fat-classic-cottage-cheese-16-oz/2156390" },
       { name: "Fairlife", item: "Fat-Free Ultra-Filtered Milk", why: "Loosens the texture without watering down flavor or adding real calories.", image: "/images/brands/fairlife-milk.png", url: "https://fairlife.com/ultra-filtered-milk/fat-free-skim-milk/" },
       { name: "Fage", item: "Total 0% Greek Yogurt", why: "Adds tang and protein to the base without fat.", image: "/images/brands/fage-yogurt.jpg", url: "https://usa.fage/products/yogurt/fage-total-0" },
     ],
-    macroHonesty: "Whole ~2-cup batch ≈ 485 cal / 47g protein; about 30 cal / 3g protein per 2 tbsp at roughly 15-16 servings. Anchored on Kroger 2% cottage cheese at 90 cal / 13g protein per half cup (filmed label), plus 75g fat-free Greek yogurt, 1 oz Parmesan, and 1 tbsp olive oil — the oil and Parmesan are real calories, so this is low-calorie, not free. Final per-serving values depend on your measured finished yield. Rounded from creator-supplied quantities and product labels.",
+    macroHonesty: "Whole ~2-cup batch ≈ 475 cal / 48g protein; about 30 cal / 3g protein per 2 tbsp at about 16 servings. Based on Good Culture 2% cottage cheese at 80 cal / 14g protein per half cup, plus 75g fat-free Greek yogurt, 1 oz Parmesan and 1 tbsp olive oil. The oil and Parmesan are real calories, so this is low-calorie, not free. Final per-serving values depend on your measured yield. Estimated from product labels and standard food values.",
     mealPrep: {
       storage: "Refrigerate promptly in a sealed container. Stir before serving — a little separation is normal.",
       lasts: "4-5 days.",
@@ -4699,6 +4700,179 @@ export const breakfasts = [
     "editorialNotes": [
       "Approved FINAL package: Steak & Egg Protein Bowl (#968, Dec 18, 2026). Video: Steak-and-Egg-Protein-Bowl-4K-HDR.mp4.",
       "Hero AI-polished; Step 1 4K-graded from clean Cover-Source.jpg."
+    ]
+  },
+  {
+    "id": "easy-swap-egg-and-cheese-toast",
+    "imagePosition": "center 50%",
+    "title": "Easy Swap Egg & Cheese on Toast",
+    "tagline": "Egg and cheese on toast, about 200 calories lighter (est.): swap white bread for Inked Keto sourdough, cheddar for Velveeta Shreds, and butter for two 25-cal Laughing Cow wedges while keeping two whole eggs — ~310 calories and ~30g protein vs. ~510 calories for regular egg-and-cheese toast.",
+    "heroImage": "/images/easy-swap-egg-and-cheese-toast/hero-polished.webp",
+    "prepImage": "/images/easy-swap-egg-and-cheese-toast/step-2-melty-egg-fold.webp",
+    "prepImageCaption": "Two beaten whole eggs cooked flat in a nonstick pan with Velveeta Shreds melting right across the center before folding onto Laughing Cow keto sourdough toast.",
+    "video": "/videos/easy-swap-egg-and-cheese-toast/Easy-Swap-Egg-and-Cheese-Toast.mp4",
+    "videoPoster": "/images/easy-swap-egg-and-cheese-toast/hero-polished.webp",
+    "calories": 310,
+    "caloriesPerServing": 310,
+    "protein": 30,
+    "proteinPerServing": 30,
+    "servings": 1,
+    "servingSize": "2 open-faced slices (2 slices keto sourdough + 2 large eggs + 1/4 cup Velveeta Shreds + 2 Laughing Cow wedges)",
+    "time": "8 min",
+    "flavorProfile": "Crisp golden sourdough toast layered with creamy Laughing Cow cheese and warm, folded whole eggs oozing melted Velveeta",
+    "bestFor": [
+      "~200 fewer calories than regular egg & cheese toast",
+      "Keeps 2 real whole eggs (no egg-white punishment)",
+      "~310 cal & ~30g protein (est.)",
+      "8-minute weekday breakfast"
+    ],
+    "useThisWhen": "You want classic melty egg and cheese on toast without a 510-calorie hit — swapping bread, cheese, and butter (Laughing Cow on toast is the game changer) saves about 200 calories while keeping two real whole eggs.",
+    "flavorTarget": "Crunchy butter-free toast that still tastes rich and creamy thanks to Laughing Cow spread edge-to-edge under gooey folded Velveeta eggs.",
+    "coreRatio": "Easy Swap (2 Inked Keto Sourdough 60 cal + 1/4 cup Velveeta Shreds 60 cal + 2 Laughing Cow wedges 50 cal + 2 large eggs 143 cal = ~313 cal / ~30g P est.) vs. Regular (2 white bread 154 cal + 1/4 cup cheddar 113 cal + 1 tbsp butter 102 cal + 2 large eggs 143 cal = ~512 cal) — ~200 calories saved.",
+    "splitNote": {
+      "adult": "Full 2-slice breakfast plate: ~310 calories and ~30g protein (est.).",
+      "kid": "Kids love the creamy Laughing Cow toast and mild melted Velveeta folded egg — serve 1 slice (half the egg) on regular or keto sourdough."
+    },
+    "allergens": [
+      "egg",
+      "dairy",
+      "wheat"
+    ],
+    "ingredients": [
+      "2 slices Inked Keto Sourdough bread (60 cal)",
+      "2 large whole eggs (143 cal)",
+      "About 1/4 cup (28 g) Velveeta Shreds Original (60 cal)",
+      "2 Laughing Cow cheese wedges, 25 calories each (50 cal)"
+    ],
+    "steps": [
+      {
+        "text": "TOAST SOURDOUGH & SPREAD LAUGHING COW: Toast 2 slices of Inked Keto Sourdough until golden and crisp, then spread one 25-calorie Laughing Cow wedge edge-to-edge on each hot slice in place of butter.",
+        "image": "/images/easy-swap-egg-and-cheese-toast/step-1-laughing-cow-toast.webp",
+        "imageAlt": "Two crisp golden sourdough toast slices spread edge-to-edge with creamy Laughing Cow cheese on a grey stoneware plate"
+      },
+      {
+        "text": "COOK FLAT EGGS & MELT VELVEETA SHREDS: Beat 2 large whole eggs and pour flat into a dry nonstick skillet over medium-low heat. Scatter about 1/4 cup (28 g) Velveeta Shreds Original across the eggs, fold gently, and cook until just set and glossy-melted.",
+        "image": "/images/easy-swap-egg-and-cheese-toast/step-2-melty-egg-fold.webp",
+        "imageAlt": "Flat-cooked two-egg omelet in a nonstick skillet topped with melting golden Velveeta shreds"
+      },
+      {
+        "text": "HALVE & PLATE ON TOAST: Cut the cheesy folded egg in two, lay half onto each Laughing Cow toast slice, crack a little black pepper over top if desired, and serve hot.",
+        "image": "/images/easy-swap-egg-and-cheese-toast/hero-polished.webp",
+        "imageAlt": "Two open-faced Easy Swap Egg and Cheese sourdough toasts oozing melted cheddar on a matte grey plate over oak wood"
+      }
+    ],
+    "socialHashtags": [
+      "#easyswap",
+      "#eggandcheese",
+      "#breakfastideas",
+      "#lowercalorie",
+      "#thesplitplate"
+    ],
+    "socialImages": [
+      "/images/easy-swap-egg-and-cheese-toast/step-1-laughing-cow-toast.webp",
+      "/images/easy-swap-egg-and-cheese-toast/step-2-melty-egg-fold.webp"
+    ],
+    "socialCarousel": {
+      "heroBadge": "3 Easy Swaps • ~200 Cal Saved",
+      "heroAccent": "amber",
+      "heroTitle": "Easy Swap Egg & Cheese on Toast",
+      "heroPhotoPosition": "center 50%",
+      "heroStats": [
+        {
+          "value": "~310 cal",
+          "label": "vs ~510 regular"
+        },
+        {
+          "value": "~30g P",
+          "label": "est. 2 slices"
+        },
+        {
+          "value": "3 swaps",
+          "label": "whole eggs stay"
+        }
+      ],
+      "heroPhoto": "/images/easy-swap-egg-and-cheese-toast/hero-polished.webp",
+      "hook": "Egg and cheese on toast, about 200 calories lighter (est.): keto sourdough, Velveeta Shreds, and Laughing Cow instead of butter — while keeping two real whole eggs.",
+      "captionTitle": "Easy Swap Egg & Cheese on Toast • ~310 cal (~200 Cal Saved)",
+      "captionBody": "Egg and cheese on toast, about 200 calories lighter (est.). Three easy swaps:\n🍞 Regular white bread → keto sourdough\n🧀 Regular cheddar → Velveeta Shreds\n🐄 Butter → Laughing Cow, the game changer\n\nAbout 510 calories down to about 310 for 2 slices and 2 whole eggs.\n\n#easyswap #eggandcheese #breakfastideas #lowercalorie #thesplitplate",
+      "ingredientGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "Three Easy Swaps (~310 cal · ~30g P est.)",
+          "items": [
+            {
+              "quantity": "2 slices",
+              "text": "Inked Keto Sourdough (60 cal vs 154 white bread)"
+            },
+            {
+              "quantity": "1/4 cup (28 g)",
+              "text": "Velveeta Shreds Original (60 cal vs 113 cheddar)"
+            },
+            {
+              "quantity": "2 wedges",
+              "text": "Laughing Cow 25-cal wedges (50 cal vs 102 butter)"
+            },
+            {
+              "quantity": "2 large",
+              "text": "Whole eggs — they stay (143 cal)"
+            }
+          ]
+        }
+      ],
+      "ingredientCardPhotos": [
+        "/images/easy-swap-egg-and-cheese-toast/step-1-laughing-cow-toast.webp",
+        "/images/easy-swap-egg-and-cheese-toast/step-2-melty-egg-fold.webp"
+      ],
+      "methodGroups": [
+        {
+          "card": 1,
+          "accent": "amber",
+          "heading": "8-Minute Skillet & Toast",
+          "items": [
+            {
+              "number": 1,
+              "heading": "Toast keto sourdough & spread Laughing Cow",
+              "body": "Toast 2 slices Inked Keto Sourdough crisp and spread 1 Laughing Cow wedge on each slice instead of butter."
+            },
+            {
+              "number": 2,
+              "heading": "Cook flat whole eggs & melt Velveeta Shreds",
+              "body": "Beat 2 whole eggs, cook flat in a dry nonstick pan, scatter 1/4 cup Velveeta Shreds, and fold until melted."
+            },
+            {
+              "number": 3,
+              "heading": "Cut in two & serve hot",
+              "body": "Split the cheesy folded omelet across both Laughing Cow toast slices."
+            }
+          ]
+        }
+      ],
+      "methodCardPhotos": [
+        "/images/easy-swap-egg-and-cheese-toast/step-2-melty-egg-fold.webp",
+        "/images/easy-swap-egg-and-cheese-toast/hero-polished.webp"
+      ],
+      "servingPhoto": {
+        "src": "/images/easy-swap-egg-and-cheese-toast/hero-polished.webp",
+        "layout": "side"
+      },
+      "servingGroups": [
+        {
+          "accent": "coral",
+          "heading": "2 Slices + 2 Whole Eggs: ~310 cal (est.) vs ~510 Regular",
+          "items": [
+            {
+              "text": "Unrounded estimate: 313 cal (~30g protein) vs 512 cal regular white bread, cheddar, and butter — ~199–200 calories saved."
+            }
+          ]
+        }
+      ],
+      "engagementQuestion": "Which swap would you try first: keto sourdough, Velveeta Shreds, or Laughing Cow?"
+    },
+    "macroHonesty": "Estimated from confirmed package labels and USDA values (ingredients were confirmed by Tushar on Dec 26, 2026 without weighing): 2 slices Inked Keto Sourdough (60 cal / ~8g P) + 1/4 cup (28 g) Velveeta Shreds Original (60 cal / ~5g P) + 2 Laughing Cow 25-cal wedges (50 cal / ~4g P) + 2 large whole eggs (143 cal / ~12.6g P, USDA 171287) = 313 cal (~310 cal rounded) and ~30g protein est. Regular comparison: 2 slices white bread (154 cal) + 28 g cheddar (113 cal) + 1 tbsp butter (102 cal) + 2 eggs (143 cal) = 512 cal (~510 cal rounded), saving ~200 calories (est.).",
+    "editorialNotes": [
+      "Approved package: Easy Swap: Egg and Cheese on Toast (Dec 26, 2026). Video: Easy-Swap-Egg-and-Cheese-Toast.mp4.",
+      "3/3 AI-polished 9:16 editorial photos."
     ]
   }
 ];

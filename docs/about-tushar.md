@@ -867,4 +867,31 @@ From Tushar's late-December Idea Log script packages (`Skip-the-I-Was-So-Bad-Spe
 - **Voice & playful editing:** Extends BIO-131 — chooses his own Tushar voice even when older scripts name Marcus (e.g., Meatball Donut Box), and welcomes energetic, playful editing (sound effects, rewind gags, ducked seasonal instrumentals under bookend voice lines) when he asks for extra fun.
 
 
+## Confirmed swaps, freezer staples, family dinners, and long-form rules — December 26–28, 2026
+
+Source: Confirmed `Updates to About Me.md` and `Message-for-Grokbot.md` handoffs from `Easy-Swap-Egg-and-Cheese-Toast-Package`, `Freezer-Tikka-Masala-and-Roti-Package`, `Perdue-Powered-Chicken-Bites-Review-Package`, `Chicken-Pot-Pie-Longform`, and `Chili-Onion-Longform` (December 26–28, 2026 Pacific). Checked against existing biography entries for overlap before merging; extends BIO-131, BIO-148, and BIO-152 without replacing earlier dated accounts.
+
+### BIO-153: Easy Swap breakfast philosophy and lively Tushar voice delivery
+
+Tushar calls spreading a 25-calorie Laughing Cow wedge instead of butter on toast a "game changer." For lighter egg and cheese on toast, he swaps the bread (Inked Keto sourdough), cheese (Velveeta Shreds — choosing to name Velveeta directly), and spread (Laughing Cow), while keeping whole eggs ("we can do egg beaters but we are not cruel"). On voiceover delivery (extending BIO-131 and BIO-152), he wants his Tushar voice never to sound boring — matching the lively delivery from his second Meatball Donut Box take.
+
+### BIO-154: Freezer staple Indian dinner — Sukhi's Tikka Masala and Haldiram's rotis
+
+Sukhi's Chicken Tikka Masala (36 oz two-pouch pack from Costco) and Haldiram's Phulka Rotis (from an Indian grocery store) are always in Tushar's freezer. His usual plate is a double serving of chicken (10 oz) with 3 rotis (~565 cal, ~50 g protein, ~1,350 mg sodium), ready in about 15 minutes once the chicken is thawed. In his opinion it feels made from scratch rather than frozen or full of preservatives (opinion, not a label claim).
+
+### BIO-155: Breaded chicken bites hierarchy — Perdue Powered as new go-to
+
+Tushar rates Kirkland breaded chicken chunks best for taste and Realgood Nugget Chunks best for macros, and has adopted **Perdue Powered Lightly Breaded Chicken Bites** (20 g protein and 150 cal per 3 oz; found on sale at Sprouts for \$11.99, regularly \$14.99, dated Dec 28, 2026) as his new go-to because to him they taste like Kirkland. He air-fries a batch for the kids to dip and puts his portion in a salad or rice bowl. He also likes the Perdue Powered nuggets (20 g protein / 170 cal for 4 pieces) for the kids, replacing dino nuggets.
+
+### BIO-156: Chicken pot pie history, family preferences, and comfort-food swaps
+
+While recovering from influenza A in December 2026, Tushar let his wife pick dinner and she chose chicken pot pie — one of her favorites, which she prefers soupier with extra bone broth in some bowls. His first homemade pot pie was about ten years earlier (likely from Home Chef) before he macro-adapted it into a family staple. Because Costco chipotle chicken overpowered a prior batch, he switched to plain chicken thighs seasoned with salt, garlic, pepper, and onion powder. Both daughters finished their puff pastry and tried the filling (his older daughter is pickier about vegetables while his younger ate a lot; they keep offering without turning it into a battle). Because pot pie takes effort, making one batch of filling for two dinners makes it manageable ("I'm not giving up comfort food. I swap ingredients.").
+
+### BIO-157: Skillet-pan potato habit, Kinder's butter packets, and long-form video rules
+
+- **Cooking habits:** One of Tushar's favorite dinner patterns is chicken paired with a vegetable or starch. Seasoning chicken thighs ahead is better though not strictly necessary; he likes air-frying potatoes and then tossing them in the unwashed chicken pan to pick up the fond, and saves Kinder's garlic Parmesan butter packets because they are great on steak too.
+- **Long-form video rules:** Preserve original camera HDR color labels and verify finished renders against camera originals in a color-aware player before review. For long-form films, mix newer movies, memes, and viral moments alongside archival public-domain films — he is comfortable with copyright-claim risk on short clips for now and will revisit only if he gets a strike.
+
+
+
 

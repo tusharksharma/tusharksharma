@@ -112,6 +112,18 @@
       "destination": "https://github.com/tusharksharma/tusharksharma/releases/download/site-videos-2026-09/:filename"
     },
     {
+      "source": "/videos/chicken-pot-pie/Chicken-Pot-Pie-Promo-01-Listen-to-This.mp4",
+      "destination": "https://github.com/tusharma88/tsp-videos/releases/download/videos/Chicken-Pot-Pie-Promo-01-Listen-to-This.mp4"
+    },
+    {
+      "source": "/videos/chicken-pot-pie/Chicken-Pot-Pie-Promo-02-One-Filling-Two-Dinners.mp4",
+      "destination": "https://github.com/tusharma88/tsp-videos/releases/download/videos/Chicken-Pot-Pie-Promo-02-One-Filling-Two-Dinners.mp4"
+    },
+    {
+      "source": "/videos/chicken-pot-pie/Chicken-Pot-Pie-Promo-03-Chipotle-Took-Over.mp4",
+      "destination": "https://github.com/tusharma88/tsp-videos/releases/download/videos/Chicken-Pot-Pie-Promo-03-Chipotle-Took-Over.mp4"
+    },
+    {
       "source": "/videos/chicken-pot-pie/:filename(.+\\.mp4)",
       "destination": "https://github.com/tusharksharma/tusharksharma/releases/download/site-videos-2026-09/:filename"
     },

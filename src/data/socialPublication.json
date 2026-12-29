@@ -1383,5 +1383,10 @@
     "initialMainPostDate": "2027-01-01",
     "initialMainCreatedAt": "2027-01-01",
     "firstAddedAt": "2027-01-01"
+  },
+  "easy-swap-egg-and-cheese-toast": {
+    "initialMainPostDate": null,
+    "initialMainCreatedAt": "2026-12-26",
+    "firstAddedAt": "2026-12-28"
   }
 }

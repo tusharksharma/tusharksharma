@@ -12964,6 +12964,20 @@ const recipes = [
     },
     "slug": "chicken-pot-pie",
     "video": "/videos/chicken-pot-pie/ID.011.-.Chicken.Pot.Pie.mp4",
+    "videoVariants": [
+      {
+        "label": "Promo 1: Listen to This Pot Pie Crust",
+        "src": "/videos/chicken-pot-pie/Chicken-Pot-Pie-Promo-01-Listen-to-This.mp4"
+      },
+      {
+        "label": "Promo 2: One Pot Pie Filling, Two Dinners",
+        "src": "/videos/chicken-pot-pie/Chicken-Pot-Pie-Promo-02-One-Filling-Two-Dinners.mp4"
+      },
+      {
+        "label": "Promo 3: Why I Went Plain on This Pot Pie",
+        "src": "/videos/chicken-pot-pie/Chicken-Pot-Pie-Promo-03-Chipotle-Took-Over.mp4"
+      }
+    ],
     "socialImages": [
       "/images/chicken-pot-pie/step-04-vermouth-polished.webp",
       "/images/chicken-pot-pie/step-05-bone-broth-polished.webp",
@@ -30134,6 +30148,20 @@ const recipes = [
     "prepImage": "/images/chili-onion-chicken-thighs/step-1-sear-thighs.webp",
     "prepImageCaption": "Boneless skinless chicken thighs seasoned with Dan-O's Outlaw Sweet Caribbean searing to a deeply caramelized crust in a stainless steel skillet.",
     "video": "/videos/chili-onion-chicken-thighs/Chili-Onion-Chicken-Thighs-4K-HDR.mp4",
+    "videoVariants": [
+      {
+        "label": "Promo 1: Do Not Wash That Pan",
+        "src": "/videos/chili-onion-chicken-thighs/Chili-Onion-Promo-01-Do-Not-Wash-That-Pan.mp4"
+      },
+      {
+        "label": "Promo 2: One Chicken, Two Dinners",
+        "src": "/videos/chili-onion-chicken-thighs/Chili-Onion-Promo-02-One-Chicken-Two-Dinners.mp4"
+      },
+      {
+        "label": "Promo 3: This Spoonful Is Only Going on Mine",
+        "src": "/videos/chili-onion-chicken-thighs/Chili-Onion-Promo-03-This-Spoonful-Is-Mine.mp4"
+      }
+    ],
     "videoPoster": "/images/chili-onion-chicken-thighs/hero-polished.webp",
     "role": "The pan-seared skillet variation of Outlaw Chicken Thighs: boneless skinless thighs seasoned with Dan-O's Outlaw Sweet Caribbean seared in avocado oil to 165°F, sliced and crowned with Trader Joe's Crunchy Chili Onion alongside crispy garlic Parmesan smashed potatoes — 664 calories and 69g protein for Tushar's logged Day 19 plate, with diced mild chicken, smashed potatoes, dip, and a buttered roll for kids",
     "makeThisWhen": "You want deeply seared, juicy skillet chicken thighs with a crunchy savory Chili Onion kick and crispy garlic Parmesan smashed potatoes — while plating mild diced chicken, the same smashed potatoes, dip, and a buttered roll for kids.",
