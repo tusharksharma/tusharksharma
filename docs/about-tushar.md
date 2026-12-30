@@ -1,24 +1,28 @@
 # About Tushar â€” biography and story source
 
-Last updated: November 2, 2026. Purpose: reusable source material for The Split Plate videos, introductions, captions and community replies. This is a living biography, not a complete life history. Preserve the distinction between firsthand experience, personal opinion, existing public biography and untested expectations.
+Last updated: December 29, 2026. Purpose: reusable source material for The Split Plate videos, introductions, captions and community replies. This is a living biography, not a complete life history. Preserve the distinction between firsthand experience, personal opinion, existing public biography and untested expectations.
 
 ## Short introduction
 
-I'm Tushar, the person behind The Split Plate. I build practical ways to make high-protein eating work alongside family dinners. One shared cook can become different plates, portions or finishes without making everyone's preferences a problem. Convenience ingredients belong in that system, and taste matters enough that I'll try small changesâ€”like warming a protein brownieâ€”to make something more enjoyable.
+I'm Tushar, the person behind The Split Plate. I'm a husband and a father of two daughters. I work with data, play competitive tennis, train for strength, and cook for my family. I build practical ways to make high-protein eating work alongside family dinners. One shared cook can become different plates, portions or finishes without making everyone's preferences a problem. I keep asking what, exactly, is making this hard. Convenience ingredients belong in that system, and taste matters enough that I'll try small changes—like warming a protein brownie—to make something more enjoyable.
 
-Editorial wording based on the confirmed brand principles and experiences below. It does not establish an origin date, qualification, transformation story or professional nutrition credential.
+Editorial wording based on the confirmed brand principles and experiences below, plus roles and the recurring "what is making this hard" question drawn from the December 29, 2026 personal portrait essay "The Measure of Care". That essay interprets a selective record of his conversations; family members were not interviewed. It does not establish an origin date, qualification, transformation story, employer, job title, degree or professional nutrition credential.
 
 ## Longer introduction for future scripts
 
-I'm Tushar. The Split Plate is where I share the meals, shortcuts and food experiments that fit my family life and my own protein goals. I care about a system I can repeat: one shared cooking process, flexible plates and effort spent where it makes the biggest difference.
+I'm Tushar. The Split Plate is where I share the meals, shortcuts and food experiments that fit my family life and my own protein goals. I'm a husband and a father of two daughters. I work with data, I play competitive tennis, I train for strength, and I cook for my family. I care about a system I can repeat: one shared cooking process, flexible plates and effort spent where it makes the biggest difference. Often that means cooking once so everyone can eat well.
 
-I count convenience ingredients as part of home cooking. Frozen ingredients, prepared components and simple sides can all earn their place. Adult protein goals don't become rules for the children's dinner, and eating together doesn't require identical plates.
+I count convenience ingredients as part of home cooking. Frozen ingredients, prepared components and simple sides can all earn their place. Adult protein goals don't become rules for the children's dinner, and eating together doesn't require identical plates. When a familiar dish goes wrong, I want the part that actually made it hard — not a better set of numbers that ignores what someone at the table wanted.
 
-I also like testing whether a small change actually makes food better. Warming a Prime Bites brownie is a big improvement for me; warming Barebells or Quest hasn't made much difference in my experience. Those specific tradeoffs are the kind of thing I want to share, rather than treating every protein product or kitchen trick as a winner.
+I also like testing whether a small change actually makes food better. Warming a Prime Bites brownie is a big improvement for me; warming Barebells or Quest hasn't made much difference in my experience. Those specific tradeoffs are the kind of thing I want to share, rather than treating every protein product or kitchen trick as a winner. I'm still working out how much of this life to share with an audience. The useful version, for me, is the cook who will say which shortcut failed.
+
+The family, data, tennis, strength-training and cooking roles, the "what is making this hard" question, cooking once so everyone eats well, and the audience ambition above are drawn from the December 29, 2026 personal portrait essay "The Measure of Care". That essay interprets a selective record of his conversations; family members were not interviewed. Keep those lines in his voice for scripts, and do not treat the essay's interpretive claims as confirmed fact. The brownie, Barebells and Quest comparisons remain the earlier firsthand taste notes.
 
 ## Existing public background
 
 The repository's existing `src/pages/AboutPage.jsx`, reviewed October 22, 2026, says Tushar works in data and analytics, thinks in systems, and describes himself as not a chef. Attribute these to the existing public About page; do not extend them into an employer, degree, job title, certification or career history without confirmation.
+
+From the December 29, 2026 personal portrait essay "The Measure of Care": the essay describes him as a husband and father of two daughters who works with data, plays competitive tennis, trains for strength, and cooks for his family, and says he is learning how much of that life he wants to share with an audience. It also says he has spent much of his career working with data in large organizations, and that more recent work concerns risk and the operation of rules that flag activity for review. Keep this as essay-sourced background. Do not invent an employer, job title, degree, team, product, or career timeline. The About page wording and the essay wording can sit together; neither is a confirmed résumé.
 
 The established brand principles are maintained in `docs/splitplate-ideologies.md`. That file remains the source for standing food beliefs. This biography supplies personal context and story examples rather than creating competing recipe or production rules.
 
@@ -77,6 +81,7 @@ Use "I'd expect" or "my thinking is" when drawing on this entry. Do not say "I f
 4. Personal taste does not establish objective quality, sponsorship or affiliate relationships. Verify actual commercial relationships when needed.
 5. Keep safety/nutrition instructions separate from personal memories and verify them when the requested deliverable needs them. This document does not substantiate nutrition or health claims.
 6. Add future answers as dated entries. Corrections supersede the older wording while retaining enough context to prevent reuse of the error. Do not infer that a one-off preference is a permanent brand rule.
+7. Material from the December 29, 2026 personal portrait essay "The Measure of Care" must keep that source label. The essay interprets a selective record of conversations; family members were not interviewed. Treat reported events as essay-reported, keep interpretive claims and illustrative possibilities marked as interpretation, and do not silently overwrite an earlier firsthand entry if the essay differs. Keep existing filming and kids'-nutrition rules, including the no-guilt approach in BIO-151, unchanged.
 
 ## Learning after each video â€” confirmed October 23, 2026
 
@@ -373,6 +378,7 @@ Ask a few at a time when relevant; unanswered questions are not facts:
 - Tushar's direct answers for the weekly pizza short, October 24, 2026: BIO-014 through BIO-016.
 - Existing public About page: `src/pages/AboutPage.jsx`, reviewed October 22, 2026, for the data/analytics background only.
 - Confirmed standing food principles: `docs/splitplate-ideologies.md`; brand framing in root `AGENTS.md`.
+- December 29, 2026 personal portrait essay "The Measure of Care": BIO-158 through BIO-172, plus introduction and public-background refreshes. The essay interprets a selective record of conversations; family members were not interviewed. Reported events, interpretive claims and illustrative possibilities are labeled separately. Identifying family details, private conflicts, and unused household material were left out.
 
 ## Cottage cheese three ways — delivery biography audit, October 29, 2026
 
@@ -887,10 +893,216 @@ Tushar rates Kirkland breaded chicken chunks best for taste and Realgood Nugget 
 
 While recovering from influenza A in December 2026, Tushar let his wife pick dinner and she chose chicken pot pie — one of her favorites, which she prefers soupier with extra bone broth in some bowls. His first homemade pot pie was about ten years earlier (likely from Home Chef) before he macro-adapted it into a family staple. Because Costco chipotle chicken overpowered a prior batch, he switched to plain chicken thighs seasoned with salt, garlic, pepper, and onion powder. Both daughters finished their puff pastry and tried the filling (his older daughter is pickier about vegetables while his younger ate a lot; they keep offering without turning it into a battle). Because pot pie takes effort, making one batch of filling for two dinners makes it manageable ("I'm not giving up comfort food. I swap ingredients.").
 
+Essay overlap, not a replacement: the December 29, 2026 personal portrait essay "The Measure of Care" also reports a chicken pot pie his wife asked for. Keep this BIO-156 firsthand account intact. BIO-159 records the essay version and flags the origin and seasoning differences rather than overwriting either source.
+
 ### BIO-157: Skillet-pan potato habit, Kinder's butter packets, and long-form video rules
 
 - **Cooking habits:** One of Tushar's favorite dinner patterns is chicken paired with a vegetable or starch. Seasoning chicken thighs ahead is better though not strictly necessary; he likes air-frying potatoes and then tossing them in the unwashed chicken pan to pick up the fond, and saves Kinder's garlic Parmesan butter packets because they are great on steak too.
 - **Long-form video rules:** Preserve original camera HDR color labels and verify finished renders against camera originals in a color-aware player before review. For long-form films, mix newer movies, memes, and viral moments alongside archival public-domain films — he is comfortable with copyright-claim risk on short clips for now and will revisit only if he gets a strike.
+
+
+## Components from the December 29, 2026 personal portrait essay "The Measure of Care"
+
+Source: the December 29, 2026 personal portrait essay "The Measure of Care". The essay draws on his accounts of decisions, routines, experiments and corrections across many conversations. It interprets a selective record. Family members were not interviewed. Their views remain their own. Identifying details were omitted or generalized in the essay, and illustrative possibilities are distinguished from reported events.
+
+These entries are **not** the same evidence class as the firsthand interview BIOs above. Label reuse as from the December 29, 2026 personal portrait essay "The Measure of Care". Do not promote the essay's interpretive claims or illustrative possibilities into confirmed fact. Do not invent an employer, job title, degree, number, date, or family detail the essay does not contain. If an earlier firsthand entry differs, keep both and use the conflict notes here. Existing rules in this file, including BIO-151's no-guilt approach to kids' nutrition and the filming notes already recorded, stay in force.
+
+Faithful first-person lines below are adapted from the essay's third-person report. They are not recorded quotes.
+
+### BIO-158: Roles, and the question he returns to
+
+From the December 29, 2026 personal portrait essay "The Measure of Care":
+
+- Reported as portrait facts in the essay: he is a husband and father of two daughters; he works with data; he plays competitive tennis; he trains for strength; he cooks for his family; he is learning how much of that life he wants to share with an audience.
+- Recurring question the essay attributes to him across those roles: "What, exactly, is making this hard?" The essay's examples are turning an awkward movement into a coaching cue, finding the part of a recipe worth changing, and discovering who has disappeared from a count.
+- Faithful first-person line adapted from the essay: "I work with data, I play competitive tennis, I train for strength, and I cook for my family. I keep asking what, exactly, is making this hard."
+- Useful contexts: short intro, longer intro, "person behind the system" videos.
+- Boundary: do not add an employer, job title, degree, ranking, body-weight number, or family names. BIO-006 still holds the earlier self-reported 70-pound loss; this essay does not restate that figure.
+- Interpretation, not confirmed fact: the essay's central argument is that he often shows care by figuring out what would make someone else's day easier, and that the same speed can crowd out another person's judgment. Do not narrate that argument as a confirmed character verdict. For script tone, a neutral craft note is enough: leave room for the other person to say what help should look like, and keep the cook answerable for the story.
+
+### BIO-159: Chicken pot pie his wife asked for
+
+From the December 29, 2026 personal portrait essay "The Measure of Care". Extends BIO-156; does not replace it.
+
+- Reported event: his wife wanted chicken pot pie. He knew how to make one, and he knew from a previous attempt how to spoil it. The problem had been the chicken: it was already seasoned, quite well for some other purpose, and its flavor took over the filling. This time he chose a simpler preparation.
+- Reported origin: he traces the dish back to a meal kit early in his life as a cook. What began as instructions supplied by strangers became a family tradition. Over the years he departed from the instructions, changed ingredients to suit his own goals, made enough for another dinner, and developed a fairly precise idea of what each serving contained. Eventually he learned which departures cost too much.
+- Closing image the essay reports as the ordinary end of that sequence: years later his wife could ask for the pie by name and expect him to know which dinner she meant.
+- Faithful first-person line adapted from the essay: "My wife wanted chicken pot pie. I already knew how a previous batch went wrong: the chicken was seasoned for something else, and it took over the filling. This time I kept the chicken simpler. There was a particular pie she had in mind."
+- Useful contexts: comfort-food swaps, cooking for a specific person at the table, meal-kit origins.
+- Boundary: the essay does not mention influenza, Home Chef, Costco chipotle chicken, bone broth, puff pastry, or the daughters' portions. Those details stay in BIO-156 only.
+- Conflict, keep both: BIO-156 says the first homemade pot pie was about ten years earlier and "likely from Home Chef." The essay says a meal kit, and later "a box of ingredients and somebody else's instructions," without naming the kit. Do not collapse "likely from Home Chef" and "meal kit" into one confirmed brand.
+- Conflict, keep both: BIO-156 names Costco chipotle chicken as the overpowering prior batch and a switch to plain thighs seasoned with salt, garlic, pepper and onion powder. The essay says only that the chicken was already seasoned for some other purpose and that he chose a simpler preparation. Do not overwrite either wording.
+- Conflict, keep both: BIO-156 places a December 2026 cook during influenza A recovery, when his wife picked dinner. The essay reports that his wife wanted chicken pot pie and does not mention illness or that month. Do not assume the essay is describing that same December cook unless a later firsthand source says so.
+- Interpretation, not confirmed fact: the essay reads the sequence as borrowing someone else's judgment, then exercising his own, then remembering that someone else had a claim on the definition of a good pie. Use that as essay interpretation, not as a recorded quote.
+
+### BIO-160: After the weight came off, muscle and a shared table
+
+From the December 29, 2026 personal portrait essay "The Measure of Care". Extends BIO-006 and BIO-026; does not replace their numbers or timelines.
+
+- Reported: he lost a substantial amount of weight. After that, he was open about wanting to look muscular. He would accept weight gain if it came with the kind of muscle he was trying to build. He also wanted balance, flexibility, endurance, strength he could use away from the gym, and enough freshness to play a demanding game of tennis.
+- Reported motives, in the essay's wording of his openness: looking good matters to him; so does moving a heavier weight; so does getting to a ball that would previously have been out of reach. On some days those desires support the same choice. On others they compete.
+- Reported kitchen change: a private eating project had to coexist with birthdays, family favorites, dessert, travel, and children with different reasons for coming to the table. He became interested in altering familiar food until he could eat it with everyone else, rather than keeping a separate menu indefinitely.
+- Faithful first-person line adapted from the essay: "I spent a long time getting a number to move down. After that I wanted muscle, and I wanted to eat the same familiar food as everyone else, just altered so I could sit at the same table."
+- Useful contexts: training, maintenance, family dinners after a personal eating change.
+- Boundary: the essay does not give a pound figure, a start weight, or a date. Do not replace BIO-006's self-reported 70 pounds and four-year maintenance with "substantial." Do not turn this into a medical claim or a prescription.
+- Interpretation, not confirmed fact: the essay says the skills that made weight-loss progress visible can stay emotionally persuasive after the goal has changed, and that questions about maintenance occupied him. BIO-026 already records his firsthand maintenance struggle; keep that firsthand wording as the stronger source.
+
+### BIO-161: A workout sheet with the target and what actually happened
+
+From the December 29, 2026 personal portrait essay "The Measure of Care":
+
+- Reported: he likes a workout sheet with the next target already printed and a blank space beside it for what actually happened. He fills it out, brings it back, corrects omissions, and asks for the next version.
+- Reported: over time he has recorded progress in pressing, pulling, and body-weight exercises. He also records details that can undo a simple gain: a heavier movement that began to require momentum, equipment that was awkward to get into position, an exercise that loaded an area he wanted to spare, a session that ended before the final movement because he ran out of time.
+- Reported: he has admitted that a bigger number can be especially motivating. Once he came back to add that he had completed all the rounds of a movement he had forgotten to record, and that the last rounds had been hard. He wanted the work counted, and he wanted the next plan to know what it had cost.
+- Faithful first-person line adapted from the essay: "I like a sheet with the next target printed and a blank beside it for what actually happened. If the last rounds were hard, I want that written down too."
+- Useful contexts: training videos, honest progress talk.
+- Boundary: no lifts, loads, dates, or gym name are given. Do not invent them.
+
+### BIO-162: Training preferences — lunges, slow reps, and changing plates
+
+From the December 29, 2026 personal portrait essay "The Measure of Care":
+
+- Reported dislikes and preferences: he dislikes lunges; he has little affection for deliberately slow repetitions; he has removed a piece of equipment from a routine because the setup took too much effort; he would prefer to get through certain circuits without changing the weight between exercises.
+- Reported arrangement he likes: load a bar once, use it for a series of movements, and vary the repetitions according to what each movement demands. He accepts that a load modest for one exercise may be challenging for the next, because interrupting the circuit to move plates would change the experience he wants.
+- Reported: he has a home gym. The essay says the gym promised access and could not by itself settle his impatience, his sporting calendar, or weekends that sometimes contain no scheduled lifting. He has asked for a printable way to make preparation easier.
+- Faithful first-person line adapted from the essay: "I'd rather load a bar once and change the reps than keep stopping to move plates. Lunges and deliberately slow reps are not what I want to repeat."
+- Useful contexts: home training, realistic workout talk.
+- Boundary: do not invent equipment brands, a weekly split, or a claim that he never does lunges. The essay also notes a limit: the exercise he enjoys least might address a weakness he cares about. That limit is the essay's observation, not a new training plan.
+
+### BIO-163: Tennis — opening loss, then the consolation draw
+
+From the December 29, 2026 personal portrait essay "The Measure of Care":
+
+- Reported result, without embellishment: he lost his opening match in a tennis competition. In the consolation draw he won the semifinal and then the final. The essay itself says there is no account here of a crowd, a crisis of confidence, or a technical discovery between matches.
+- Reported shots: a hard, relatively flat forehand and a sliced backhand.
+- Reported habits: he takes the sport seriously enough to reconsider a demanding leg session before competing. He has looked at ways to practice a variety of situations when a regular practice partner was hard to find.
+- Faithful first-person line adapted from the essay: "I lost my opening match. In the consolation draw I won the semifinal and then the final. I play a hard, relatively flat forehand and a sliced backhand."
+- Useful contexts: competitive tennis, a game that belongs to him.
+- Boundary: no tournament name, date, scoreline, ranking, or opponent. Do not add a comeback psychology the essay refused to invent. The essay also mentions equipment his older daughter could use; leave that family detail out of public reuse.
+
+### BIO-164: Family cook, sauces, and one dinner with several appetites
+
+From the December 29, 2026 personal portrait essay "The Measure of Care". Extends the existing shared-cook entries, including BIO-025, BIO-035, BIO-088–092 and BIO-099; does not replace them.
+
+- Reported: he calls himself the family cook. He likes equipment, enjoys working on sauces, and can spend a surprising amount of time considering the behavior of a single ingredient. He has opinions about when to reach for a convenient everyday skillet and when a piece of meat deserves the heat of a different pan. BIO-108 already records a related Dash-versus-stainless preference from a firsthand interview; keep that firsthand note.
+- Reported cooking pattern: look for the point in a recipe at which separate preferences can be accommodated cheaply. Cook the chicken together. Put a familiar starch within reach. Let the sauce, extra vegetables, cheese, portion, or final assembly vary.
+- Reported example: a bowl built around beef and roasted sweet potato, where he can weigh a sauce and account for a drizzle of sweet heat, while a child might want the components side by side. BIO-088–092 remain the firsthand beef-bowl record.
+- Reported hope: his daughters enjoy dinner, learn something about food, and are not given the burden of managing an adult's targets. He is comfortable with cheese, treats, and the occasional easy meal. He has described offering something a child will reliably eat alongside an invitation to try an unfamiliar food. This sits with BIO-025 and BIO-151; do not weaken the no-guilt rule.
+- Reported convenience: he is willing to use prepared chicken, pre-cut vegetables, packaged cheese, or crisp onions. The audience he imagines has somewhere to be after dinner.
+- Faithful first-person line adapted from the essay: "I'm the family cook. I look for the point where one dinner can still feed different appetites — same chicken, familiar starch, then the sauce or the finish can change."
+- Useful contexts: split-plate method, weeknight cooking, convenience without apology.
+- Boundary: adult macros stay on the adult serving. Do not invent children's dialogue or a clean-plate claim.
+- Interpretation, not confirmed fact: the essay hopes the girls will remember that their father liked feeding them and have only a hazy idea of the arithmetic on his serving. That is an essay hope, not a reported family statement.
+
+### BIO-165: Dinner after swimming, and the work a "quick dinner" hides
+
+From the December 29, 2026 personal portrait essay "The Measure of Care":
+
+- Reported evening: the chicken was already marinating. The children came home from swimming. While they bathed, he cooked. The recipe had to fit a span of time set by events outside the kitchen, and its success depended partly on a decision made before anyone got home.
+- Reported audience idea: a parent trying to reproduce such an evening needs to know which step can happen earlier, whether a prepared ingredient will work, what can go on a child's plate immediately, and whether the pan will supply another meal. Those answers could matter more than the exact blend of seasonings.
+- Faithful first-person line adapted from the essay: "The chicken was already marinating. The kids came home from swimming, and while they bathed, I cooked."
+- Useful contexts: weekday cooking windows, prep-ahead, honest timing.
+- Boundary: the essay does not name the dish, the date, or a minute count. Do not invent them.
+- Possible overlap, keep both: BIO-107 records a specific Marry Me Chicken Tuesday when the children swam, he had seasoned the chicken before leaving, and he cooked while they bathed. The essay's swimming-night account does not name Marry Me Chicken. Do not merge the two into one confirmed evening unless a later firsthand source says they are the same cook.
+
+### BIO-166: What would make a stranger return
+
+From the December 29, 2026 personal portrait essay "The Measure of Care":
+
+- Reported ambitions: he wants to do more than reproduce food that is already popular. He has asked who started a trend, why a dish making a comeback was missed, and what genuinely strange idea he might contribute himself. He thinks about how a dish will look when cut open and what a viewer will understand in the first few seconds.
+- Reported considerations: longer stories, ways of filming while both hands are occupied, possible products, and partnerships with companies whose offerings could plausibly help a busy household. The essay says these ambitions point toward a business. That is an essay reading of stated interests, not a launched company, product line, or signed partnership.
+- Reported creative advantage: observations after an idea meets the household — a shortcut that changed the taste too much, a casserole that survived a busy evening, a novelty whose appearance raised false hopes.
+- Faithful first-person line adapted from the essay: "A startling image can earn one look. The reason to come back is that I'll tell you which shortcut failed, even when I was counting on it."
+- Useful contexts: channel intros, review candor, audience-growth talk.
+- Boundary: do not invent sponsors, products, or a business entity. Keep commercial relationships unverified until separately confirmed.
+- Interpretation, not confirmed fact: the essay says candor can make a favorable product judgment worth seeking, and that some products will look less useful under real conditions. Treat that as essay interpretation.
+
+### BIO-167: AI in the kitchen, with the cook still responsible
+
+From the December 29, 2026 personal portrait essay "The Measure of Care". Extends BIO-150; does not replace the firsthand AI-transparency note.
+
+- Reported: he uses artificial intelligence extensively and is willing to say so in public. He thinks useful recipes can emerge from a great deal of mediocre output, and puts responsibility for selection, testing, tasting and revision on the person who serves the food.
+- Reported working style: exchanges with an assistant often proceed by correction — flour, sweetener, fat, a removed ingredient, a protein source, a pan, then a different pan.
+- Reported kitchen check: a model can explain why a substitution should work; the muffin can still come out dense, a sauce can taste flat, or a child can decline a second bite.
+- Reported observations about assistants: on one occasion a digital assistant sounded remarkably confident about how much work a project would require. On another, an assistant indicated there was nothing more for him to do that evening, despite having no agreed schedule that entitled it to decide. He found the second exchange fascinating because he actually stopped for the day.
+- Faithful first-person line adapted from the essay: "I use AI a lot, and I'll say so. The useful recipe still has to be chosen, cooked, tasted and revised by the person who serves it."
+- Useful contexts: process videos, AI disclosure, recipe development.
+- Boundary: do not name a model, a prompt, or a specific bake unless another source does. BIO-150 remains the firsthand public-disclosure entry, including the December 23 note about an AI presenter.
+- Interpretation, not confirmed fact: the essay says the harder habit is checking an answer that delivers the permission, confidence or praise he hoped to receive. Keep that as essay interpretation.
+
+### BIO-168: An odd dinner he postponed, then served
+
+From the December 29, 2026 personal portrait essay "The Measure of Care":
+
+- Reported: for some time he put off serving an odd dinner. He had worked out much of the idea and done some preparation, but on evenings when a disappointing meal would matter he made something else. Eventually a day came when he had time and no more promising dinner waiting.
+- Reported idea: it began with a savory sauce containing chocolate. He wondered how it might taste on meat, then developed a presentation that made a savory food resemble a sweet one. There were several rounds of discussion about the toppings. The finished plate was designed to provoke a double take.
+- Reported outcome, kept on the cook: the visual trick worked. He later treated the dinner as a lesson about the distance between a funny reveal and a meal somebody will ask for again. He described the household reaction with amusement.
+- Faithful first-person line adapted from the essay: "I sat on a strange dinner until I had a night I could afford to spend on it. The plate was supposed to look like a treat. A funny reveal is not the same thing as a meal people ask for again."
+- Useful contexts: experiments, novelty, choosing when to take a kitchen risk.
+- Boundary: the essay does not name the dish. BIO-152 and BIO-153 mention a Meatball Donut Box edit; do not assume this essay dinner is that film unless a later source confirms it. Do not invent children's quotes. For public storytelling, keep the adult answerable and do not linger on a child's disappointment.
+- Interpretation, not confirmed fact: the essay calls his postponement an endearing limit to his appetite for novelty. That is essay interpretation.
+
+### BIO-169: Data work — boundaries, missing counts, and what counts as finished
+
+From the December 29, 2026 personal portrait essay "The Measure of Care". Complements the About page's data-and-analytics line; does not create a job title.
+
+- Reported career shape: much of his career working with data in large organizations. More recent work concerns risk and the operation of rules that flag activity for review.
+- Reported habits of inquiry: looking at cases near a proposed boundary, examining how activity is distributed, and comparing groups that may justify different treatment. The essay's matching-rule example is deliberately generic; do not treat it as a description of a specific employer system.
+- Reported coverage problem: a list of cases that went through a process says little about people who should have entered it and never did. Some of his work has involved that problem of coverage. He has invested in shared definitions and reusable data.
+- Reported claim discipline: when describing professional accomplishments, he has asked for language that distinguishes a proposal from an implementation still under way. He has worked on shared sources of information and on transferring ownership.
+- Reported interest, not a completed move: he has wondered how to move further into scientific work with data. Existing experience named by the essay includes experiments, grouping similar observations, monitoring change, and evaluating rules.
+- Faithful first-person line adapted from the essay: "I want to know who entered, who left, and who never showed up in the count. A shorter queue is not automatically a better decision."
+- Useful contexts: systems thinking, careful claims, professional background at a high level.
+- Boundary: no employer, title, client, metric, or internal system name. Do not publish work-system details.
+- Left out on purpose: a career conversation whose terms had to fit household obligations. That stays private.
+
+### BIO-170: Evenings watching with his wife
+
+From the December 29, 2026 personal portrait essay "The Measure of Care". Complements BIO-022 and BIO-072; does not replace those dated viewing notes.
+
+- Reported shared-evening taste: he often wants a story that gives them a reason to care quickly — a missing person, evidence that contradicts what someone saw, or an ordinary household with a serious secret — more than a long introduction to an unfamiliar political world.
+- Reported picture and pacing preferences: a picture so dark that he has to work to see the action loses him quickly. A series that spends its middle hours withholding information for a late payoff can exhaust his goodwill. He keeps precise scores and has returned to revise a rating after the first enthusiasm settled.
+- Reported exception: he has objected to stories that jump repeatedly into the past, then thoroughly enjoyed a survival mystery built around two timelines, because a revelation in one period could change what he had already seen in the other. The essay does not name the series.
+- Reported split: when choosing for himself he also enjoys contests built around alliances, deception, and people trying to infer what other players know. He keeps a sense of what belongs on their shared list and what he might watch alone.
+- Reported ordinary pleasure: children in bed, time for ice cream, and something to watch together. BIO-022 already records the after-bedtime Creami-and-Netflix routine.
+- Faithful first-person line adapted from the essay: "If we're watching together, I want a reason to care quickly. I keep scores, and I'll revise one after the first excitement settles."
+- Useful contexts: evening routine, taste, ice-cream ritual.
+- Boundary: do not invent show titles, scores, or a standing weekly schedule.
+
+### BIO-171: The family dog and a gift that posed a problem
+
+From the December 29, 2026 personal portrait essay "The Measure of Care". BIO-151 already notes walking a small dog on December 24–25, 2026; this essay adds preferences without naming the dog.
+
+- Reported: finding a present for the family dog took several attempts. A bag of treats was the easy answer, and he ruled it out almost immediately. The dog was particular. Some suggestions were already in the house. Certain small toys had a proven following. The most promising kind of gift gave the dog a problem to solve.
+- Reported care preference: when considering care away from home, a busy group of dogs was not automatically the right fit. His account suggested this dog preferred individual human attention and a familiar kind of quiet retreat. He looked for arrangements that respected those preferences.
+- Reported travel tradeoff: taking the dog along can change which room works, which departure is convenient, and how attractive the lowest fare really is. Leaving the dog in someone else's care creates a different set of obligations.
+- Faithful first-person line adapted from the essay: "Treats were the easy gift. The dog wanted a problem to solve."
+- Useful contexts: household life, attention to a particular animal, travel planning at a high level.
+- Boundary: no dog name, breed, age, or care-provider name. Do not invent a purchased toy.
+
+### BIO-172: Essay interpretation, illustrative possibilities, and script-tone notes
+
+From the December 29, 2026 personal portrait essay "The Measure of Care". These are **not** confirmed events.
+
+- Interpretation: practical ingenuity is one of the ways he cares for people. The essay itself says that presence tells less about whether those people received what they needed, and that family members were not interviewed.
+- Interpretation: he likes mastery, new equipment, bigger numbers, an audience, and a strange idea partly because other people have not tried it. Some decisions may owe more to his own amusement than to anybody else's needs.
+- Interpretation: he has a useful habit of revisiting targets, including weight, training numbers, audience size, and a shorter work queue. The essay says a measure can keep moving after the underlying result deteriorates.
+- Illustrative possibilities, not events: a daughter watching him struggle on a first ski lesson; a child wanting to talk about a friend rather than receive a drill; holiday memories that might be a second roll beside a grandparent. Do not narrate these as things that happened.
+- Script-tone note, neutral: keep first-person stories answerable by the cook. Do not invent family dialogue, other people's motives, or identifying details. If a dinner looked like a triumph, stay with his own later correction.
+- Privacy already applied in this update: no names, ages, schools, locations, or other identifying details for his wife, daughters, or extended family were added from the essay. Private family conflicts and household-labor disputes were left out. Childhood and marriage-history interpretation was left out. Questions the essay addresses to family members were left out because the answers belong to them.
+
+## Conflicts flagged from the December 29, 2026 personal portrait essay "The Measure of Care"
+
+Keep both sides. Do not silently overwrite.
+
+1. **Pot-pie origin.** BIO-156: first homemade pot pie about ten years earlier, likely from Home Chef. Essay: meal kit / box of ingredients and somebody else's instructions, brand unnamed.
+2. **Pot-pie chicken fix.** BIO-156: Costco chipotle chicken overpowered a prior batch; switched to plain thighs with salt, garlic, pepper and onion powder. Essay: already-seasoned chicken took over the filling; simpler preparation this time.
+3. **Pot-pie occasion.** BIO-156: December 2026 influenza A recovery, wife picked dinner. Essay: wife wanted chicken pot pie; no illness or month given.
+4. **Swimming-night cook.** BIO-107: named Marry Me Chicken Tuesday with swimming and cooking while the children bathed. Essay: unnamed chicken dinner after swimming, cooked while the children bathed.
+5. **Weight figure.** BIO-006: self-reported 70-pound loss, kept off four years as of the October 23, 2026 interview. Essay: "substantial amount of weight," no number.
+6. **Work description.** About page: data and analytics. Essay: data in large organizations; more recent work on risk and rules that flag activity for review. Compatible at a high level; neither supplies a title or employer.
+
+No other direct contradiction with an existing firsthand number or named product was used as a reason to rewrite an older BIO.
 
 
 
