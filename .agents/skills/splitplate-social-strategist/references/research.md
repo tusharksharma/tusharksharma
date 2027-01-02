@@ -72,3 +72,10 @@ TikTok's Creator Search Insights announcement was fetched at its working hyphena
 The attempted Instagram official content-protection article at https://creators.instagram.com/blog/introducing-content-protection-on-instagram returned HTTP 429. Do not treat third-party November reports as verification of eligibility, enrollment or enforcement choices. No new Instagram instruction or account action is established.
 
 YouTube's official community index links November Studio/Research updates and October Shorts-originality guidance, but the fetched article bodies were not sufficiently readable to establish detailed behavior. Preserve existing instructions rather than inferring a new ranking formula or account-wide feature availability. Checked December 1: https://support.google.com/youtube/blogs?hl=en .
+
+## Maintenance review — January 1, 2027
+
+YouTube's December 3 API documentation update identifies `SHORTS_CONTENT_LINKS` as traffic from the Shorts player's related-video link. When available in an authorized report, use this source to assess the route from a promo to its destination; measure resulting watch time separately. Missing rows do not prove zero referrals. Confirm supported query/metric combinations before interpreting results. This documentation update does not authorize new collectors or change approved schedules.
+Source, fetched January 1: https://developers.google.com/youtube/reporting/revision_history
+
+The current three-minute Shorts and AI-disclosure pages were fetched again without establishing a material change to saved guidance. Instagram content-protection and TikTok search/music help remained inaccessible. Retain existing verification limits, not third-party substitutions. YouTube's December post-impression API addition is outside the current video-only tracker; no implementation change is warranted. No new ranking formula, format recommendation or posting-frequency rule was established.
